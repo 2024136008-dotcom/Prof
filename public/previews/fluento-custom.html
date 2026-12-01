@@ -1,0 +1,215 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fluento custom — 원본 코드 정적 미리보기</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:'Malgun Gothic','Segoe UI',sans-serif}html,body,#root{width:100%;height:100%}
+/* 폼 요소들에게 폰트 강제 상속 */
+button, input, select, textarea {
+    font-family: 'nature', sans-serif;
+}
+body {
+    margin: 0;
+}
+.container {
+    display: flex;
+    font-family: monospace;
+}
+/*메인영역*/
+.main {
+    flex: 1;
+    /*사이드바에 안 가리게 : 이거는 사이드바 width랑 맞추면 되용*/
+    margin-left: 200px;
+}
+/*위쪽 회색 부분*/
+.header {
+    background-color: #9e80b6;
+    padding: 20px;
+    height: 4px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header h1{
+    margin: 0;
+    font-size: 25px;
+    color: #ffffff;
+    
+}
+.divider {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin-top: 50px;
+    margin-bottom: 0;
+}
+/*아래 흰 영역*/
+.content {
+    padding: 20px;
+    margin-top: 30px;
+}
+/*사이드바*/
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #9e80b6;
+    color: white;
+    padding:0px;
+
+    box-sizing: border-box;
+
+    /*왼쪽 고정 핵심*/
+    position: fixed;
+    top: 0;
+    left:0;
+    border-right: 1px solid #ffffff;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px;
+
+    margin-bottom: 1px;
+}
+.sidebar button {
+    display: block;
+    width:100%;
+    margin-bottom: 10px;
+    padding: 9px;
+
+    background-color: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: 'nature', sans-serif;
+}
+.sidebar button.active {
+    background-color: #60408e;
+    border-radius: 5px;
+}
+.sidebar button:hover {
+    background-color: #60408e;
+    border-radius: 5px;
+}
+.settings-text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    
+    color: white;
+    cursor: pointer;
+}
+.expression-box{
+    width: 500px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+
+    margin-left: 0;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.expression-box p{
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+.expression-box h2{
+    margin-bottom: 15px;
+}
+
+.start-box {
+    padding: 40px 50px;
+    background-color: #9e80b6;
+    border-radius: 15px;
+    margin-top: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.start-title {
+    margin: 0;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.start-btn {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #9e80b6;
+    border: 3px solid white;
+    border-radius: 12px;
+    padding: 12px 28px;
+    cursor: pointer;
+}
+.wronganswer-item {
+    margin: 0;
+    line-height: 28px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.wronganswer-box {
+    width: 500px;
+    min-height: 150px;
+    padding: 28px 20px 20px 50px;
+    border-radius: 10px;
+
+    margin-left: 0;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+
+    background-color: #fffef0;
+    background-image:
+        linear-gradient(#ff9999 1px, transparent 1px),
+        repeating-linear-gradient(
+            transparent,
+            transparent 27px,
+            #c8d8f0 28px
+        );
+    background-size: 100% 100%, 100% 28px;
+    background-position: 35px 0, 0 28px;
+    border-left: 4px solid #ff9999;
+}
+.willpower-box {
+    width: 500px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+
+    margin-left: 0;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.willpower-box p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+.goal-box {
+    width: 600px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+
+    margin-left: 0;
+    margin-top: 0px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.goal-item {
+    display: block;
+    align-items: left;
+    margin: 8px 0;
+}
+.goal-item input{
+    margin-right: 10px;
+}
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+h2 {
+      margin-bottom: 5px;
+}</style></head><body><div id="root" inert><div class="container"><div class="sidebar"><div class="logo">Fluento</div><button class="">홈</button><button class="">AI 친구 목록</button><button class="">AI 채팅</button><div class="settings-text" style="display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.64l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.22-.07.5.12.64l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.64l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.5-.12-.64l-2.03-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"></path></svg></div></div><div class="main"><div class="content"><div style="flex:1;background-color:#fff;height:100%;display:flex;flex-direction:column;margin-top:-40px"><div style="display:flex;align-items:center;padding:20px 40px;border-bottom:1px solid #eee;gap:20px"><button style="background:none;border:none;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center" aria-label="뒤로가기"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color:#4E3473"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></button><h2 style="font-size:24px;font-weight:bold;color:#000">커스텀 하기</h2></div><div style="flex:1;padding:40px;display:flex;justify-content:center;align-items:center"><form style="display:flex;width:100%;max-width:1100px;background-color:#fff;border:3px solid #4E3473;border-radius:30px;padding:50px;gap:60px;box-sizing:border-box"><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center"><h3 style="font-size:22px;font-weight:bold;margin-bottom:20px;color:#4E3473">프로필 이미지</h3><div style="width:320px;height:320px;border-radius:50%;border:3px solid #4E3473;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;background-color:#faf9fc;box-sizing:border-box"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;color:#4E3473"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:10px"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg><p style="font-size:18px;margin:0;font-weight:500">이미지 업로드</p></div></div><input type="file" style="display:none" accept="image/*"/><p style="margin-top:15px;color:#888;font-size:14px"></p></div><div style="flex:1.5;display:flex;flex-direction:column;gap:20px"><div style="display:flex;gap:20px"><div style="display:flex;flex-direction:column;gap:8px;flex:1"><label style="font-size:18px;font-weight:bold;color:#4E3473">이름</label><input type="text" style="padding:12px 16px;border:2px solid #eee9f5;border-radius:12px;font-size:16px;outline:none;background-color:#faf9fc;color:#333" placeholder="이름을 입력하세요" name="name" value=""/></div><div style="display:flex;flex-direction:column;gap:8px;flex:1"><label style="font-size:18px;font-weight:bold;color:#4E3473">성별</label><div style="display:flex;border:2px solid #eee9f5;border-radius:12px;overflow:hidden;height:48px;background-color:#fff"><button type="button" style="flex:1;padding:10px;border:none;background-color:#4E3473;color:#fff;cursor:pointer;font-size:16px;font-weight:bold;transition:0.2s">남성</button><button type="button" style="flex:1;padding:10px;border:none;background-color:#fff;color:#888;cursor:pointer;font-size:16px;transition:0.2s">여성</button></div></div></div><div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:18px;font-weight:bold;color:#4E3473">직업</label><input type="text" style="padding:12px 16px;border:2px solid #eee9f5;border-radius:12px;font-size:16px;outline:none;background-color:#faf9fc;color:#333" placeholder="직업 (예: 교수, 친구, 이웃)" name="job" value=""/></div><div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:18px;font-weight:bold;color:#4E3473">성격</label><input type="text" style="padding:12px 16px;border:2px solid #eee9f5;border-radius:12px;font-size:16px;outline:none;background-color:#faf9fc;color:#333" placeholder="성격 특징 (예: 친절함, 엄격함)" name="personality" value=""/></div><div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:18px;font-weight:bold;color:#4E3473">메모</label><textarea name="memo" style="padding:15px;border:2px solid #eee9f5;border-radius:12px;font-size:16px;height:150px;resize:none;outline:none;background-color:#faf9fc;color:#333" placeholder="이 캐릭터에 대한 메모를 적어주세요.(선택)"></textarea></div><button type="submit" style="padding:18px;background-color:#4E3473;color:#fff;border:none;border-radius:12px;font-size:20px;font-weight:bold;cursor:pointer;margin-top:10px;transition:0.2s">AI 친구 생성하기</button></div></form></div></div></div></div></div></div></body></html>

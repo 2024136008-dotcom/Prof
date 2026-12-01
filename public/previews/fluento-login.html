@@ -1,0 +1,215 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fluento login — 원본 코드 정적 미리보기</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:'Malgun Gothic','Segoe UI',sans-serif}html,body,#root{width:100%;height:100%}
+/* 폼 요소들에게 폰트 강제 상속 */
+button, input, select, textarea {
+    font-family: 'nature', sans-serif;
+}
+body {
+    margin: 0;
+}
+.container {
+    display: flex;
+    font-family: monospace;
+}
+/*메인영역*/
+.main {
+    flex: 1;
+    /*사이드바에 안 가리게 : 이거는 사이드바 width랑 맞추면 되용*/
+    margin-left: 200px;
+}
+/*위쪽 회색 부분*/
+.header {
+    background-color: #9e80b6;
+    padding: 20px;
+    height: 4px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header h1{
+    margin: 0;
+    font-size: 25px;
+    color: #ffffff;
+    
+}
+.divider {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin-top: 50px;
+    margin-bottom: 0;
+}
+/*아래 흰 영역*/
+.content {
+    padding: 20px;
+    margin-top: 30px;
+}
+/*사이드바*/
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #9e80b6;
+    color: white;
+    padding:0px;
+
+    box-sizing: border-box;
+
+    /*왼쪽 고정 핵심*/
+    position: fixed;
+    top: 0;
+    left:0;
+    border-right: 1px solid #ffffff;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px;
+
+    margin-bottom: 1px;
+}
+.sidebar button {
+    display: block;
+    width:100%;
+    margin-bottom: 10px;
+    padding: 9px;
+
+    background-color: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: 'nature', sans-serif;
+}
+.sidebar button.active {
+    background-color: #60408e;
+    border-radius: 5px;
+}
+.sidebar button:hover {
+    background-color: #60408e;
+    border-radius: 5px;
+}
+.settings-text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    
+    color: white;
+    cursor: pointer;
+}
+.expression-box{
+    width: 500px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+
+    margin-left: 0;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.expression-box p{
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+.expression-box h2{
+    margin-bottom: 15px;
+}
+
+.start-box {
+    padding: 40px 50px;
+    background-color: #9e80b6;
+    border-radius: 15px;
+    margin-top: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.start-title {
+    margin: 0;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.start-btn {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #9e80b6;
+    border: 3px solid white;
+    border-radius: 12px;
+    padding: 12px 28px;
+    cursor: pointer;
+}
+.wronganswer-item {
+    margin: 0;
+    line-height: 28px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.wronganswer-box {
+    width: 500px;
+    min-height: 150px;
+    padding: 28px 20px 20px 50px;
+    border-radius: 10px;
+
+    margin-left: 0;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+
+    background-color: #fffef0;
+    background-image:
+        linear-gradient(#ff9999 1px, transparent 1px),
+        repeating-linear-gradient(
+            transparent,
+            transparent 27px,
+            #c8d8f0 28px
+        );
+    background-size: 100% 100%, 100% 28px;
+    background-position: 35px 0, 0 28px;
+    border-left: 4px solid #ff9999;
+}
+.willpower-box {
+    width: 500px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+
+    margin-left: 0;
+    margin-top: 5px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.willpower-box p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+.goal-box {
+    width: 600px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+
+    margin-left: 0;
+    margin-top: 0px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.goal-item {
+    display: block;
+    align-items: left;
+    margin: 8px 0;
+}
+.goal-item input{
+    margin-right: 10px;
+}
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+h2 {
+      margin-bottom: 5px;
+}</style></head><body><div id="root" inert><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;background-color:#ffffff;font-family:sans-serif"><div style="margin-bottom:20px"><h1 style="font-size:28px;font-weight:bold;color:#4E3473;margin:0">Fluento</h1></div><div style="background-color:#ffffff;padding:40px 30px;border-radius:16px;width:380px;box-shadow:0 10px 30px rgba(142, 124, 195, 0.2);display:flex;flex-direction:column;align-items:center"><h2 style="font-size:22px;font-weight:bold;color:#333333;margin:0 0 30px 0;text-align:center">로그인</h2><form style="width:100%"><div style="margin-bottom:16px;width:100%;text-align:left"><label style="font-size:13px;color:#aaaaaa;display:block;margin-bottom:8px;padding-left:4px;font-weight:500">이메일</label><div style="display:flex;align-items:center;border:1px solid #e1e1e1;border-radius:8px;padding:10px 14px;background-color:#fafafa;position:relative"><span style="margin-right:10px;color:#aaaaaa">ID</span> <input type="email" placeholder="example@fluento.ai" required="" style="border:none;outline:none;flex:1;font-size:15px;color:#333333;background-color:transparent" name="email" value=""/></div></div><div style="margin-bottom:16px;width:100%;text-align:left"><label style="font-size:13px;color:#aaaaaa;display:block;margin-bottom:8px;padding-left:4px;font-weight:500">비밀번호</label><div style="display:flex;align-items:center;border:1px solid #e1e1e1;border-radius:8px;padding:10px 14px;background-color:#fafafa;position:relative"><span style="margin-right:10px;color:#aaaaaa">PW</span> <input type="password" placeholder="........" required="" style="border:none;outline:none;flex:1;font-size:15px;color:#333333;background-color:transparent" name="password" value=""/><button type="button" style="background-color:transparent;border:none;cursor:pointer;position:absolute;right:12px;color:#aaaaaa">보기 </button></div></div><button type="submit" style="width:100%;padding:14px;margin-top:10px;border:none;border-radius:8px;background-color:#4E3473;color:#ffffff;font-size:16px;font-weight:bold;cursor:pointer;transition:background-color 0.2s">로그인</button></form><div style="width:100%;margin:30px 0;border-top:1px solid #e1e1e1;position:relative;text-align:center"><span style="background-color:#ffffff;color:#aaaaaa;padding:0 10px;font-size:12px;position:relative;top:-16px">또는 소셜 계정으로 로그인</span></div><div style="display:flex;gap:15px;width:100%;margin-bottom:20px"><button style="flex:1;padding:12px;border:1px solid #e1e1e1;border-radius:8px;background-color:#ffffff;color:#333333;cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 48 48" style="margin-right:8px;flex-shrink:0"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"></path><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"></path><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"></path><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"></path></svg>Google</button><button style="flex:1;padding:12px;border:1px solid #e1e1e1;border-radius:8px;background-color:#ffffff;color:#333333;cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 814 1000" style="margin-right:8px;flex-shrink:0"><path fill="#000000" d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.5 135.4-317.3 269-317.3 70.1 0 128.4 46.4 172.5 46.4 42.8 0 109.1-49 192.5-49 34.1 0 124.3 3.2 186.5 99zM554.7 187.2c33.5-39.5 57.8-94.7 57.8-147.9 0-7.7-.6-15.4-1.9-21.8-54.5 2.6-118.6 36.7-157.5 81.5-31.5 35.4-61 90.7-61 146.6 0 8.3 1.3 16.6 1.9 19.2 3.2.6 8.4 1.3 13.6 1.3 48.4 0 109.7-32.2 147.1-78.9z"></path></svg>Apple</button></div><div style="margin-top:10px;font-size:13px;color:#aaaaaa;text-align:center">아직 계정이 없으신가요?<a style="color:#5e419c;font-weight:bold;text-decoration:none;margin:0 8px" href="/signup" data-discover="true">회원가입</a><a style="color:#5e419c;text-decoration:none;display:block;margin-top:6px" href="/forgot-password" data-discover="true">비밀번호를 잊으셨나요?</a></div></div></div></div></body></html>
