@@ -1,0 +1,107 @@
+{
+  "updatedAt": "2026-12-07",
+  "files": [
+    {
+      "project": "SIMUS",
+      "output": "images/simus-city-v003-december.webp",
+      "source": "C:\\Project\\simus\\docs\\verification\\v003-result-review-20261202\\finalized-scored-city.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sourceSha256": "0d7ccd85291dcc6347b94a79a0af966fd774fa6466b997c459f3a7495dc3e118",
+      "sha256": "29ada17f5620b14ea1a01084d580c6a3468450667ed7149a6baea454dad6327d",
+      "basis": "v003 December verification evidence; project context, not an individual authorship claim"
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-bus-stop-v003-december.webp",
+      "source": "C:\\Project\\simus\\docs\\verification\\v003-event-staging-20261201\\candidate-c\\04-uncovered.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sourceSha256": "94aaae64704c414a33c1f6b1b363ae9b0d177c544a421abd2029a00940fc2b15",
+      "sha256": "0c601bee59eaa30f8a5f41475fae2f46f6de3ca675dbea81d2f7e8da07d18f8a",
+      "basis": "v003 December verification evidence; project context, not an individual authorship claim"
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-river-v003-december.webp",
+      "source": "C:\\Project\\simus\\docs\\verification\\v003-event-staging-20261201\\candidate-c\\14-uncovered.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sourceSha256": "90d768292a645d162c762994b6a712bd91dd10e42b99d2d4c0a07b915d61e160",
+      "sha256": "d0dd797bb9e84deaa9a91fc86f0a87ae2dee827d4a391922d44f06e999c2361f",
+      "basis": "v003 December verification evidence; project context, not an individual authorship claim"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/01-dashboard.png",
+      "source": "C:\\Project\\Prof\\img\\01-dashboard.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "a1776f38f9fff7fc9725f9df9064a10dd572ee8263c0a69952d315932d7291d9",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/02-ai-friends.png",
+      "source": "C:\\Project\\Prof\\img\\02-ai-friends.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "c3788cbe073c057590ed395cd5e3d95d91d6e9e908d2feb8d1a4514628daa589",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/03-ai-chat.png",
+      "source": "C:\\Project\\Prof\\img\\03-ai-chat.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "7c96879127eaf30b56966311cb8f6395b7c6e04da974d1edbd1b976fd8f1d963",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/04-live-correction.png",
+      "source": "C:\\Project\\Prof\\img\\04-live-correction.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "24f9716d8808fa42ef92fda6458db725aa16d8361a452151d5be4f6f7d01fd67",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/05-wrong-answer-notes.png",
+      "source": "C:\\Project\\Prof\\img\\05-wrong-answer-notes.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "bc072e3affd01f58adb8ed01e1d8390c0564672004c3489b6a1a241397320b7f",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/06-custom-friend.png",
+      "source": "C:\\Project\\Prof\\img\\06-custom-friend.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "6cf2bd6f9405598389a1db2a5da47cdbaaf371cf7c42190780506df9eefd9fe5",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    }
+  ]
+}
