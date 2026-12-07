@@ -10,8 +10,8 @@ const skills = [
   { label: '3D 모델링 · 도시 환경 구성', tools: ['Blender', 'Unity'] },
 ];
 
-function Arrow({ direction = 'diagonal' }) {
-  return <span aria-hidden="true">{direction === 'down' ? '↓' : '↗'}</span>;
+function Arrow() {
+  return <span aria-hidden="true">↗</span>;
 }
 
 function ProjectImage({ item, onOpen }) {
@@ -130,29 +130,19 @@ export default function App() {
         <div className="shell header-inner">
           <a className="brand" href="#top"><span className="brand-mark" aria-hidden="true">m.</span>손민경</a>
           <nav aria-label="주 메뉴">
-            <a href="#work">프로젝트</a>
             <a href="#skills">기술 스택</a>
+            <a href="#work">프로젝트</a>
           </nav>
         </div>
       </header>
-      <main id="main" tabIndex={-1}>
-        <section className="hero shell" aria-labelledby="hero-name">
-          <div className="hero-copy">
+      <main className="main-content shell" id="main" tabIndex={-1}>
+        <div className="profile-overview">
+          <section className="hero" aria-labelledby="hero-name">
             <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
             <h1 id="hero-name">손민경</h1>
-            <a className="primary-link" href="#work">프로젝트 보기 <Arrow direction="down" /></a>
-          </div>
-        </section>
-        <section className="work shell" id="work" tabIndex={-1} aria-labelledby="work-title">
-          <div className="section-heading">
-            <h2 id="work-title">프로젝트</h2>
-          </div>
-          <div className="project-grid">
-            {projects.map((project) => <ProjectCard key={project.id} project={project} onOpen={setSelectedProject} />)}
-          </div>
-        </section>
-        <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
-          <div className="shell skills-inner">
+            <p className="profile-intro">웹 화면을 디자인하고 구현합니다. 3D 에셋을 만들고 Unity에서 도시 환경을 구성한 경험도 있습니다.</p>
+          </section>
+          <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
             <h2 id="skills-title">기술 스택</h2>
             <dl className="skill-grid">
               {skills.map(({ label, tools }) => (
@@ -162,6 +152,12 @@ export default function App() {
                 </div>
               ))}
             </dl>
+          </section>
+        </div>
+        <section className="work" id="work" tabIndex={-1} aria-labelledby="work-title">
+          <h2 id="work-title">프로젝트</h2>
+          <div className="project-grid">
+            {projects.map((project) => <ProjectCard key={project.id} project={project} onOpen={setSelectedProject} />)}
           </div>
         </section>
       </main>
