@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { projects } from './data/portfolio';
 
 const imageUrl = (path) => import.meta.env.BASE_URL + path;
+const featuredProject = projects.find(({ id }) => id === 'fluento');
 
 const skills = [
   { label: '프론트엔드', tools: ['HTML', 'CSS', 'JavaScript', 'React'] },
@@ -11,9 +12,9 @@ const skills = [
 ];
 
 const strengths = [
-  { title: '화면 설계부터 구현까지', text: 'Figma로 화면을 설계하고 React에서 채팅과 문장 교정 UI를 구현했습니다.' },
-  { title: '앱과 서버 연결', text: 'Flutter 앱을 API와 연결해 작품 등록, 실시간 채팅, 주문 흐름을 구성했습니다.' },
-  { title: '3D 환경 제작과 검증', text: 'Blender로 만든 에셋을 Unity에 배치하고 실제 이동 경로를 확인했습니다.' },
+  { title: '화면 사이의 흐름 설계', text: 'Fluento에서 추천 캐릭터 선택, 대화 시작, 채팅 목록으로 돌아가는 과정을 하나로 연결했습니다.' },
+  { title: '실시간 데이터의 화면 반영', text: 'SSE로 들어오는 답변은 말풍선에 쌓고, 문법 평가가 도착하면 상단 교정 창을 따로 갱신했습니다.' },
+  { title: '목록과 상태를 다루는 모바일 UI', text: 'Hobbist에서 갤러리 검색과 추가 로딩, 채팅 내역 불러오기, 가격 제안의 상태 표시를 구현했습니다.' },
 ];
 
 function Arrow() {
@@ -43,6 +44,7 @@ function ProjectCard({ project, onOpen }) {
         <h3 id={project.id + '-title'}>{project.name}</h3>
         <p className="card-title">{project.title}</p>
         <p className="card-description">{project.cardDescription}</p>
+        <p className="card-focus"><strong>담당 작업</strong>{project.cardFocus}</p>
         <button type="button" className="card-action" onClick={() => onOpen(project)} aria-label={project.name + ' 상세 보기'} aria-haspopup="dialog">
           상세 보기 <Arrow />
         </button>
@@ -64,12 +66,18 @@ function ProjectDetails({ project, onOpenImage }) {
           <p>{project.summary}</p>
         </div>
       </div>
-      <ProjectImage item={project.cover} onOpen={onOpenImage} />
       <dl className="project-facts">
         <div><dt>진행 형태</dt><dd>{project.team}</dd></div>
         <div><dt>내 역할</dt><dd>{project.role}</dd></div>
         <div><dt>사용 도구</dt><dd>{project.tools}</dd></div>
       </dl>
+      <ProjectImage item={project.cover} onOpen={onOpenImage} />
+      <section className="case-flow" aria-labelledby="case-flow-title">
+        <h4 id="case-flow-title">{project.flow.title}</h4>
+        <ol>
+          {project.flow.steps.map((step) => <li key={step}>{step}</li>)}
+        </ol>
+      </section>
       {project.metrics && (
         <dl className="metrics">
           {project.metrics.map((metric) => (
@@ -80,7 +88,7 @@ function ProjectDetails({ project, onOpenImage }) {
         </dl>
       )}
       <section className="case-work" aria-labelledby="case-work-title">
-        <h4 id="case-work-title">구현 내용</h4>
+        <h4 id="case-work-title">{project.workTitle}</h4>
         <div className="work-grid">
           {project.contributions.map(({ title, text }) => (
             <div className="work-item" key={title}>
@@ -159,20 +167,20 @@ export default function App() {
             <div className="profile-copy">
               <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
               <h1 id="hero-name">손민경</h1>
-              <p className="profile-lead">사용 흐름을 설계하고<br className="desktop-break" /> 실제로 동작하는 화면을 만듭니다.</p>
-              <p className="profile-intro">사용자가 다음에 무엇을 할 수 있는지 화면에서 바로 알 수 있도록 정보의 순서와 기능의 연결을 살핍니다. 웹과 모바일 앱에서는 화면을 설계하고 구현했으며, Unity에서는 도시 환경을 만들고 동선을 검증했습니다.</p>
+              <p className="profile-lead">사용자 흐름을 설계하고<br className="desktop-break" /> 서버 데이터를 화면에 연결합니다.</p>
+              <p className="profile-intro">Figma로 설계한 영어 학습 화면을 React로 구현했습니다. 대화를 이어가면서 교정 결과를 확인할 수 있게 했고, Flutter 개인 앱에서는 작품 탐색부터 작가와의 대화, 주문까지 연결했습니다.</p>
               <a className="hero-link" href="#work">프로젝트 보기 <span aria-hidden="true">↓</span></a>
             </div>
-            <div className="hero-art" aria-hidden="true">
-              <div className="hero-orbit" />
-              <div className="hero-platform" />
-              <div className="hero-sculpture">
-                <div className="hero-slab hero-slab-base" />
-                <div className="hero-slab hero-slab-middle" />
-                <div className="hero-slab hero-slab-top" />
-              </div>
-              <div className="hero-point" />
-            </div>
+            <figure className="featured-work">
+              <button type="button" className="featured-preview" aria-haspopup="dialog" aria-label="Fluento 프로젝트 상세 보기" onClick={() => setSelectedProject(featuredProject)}>
+                <img src={imageUrl(featuredProject.cover.src)} alt={featuredProject.cover.alt} width={2880} height={1800} />
+              </button>
+              <figcaption>
+                <strong>Fluento · 실시간 교정 UI</strong>
+                <p>대화는 말풍선에, 원문·수정 문장·교정 이유는 상단에 표시합니다.</p>
+                <span className="featured-arrow" aria-hidden="true"><Arrow /></span>
+              </figcaption>
+            </figure>
           </div>
           <dl className="strengths">
             {strengths.map(({ title, text }) => (
