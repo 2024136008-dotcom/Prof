@@ -107,38 +107,53 @@ function Project({ project, onOpen, onClose }) {
       {work.contributions?.length > 0 && <ContributionList items={work.contributions} />}
       <Gallery projectId={project.id} title={`${work.title} 화면`} items={work.gallery || []} layout={work.layout} onOpen={onOpen} />
     </section>)}
-    <button className="project-close" onClick={onClose}>프로젝트 접기 <span aria-hidden="true">−</span></button>
+    <button className="project-close" onClick={onClose}>프로젝트 닫기 <span aria-hidden="true">×</span></button>
   </article>;
 }
 
 const projectFromHash = () => projects.find((project) => `#${project.id}` === window.location.hash)?.id || null;
 
+function ProjectModal({ project, onOpen, onClose }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const dialog = ref.current;
+    const previousFocus = document.activeElement;
+    const previousOverflow = document.body.style.overflow;
+    dialog.showModal();
+    document.body.style.overflow = 'hidden';
+    return () => {
+      dialog.close();
+      document.body.style.overflow = previousOverflow;
+      previousFocus?.focus({ preventScroll: true });
+    };
+  }, [project]);
+  return <dialog ref={ref} className="project-modal" aria-label={`${project.name} 프로젝트 상세`} onCancel={(event) => { event.preventDefault(); onClose(); }} onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}>
+    <div className="project-modal-surface">
+      <div className="project-modal-bar"><span>{project.name}</span><button autoFocus className="project-modal-close" onClick={onClose} aria-label="프로젝트 팝업 닫기">닫기 <span aria-hidden="true">×</span></button></div>
+      <div className="project-modal-body"><Project project={project} onOpen={onOpen} onClose={onClose} /></div>
+    </div>
+  </dialog>;
+}
+
 export default function App() {
   const [selectedImage, setSelectedImage] = useState(null);
-  const [expandedProject, setExpandedProject] = useState(projectFromHash);
-  const projectEntries = useRef({});
+  const [selectedProject, setSelectedProject] = useState(projectFromHash);
+  const previousHash = useRef('');
   useEffect(() => {
-    const updateProject = () => { setSelectedImage(null); setExpandedProject(projectFromHash()); };
+    const updateProject = () => { setSelectedImage(null); setSelectedProject(projectFromHash()); };
     window.addEventListener('hashchange', updateProject);
     return () => window.removeEventListener('hashchange', updateProject);
   }, []);
-  useEffect(() => {
-    if (!expandedProject) return;
-    const frame = requestAnimationFrame(() => {
-      const entry = projectEntries.current[expandedProject];
-      entry?.scrollIntoView({ block: 'start' });
-      entry?.querySelector('summary')?.focus({ preventScroll: true });
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [expandedProject]);
   const selectProject = (id) => {
+    previousHash.current = window.location.hash;
     setSelectedImage(null);
-    setExpandedProject(id);
-    window.location.hash = id || 'projects';
+    setSelectedProject(id);
+    window.location.hash = id;
   };
-  const closeProject = (id) => {
-    selectProject(null);
-    requestAnimationFrame(() => projectEntries.current[id]?.querySelector('summary')?.focus({ preventScroll: true }));
+  const closeProject = () => {
+    setSelectedImage(null);
+    setSelectedProject(null);
+    window.history.replaceState(null, '', window.location.pathname + window.location.search + previousHash.current);
   };
   return <>
     <a className="skip-link" href="#main">본문으로 바로가기</a>
@@ -161,7 +176,7 @@ export default function App() {
         </div>
         <div className="overview-work">
           <div className="overview-work-heading"><h2>참여 프로젝트</h2><span>{projects.length}개의 팀 프로젝트</span></div>
-          <div className="overview-projects">{projects.map((project) => <a className="overview-project" key={project.id} href={`#${project.id}`} onClick={(event) => { event.preventDefault(); selectProject(project.id); }}>
+          <div className="overview-projects">{projects.map((project) => <a className="overview-project" key={project.id} href={`#${project.id}`} aria-haspopup="dialog" onClick={(event) => { event.preventDefault(); selectProject(project.id); }}>
             <div className={`overview-project-image overview-image-${project.id}`}><img src={asset(project.cover.src)} alt={project.cover.alt} fetchPriority="high" /></div>
             <div className="overview-project-text"><div className="overview-project-title"><h3>{project.name}</h3><span aria-hidden="true">+</span></div><p className="overview-team">{project.teamSummary}</p><ul className="overview-task-list">{project.overviewTasks.map((task) => <li key={task}>{task}</li>)}</ul></div>
           </a>)}</div>
@@ -171,15 +186,13 @@ export default function App() {
       <section id="skills" className="skills section-grid" aria-labelledby="skills-title"><div><p className="eyebrow">TOOLKIT</p><h2 id="skills-title">기술스택</h2></div><div><ul className="skill-list">{skills.map((skill) => <li key={skill.name}><span className="skill-mark" aria-hidden="true">{skill.mark}</span><span className="skill-name">{skill.name}</span><span className="skill-context">{skill.context}</span></li>)}</ul><div className="work-environment"><span className="meta-label">프로젝트 환경</span><p><strong>{workEnvironment.name}</strong><span>{workEnvironment.description}</span></p></div></div></section>
       <section id="projects" className="projects" aria-labelledby="projects-title">
         <div className="section-title-row"><div><p className="eyebrow">PROJECTS</p><h2 id="projects-title">참여한 프로젝트</h2></div><p>프로젝트를 선택하면 작업 내용과 이미지를 볼 수 있습니다.</p></div>
-        {projects.map((project) => <details id={project.id} className="project-entry" key={project.id} open={expandedProject === project.id} ref={(node) => { projectEntries.current[project.id] = node; }}>
-          <summary onClick={(event) => { event.preventDefault(); expandedProject === project.id ? closeProject(project.id) : selectProject(project.id); }} aria-controls={`${project.id}-panel`}>
-            <span className="project-entry-name">{project.name}</span><span className="project-entry-role">{project.shortRole}</span><span className="project-entry-action">{expandedProject === project.id ? '접기' : '자세히 보기'}<span className="disclosure-icon" aria-hidden="true" /></span>
-          </summary>
-          {expandedProject === project.id && <div id={`${project.id}-panel`} className="project-panel"><Project project={project} onOpen={setSelectedImage} onClose={() => closeProject(project.id)} /></div>}
-        </details>)}
+        <div className="project-list">{projects.map((project) => <button className="project-entry" key={project.id} aria-haspopup="dialog" onClick={() => selectProject(project.id)}>
+          <span className="project-entry-name">{project.name}</span><span className="project-entry-role">{project.shortRole}</span><span className="project-entry-action">자세히 보기 <span aria-hidden="true">↗</span></span>
+        </button>)}</div>
       </section>
     </main>
     <footer className="site-footer"><div className="footer-inner"><a className="footer-name" href="#top">{profile.name}</a><ExternalLinks links={profile.links} /><a className="back-top" href="#top">맨 위로</a></div></footer>
+    {selectedProject && <ProjectModal key={selectedProject} project={projects.find((project) => project.id === selectedProject)} onOpen={setSelectedImage} onClose={closeProject} />}
     <Lightbox item={selectedImage} onClose={() => setSelectedImage(null)} />
   </>;
 }
