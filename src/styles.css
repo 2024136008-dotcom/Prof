@@ -86,7 +86,7 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
   line-height: 1.2;
   letter-spacing: -.045em;
 }
-.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 2vw, 24px); margin-top: 13px; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 2vw, 24px); margin-top: 13px; }
 .project-card, .case-study {
   --case-bg: #eee9f5;
   --case-accent: #5738a2;
@@ -119,6 +119,7 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
   padding: 0 clamp(20px, 4.4vw, 46px) clamp(20px, 4.4vw, 46px);
 }
 .simus { --case-bg: #e8efe8; --case-accent: #2c614d; --case-line: #c8d7ca; --case-note: #dbe8dd; }
+.hobbist { --case-bg: #f3ebe2; --case-accent: #7c462b; --case-line: #e1cdbd; --case-note: #ead8cb; }
 .case-top { display: grid; align-items: end; grid-template-columns: 1fr 1fr; gap: 24px; }
 .case-category { display: flex; align-items: center; gap: 7px; color: var(--case-accent); font-size: 13px; font-weight: 800; }
 .case-category span { width: 7px; height: 7px; background: currentColor; border-radius: 50%; }
@@ -140,6 +141,9 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
 }
 .image-trigger img { width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: top; }
 .case-study > .project-image .image-trigger img { aspect-ratio: 2.15; }
+.hobbist .image-trigger img { object-fit: contain; object-position: center; }
+.hobbist .image-trigger { background: #3e342f; }
+.case-study.hobbist > .project-image .image-trigger img { max-height: 260px; }
 .zoom {
   position: absolute;
   top: 10px;
@@ -204,6 +208,10 @@ nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: under
 
 @media (max-width: 860px) {
   .shell { width: calc(100% - 48px); }
+}
+
+@media (max-width: 760px) {
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 650px) {

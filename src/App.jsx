@@ -5,7 +5,7 @@ const imageUrl = (path) => import.meta.env.BASE_URL + path;
 
 const skills = [
   { label: '프론트엔드', tools: ['HTML', 'CSS', 'JavaScript', 'React'] },
-  { label: '모바일 앱', tools: ['Flutter'] },
+  { label: '모바일 앱', tools: ['Flutter', 'Dart'] },
   { label: 'UI 디자인', tools: ['Figma'] },
   { label: '3D 모델링 · 도시 환경 구성', tools: ['Blender', 'Unity'] },
 ];
@@ -57,7 +57,7 @@ function ProjectDetails({ project, onOpenImage }) {
       </div>
       <ProjectImage item={project.cover} onOpen={onOpenImage} />
       <dl className="project-facts">
-        <div><dt>팀 구성</dt><dd>{project.team}</dd></div>
+        <div><dt>진행 형태</dt><dd>{project.team}</dd></div>
         <div><dt>내 역할</dt><dd>{project.role}</dd></div>
         <div><dt>사용 도구</dt><dd>{project.tools}</dd></div>
       </dl>
@@ -87,9 +87,11 @@ function ProjectDetails({ project, onOpenImage }) {
           </div>
         </div>
       )}
-      <div className="gallery" aria-label={project.name + ' 화면 모음'}>
-        {project.gallery.map((item) => <ProjectImage key={item.src} item={item} onOpen={onOpenImage} />)}
-      </div>
+      {project.gallery.length > 0 && (
+        <div className="gallery" aria-label={project.name + ' 화면 모음'}>
+          {project.gallery.map((item) => <ProjectImage key={item.src} item={item} onOpen={onOpenImage} />)}
+        </div>
+      )}
       {project.figmaCase && (project.figmaCase.url || project.figmaCase.frames.length > 0) && (
         <section className="figma-case" aria-labelledby={project.id + '-figma'}>
           <div>

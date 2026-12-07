@@ -52,4 +52,20 @@ export const projects = [
       { src: 'images/simus-river-v003-december.webp', alt: '하천 산책로에 배치된 나무, 난간과 NPC', title: '하천 산책로', caption: '팀 실행 화면 · 강변 환경 구성' },
     ],
   },
+  {
+    id: 'hobbist',
+    name: 'Hobbist',
+    category: '개인 프로젝트 · 모바일 앱',
+    title: '취미 아티스트를 위한 온라인 갤러리',
+    summary: '취미 아티스트가 갤러리에 작품을 올리고, 관심 있는 사람이 작품을 둘러보거나 작가에게 메시지를 보낼 수 있는 모바일 앱입니다.',
+    team: '개인 프로젝트',
+    role: '작품 전시와 작가·관람객 간 소통을 연결하는 모바일 앱을 개발했습니다.',
+    tools: 'Flutter · Dart · Node.js · Express · PostgreSQL · Socket.IO',
+    cover: { src: 'images/hobbist-logo.png', alt: '정육면체 모양의 심벌이 들어간 Hobbist 로고', caption: 'Hobbist 로고' },
+    contributions: [
+      { title: '갤러리와 작품 관리', text: '작가가 갤러리를 만들고 작품 사진과 설명을 등록할 수 있습니다. 다른 이용자는 갤러리 목록에서 작품을 찾아 상세 정보를 확인할 수 있습니다.' },
+      { title: '실시간 채팅과 가격 제안', text: '작가와 관심 있는 이용자가 실시간 메시지를 주고받으며, 대화에서 작품 가격을 제안하고 수락하거나 거절할 수 있습니다.' },
+    ],
+    gallery: [],
+  },
 ];
