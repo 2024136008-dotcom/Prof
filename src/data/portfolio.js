@@ -32,7 +32,7 @@ export const projects = [
     team: '초기 3인 · 이후 2인 중심',
     role: '전시용 도시 맵을 재구성하고 건물·소품·환경·NPC 에셋을 제작했습니다. 이벤트 장소와 NPC 이동 동선을 고려해 에셋을 배치하고 도시 지표의 변화를 보여주는 장면을 구성했습니다.',
     tools: 'Blender · Unity',
-    cover: { src: 'images/simus-city-v003-december.webp', alt: '캠퍼스와 도로, 하천을 위에서 본 SIM:US v003 도시 화면', caption: '팀 프로젝트 실행 화면 · 도시 전체' },
+    cover: { src: 'images/simus-city-v003-december.webp', alt: '건물과 도로, 하천을 위에서 본 SIM:US v003 도시 화면', caption: '팀 프로젝트 실행 화면 · 도시 전체' },
     metrics: [
       { value: '30', label: '이벤트 장소' },
       { value: '114', label: '도시 상태 변화 지점' },
@@ -48,7 +48,6 @@ export const projects = [
       text: '전시 직전까지 도시 시뮬레이션을 구동하고 장면과 NPC 동선을 확인했습니다. 맵 완성도와 일부 동선에 보완이 필요해 행사장에서는 설명 패널을 전시했습니다. 아래 이미지는 개발·검증 중에 캡처했습니다.',
     },
     gallery: [
-      { src: 'images/simus-city-v003-december.webp', alt: '캠퍼스와 도로, 하천을 위에서 본 도시 전경', title: '도시 전경', caption: '팀 실행 화면 · 캠퍼스와 주변 도로' },
       { src: 'images/simus-bus-stop-v003-december.webp', alt: '도로 옆 정류장 표지판과 벤치 주변에서 대기 중인 NPC', title: '정류장', caption: '팀 실행 화면 · 정류장 소품과 NPC' },
       { src: 'images/simus-river-v003-december.webp', alt: '하천 산책로에 배치된 나무, 난간과 NPC', title: '하천 산책로', caption: '팀 실행 화면 · 강변 환경 구성' },
     ],
