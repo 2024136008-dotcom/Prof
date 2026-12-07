@@ -165,8 +165,12 @@ export default function App() {
             </div>
             <div className="hero-art" aria-hidden="true">
               <div className="hero-orbit" />
-              <div className="hero-form" />
-              <div className="hero-form hero-form-outline" />
+              <div className="hero-platform" />
+              <div className="hero-sculpture">
+                <div className="hero-slab hero-slab-base" />
+                <div className="hero-slab hero-slab-middle" />
+                <div className="hero-slab hero-slab-top" />
+              </div>
               <div className="hero-point" />
             </div>
           </div>
