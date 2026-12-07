@@ -143,10 +143,12 @@ export default function App() {
         <section className="hero" id="about" tabIndex={-1} aria-labelledby="hero-name">
           <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
           <h1 id="hero-name">손민경</h1>
-          <p className="profile-lead">사용자가 기능을 쉽게 찾고 이용할 수 있도록 화면을 설계하고 구현합니다.</p>
-          <div className="profile-intro">
-            <p>웹에서는 AI 친구 선택부터 영어 대화와 문장 교정까지 이어지는 학습 화면을 만들었습니다. 개인 모바일 앱에서는 작품을 둘러보고 작가와 대화하는 흐름을 구현했습니다.</p>
-            <p>3D 작업에서는 에셋을 제작하고 Unity에서 이벤트 장소와 NPC의 이동 동선을 고려해 도시 환경을 구성했습니다.</p>
+          <div className="profile-copy">
+            <p className="profile-lead">사용자가 기능을 쉽게 찾고 이용할 수 있도록 화면을 설계하고 구현합니다.</p>
+            <div className="profile-intro">
+              <p>웹에서는 AI 친구 선택부터 영어 대화와 문장 교정까지 이어지는 학습 화면을 만들었습니다. 개인 모바일 앱에서는 작품을 둘러보고 작가와 대화하는 흐름을 구현했습니다.</p>
+              <p>3D 작업에서는 에셋을 제작하고 Unity에서 이벤트 장소와 NPC의 이동 동선을 고려해 도시 환경을 구성했습니다.</p>
+            </div>
           </div>
         </section>
         <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
