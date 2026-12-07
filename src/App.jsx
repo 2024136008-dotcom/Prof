@@ -10,6 +10,12 @@ const skills = [
   { label: '3D 모델링 · 도시 환경 구성', tools: ['Blender', 'Unity'] },
 ];
 
+const strengths = [
+  { title: '화면 설계부터 구현까지', text: 'Figma로 화면을 설계하고 React에서 채팅과 문장 교정 UI를 구현했습니다.' },
+  { title: '앱과 서버 연결', text: 'Flutter 앱을 API와 연결해 작품 등록, 실시간 채팅, 주문 흐름을 구성했습니다.' },
+  { title: '3D 환경 제작과 검증', text: 'Blender로 만든 에셋을 Unity에 배치하고 실제 이동 경로를 확인했습니다.' },
+];
+
 function Arrow() {
   return <span aria-hidden="true">↗</span>;
 }
@@ -29,15 +35,17 @@ function ProjectImage({ item, onOpen }) {
 function ProjectCard({ project, onOpen }) {
   return (
     <article className={'project-card ' + project.id} id={project.id} aria-labelledby={project.id + '-title'}>
-      <button type="button" className="image-trigger card-trigger" onClick={() => onOpen(project)} aria-label={project.name + ' 상세 보기'} aria-haspopup="dialog">
+      <div className="card-cover">
         <img src={imageUrl(project.cover.src)} alt={project.cover.alt} />
-        <span className="card-action" aria-hidden="true">상세 보기 <Arrow /></span>
-      </button>
+      </div>
       <div className="card-copy">
         <p className="case-category">{project.category}</p>
         <h3 id={project.id + '-title'}>{project.name}</h3>
-        <p>{project.title}</p>
-        {project.cardDescription && <p className="card-description">{project.cardDescription}</p>}
+        <p className="card-title">{project.title}</p>
+        <p className="card-description">{project.cardDescription}</p>
+        <button type="button" className="card-action" onClick={() => onOpen(project)} aria-label={project.name + ' 상세 보기'} aria-haspopup="dialog">
+          상세 보기 <Arrow />
+        </button>
       </div>
     </article>
   );
@@ -71,14 +79,17 @@ function ProjectDetails({ project, onOpenImage }) {
           ))}
         </dl>
       )}
-      <div className="work-grid">
-        {project.contributions.map(({ title, text }) => (
-          <div className="work-item" key={title}>
-            <h4>{title}</h4>
-            <p>{text}</p>
-          </div>
-        ))}
-      </div>
+      <section className="case-work" aria-labelledby="case-work-title">
+        <h4 id="case-work-title">구현 내용</h4>
+        <div className="work-grid">
+          {project.contributions.map(({ title, text }) => (
+            <div className="work-item" key={title}>
+              <h5>{title}</h5>
+              <p>{text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
       {project.note && (
         <div className="project-note">
           <p className="eyebrow">{project.note.label}</p>
@@ -89,9 +100,12 @@ function ProjectDetails({ project, onOpenImage }) {
         </div>
       )}
       {project.gallery.length > 0 && (
-        <div className="gallery" aria-label={project.name + ' 화면 모음'}>
-          {project.gallery.map((item) => <ProjectImage key={item.src} item={item} onOpen={onOpenImage} />)}
-        </div>
+        <section className="case-gallery" aria-labelledby="case-gallery-title">
+          <h4 id="case-gallery-title">작업 화면</h4>
+          <div className="gallery">
+            {project.gallery.map((item) => <ProjectImage key={item.src} item={item} onOpen={onOpenImage} />)}
+          </div>
+        </section>
       )}
       {project.figmaCase && (project.figmaCase.url || project.figmaCase.frames.length > 0) && (
         <section className="figma-case" aria-labelledby={project.id + '-figma'}>
@@ -141,15 +155,29 @@ export default function App() {
       </header>
       <main className="main-content shell" id="main" tabIndex={-1}>
         <section className="hero" id="about" tabIndex={-1} aria-labelledby="hero-name">
-          <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
-          <h1 id="hero-name">손민경</h1>
-          <div className="profile-copy">
-            <p className="profile-lead">사용자가 기능을 쉽게 찾고 이용할 수 있도록 화면을 설계하고 구현합니다.</p>
-            <div className="profile-intro">
-              <p>웹에서는 AI 친구 선택부터 영어 대화와 문장 교정까지 이어지는 학습 화면을 만들었습니다. 개인 모바일 앱에서는 작품을 둘러보고 작가와 대화하는 흐름을 구현했습니다.</p>
-              <p>3D 작업에서는 에셋을 제작하고 Unity에서 이벤트 장소와 NPC의 이동 동선을 고려해 도시 환경을 구성했습니다.</p>
+          <div className="hero-main">
+            <div className="profile-copy">
+              <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
+              <h1 id="hero-name">손민경</h1>
+              <p className="profile-lead">사용 흐름을 설계하고<br className="desktop-break" /> 실제로 동작하는 화면을 만듭니다.</p>
+              <p className="profile-intro">사용자가 다음에 무엇을 할 수 있는지 화면에서 바로 알 수 있도록 정보의 순서와 기능의 연결을 살핍니다. 웹과 모바일 앱에서는 화면을 설계하고 구현했으며, Unity에서는 도시 환경을 만들고 동선을 검증했습니다.</p>
+              <a className="hero-link" href="#work">프로젝트 보기 <span aria-hidden="true">↓</span></a>
+            </div>
+            <div className="hero-art" aria-hidden="true">
+              <div className="hero-orbit" />
+              <div className="hero-form" />
+              <div className="hero-form hero-form-outline" />
+              <div className="hero-point" />
             </div>
           </div>
+          <dl className="strengths">
+            {strengths.map(({ title, text }) => (
+              <div key={title}>
+                <dt>{title}</dt>
+                <dd>{text}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
         <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
           <h2 id="skills-title">기술 스택</h2>
