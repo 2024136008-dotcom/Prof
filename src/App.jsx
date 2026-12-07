@@ -37,6 +37,7 @@ function ProjectCard({ project, onOpen }) {
         <p className="case-category">{project.category}</p>
         <h3 id={project.id + '-title'}>{project.name}</h3>
         <p>{project.title}</p>
+        {project.cardDescription && <p className="card-description">{project.cardDescription}</p>}
       </div>
     </article>
   );
@@ -132,30 +133,33 @@ export default function App() {
         <div className="shell header-inner">
           <a className="brand" href="#top"><span className="brand-mark" aria-hidden="true">m.</span>손민경</a>
           <nav aria-label="주 메뉴">
+            <a href="#about">소개</a>
             <a href="#skills">기술 스택</a>
             <a href="#work">프로젝트</a>
           </nav>
         </div>
       </header>
       <main className="main-content shell" id="main" tabIndex={-1}>
-        <div className="profile-overview">
-          <section className="hero" aria-labelledby="hero-name">
-            <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
-            <h1 id="hero-name">손민경</h1>
-            <p className="profile-intro">웹 화면을 디자인하고 구현합니다. 3D 에셋을 만들고 Unity에서 도시 환경을 구성한 경험도 있습니다.</p>
-          </section>
-          <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
-            <h2 id="skills-title">기술 스택</h2>
-            <dl className="skill-grid">
-              {skills.map(({ label, tools }) => (
-                <div key={label}>
-                  <dt>{label}</dt>
-                  <dd><ul>{tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        </div>
+        <section className="hero" id="about" tabIndex={-1} aria-labelledby="hero-name">
+          <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
+          <h1 id="hero-name">손민경</h1>
+          <p className="profile-lead">사용자가 기능을 쉽게 찾고 이용할 수 있도록 화면을 설계하고 구현합니다.</p>
+          <div className="profile-intro">
+            <p>웹에서는 AI 친구 선택부터 영어 대화와 문장 교정까지 이어지는 학습 화면을 만들었습니다. 개인 모바일 앱에서는 작품을 둘러보고 작가와 대화하는 흐름을 구현했습니다.</p>
+            <p>3D 작업에서는 에셋을 제작하고 Unity에서 이벤트 장소와 NPC의 이동 동선을 고려해 도시 환경을 구성했습니다.</p>
+          </div>
+        </section>
+        <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
+          <h2 id="skills-title">기술 스택</h2>
+          <dl className="skill-grid">
+            {skills.map(({ label, tools }) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd><ul>{tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></dd>
+              </div>
+            ))}
+          </dl>
+        </section>
         <section className="work" id="work" tabIndex={-1} aria-labelledby="work-title">
           <h2 id="work-title">프로젝트</h2>
           <div className="project-grid">
