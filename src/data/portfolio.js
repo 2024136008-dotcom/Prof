@@ -1,97 +1,56 @@
-// Edit this file to update the portfolio. Public images live in public/images/.
-// Leave links empty until the actual public addresses are available.
-export const profile = {
-  name: '손민경',
-  introduction: '',
-  links: { github: '', email: '' },
-};
-
-export const skills = [
-  { name: 'React', mark: 'R', context: 'Fluento · 화면 구현', group: '프론트엔드' },
-  { name: 'JavaScript', mark: 'JS', context: 'Fluento · 화면 로직', group: '프론트엔드' },
-  { name: 'HTML / CSS', mark: '</>', context: 'Fluento · 화면 구조와 스타일', group: '프론트엔드' },
-  { name: 'Blender', mark: 'B', context: 'SIMUS · 에셋 제작', group: '에셋 제작' },
-  { name: 'Flutter', mark: 'F', context: '앱 UI 제작', group: '앱' },
-];
-
-export const workEnvironment = {
-  name: 'Unity',
-  description: 'SIMUS 에셋이 적용되는 프로젝트 환경',
-};
+const fluentoImages = 'images/fluento';
 
 export const projects = [
   {
     id: 'fluento',
     name: 'Fluento',
-    category: 'UI DESIGN · FRONTEND',
-    shortRole: '화면 디자인 · 프론트엔드',
-    overviewTasks: ['화면 디자인', '계정·친구 UI', '채팅·교정 UI', '커스텀 캐릭터'],
-    teamSummary: '3인 팀 · 팀원',
-    description: 'AI 캐릭터와 영어로 대화하며 학습하는 서비스',
-    team: '3인 팀 프로젝트',
-    position: '팀원',
-    role: '서비스 전반의 화면 디자인과 주요 화면의 프론트엔드 구현을 담당했습니다.',
+    category: 'UI 디자인 · 프론트엔드',
+    title: 'AI 친구와 대화하며 배우는 영어',
+    summary: 'AI 캐릭터를 선택해 영어로 대화하고, 채팅을 이어가면서 문장 교정을 확인하는 학습 서비스입니다.',
+    team: '3인 팀 · 팀원',
+    role: '로그인·회원가입, AI 친구·커스텀 캐릭터, 채팅 목록·대화·교정, 설정 화면의 UI 디자인과 프론트엔드 구현을 담당했습니다. 홈과 오답노트는 다른 팀원이 담당했습니다.',
+    tools: 'React · JavaScript · CSS · Figma',
+    cover: { src: fluentoImages + '/04-live-correction.png', alt: '채팅 상단에 실시간 문장 교정 결과를 보여주는 Fluento PC 화면', caption: 'PC 웹 구현 화면 · 채팅과 실시간 교정' },
     contributions: [
-      '서비스 전반의 화면 디자인',
-      '로그인·회원가입 화면 구현',
-      'AI 친구 선택·추가 및 커스텀 캐릭터 설정 화면 구현',
-      'AI 채팅과 실시간 교정 결과 표시 UI 구현',
+      { title: '대화 중에도 확인할 수 있는 교정 창', text: '채팅 상단에 교정 영역을 두고 원문, 수정 문장, 교정 이유를 한곳에 표시했습니다. 서버가 보내는 AI 응답은 채팅 말풍선에 순차적으로 표시하고, 교정 결과가 도착하면 상단 영역을 갱신하도록 연결했습니다.' },
+      { title: '추천 친구 선택부터 캐릭터 만들기까지', text: '추천 친구의 역할과 성격을 카드에서 비교할 수 있도록 구성했습니다. 커스텀 화면에서는 이름, 프로필 이미지, 직업, 성격을 설정해 학습자가 원하는 대화 상대를 만들 수 있도록 했습니다.' },
     ],
-    technologies: ['React', 'JavaScript', 'CSS', 'Vite'],
-    cover: {
-      src: 'images/fluento/03-ai-chat.png',
-      alt: 'Fluento에서 AI 캐릭터 Alex와 영어로 대화하는 화면',
-      title: 'AI 캐릭터와 대화',
-      caption: '담당 화면 · AI 캐릭터와 영어로 대화하는 채팅 UI',
-    },
-    galleryTitle: '화면을 따라 보는 작업',
-    galleryDescription: '담당한 화면과 서비스 전체 흐름을 함께 소개합니다.',
+    // Add the existing Figma URL and/or exported frames here to publish this section.
+    figmaCase: { url: '', summary: '', frames: [] },
     gallery: [
-      { id: 'dashboard', category: '서비스 개요', title: '홈 대시보드', src: 'images/fluento/01-dashboard.png', alt: 'Fluento 홈의 학습 현황, 오늘의 목표와 대화 시작 화면', caption: '프로젝트 전체 화면 · 학습 현황과 오늘의 목표', scope: 'context' },
-      { id: 'friends', category: '친구', title: 'AI 친구 추가', src: 'images/fluento/02-ai-friends.png', alt: 'AI 친구를 선택하고 추가할 수 있는 Fluento 친구 추가 화면', caption: '담당 화면 · AI 친구 선택과 추가 UI' },
-      { id: 'chat', category: '채팅', title: 'AI 채팅', src: 'images/fluento/03-ai-chat.png', alt: 'AI 캐릭터와 영어 메시지를 주고받는 Fluento 채팅 화면', caption: '담당 화면 · 영어 대화 채팅 UI' },
-      { id: 'correction', category: '채팅', title: '실시간 교정 표시', src: 'images/fluento/04-live-correction.png', alt: '영어 문장의 교정 결과와 설명을 채팅 상단에 표시한 화면', caption: '담당 화면 · 교정 결과를 보여주는 프론트엔드 UI' },
-      { id: 'wrong-answer', category: '서비스 개요', title: '오답노트', src: 'images/fluento/05-wrong-answer-notes.png', alt: '영어 문장의 오답, 교정문과 설명을 모아 보여주는 Fluento 오답노트 화면', caption: '프로젝트 전체 화면 · 학습 내용 복습', scope: 'context' },
-      { id: 'custom', category: '캐릭터', title: '나만의 AI 친구 만들기', src: 'images/fluento/06-custom-friend.png', alt: '프로필 이미지, 이름, 성별, 직업과 성격을 설정하는 AI 친구 만들기 화면', caption: '담당 화면 · 커스텀 AI 친구 설정 UI' },
+      { src: fluentoImages + '/02-ai-friends.png', alt: '캐릭터별 역할과 성격을 카드에 배치한 AI 친구 선택 화면', title: 'AI 친구 추가', caption: '담당 화면 · 추천 캐릭터 탐색' },
+      { src: fluentoImages + '/03-ai-chat.png', alt: 'AI 친구와 영어 메시지를 주고받는 채팅 화면', title: '영어 대화', caption: '담당 화면 · AI 친구와 영어 대화' },
+      { src: fluentoImages + '/06-custom-friend.png', alt: '프로필 이미지와 캐릭터의 이름, 직업, 성격을 입력하는 화면', title: '커스텀 캐릭터', caption: '담당 화면 · 캐릭터 설정' },
     ],
-    // Fill this section later, then set published to true to show it inside Fluento.
-    additionalWork: [
-      { id: 'mobile-ui', title: '모바일 UI 개선', published: false, description: '', contributions: [], gallery: [], layout: 'mobile' },
-    ],
-    links: { github: '', demo: '' },
   },
   {
     id: 'simus',
-    name: 'SIMUS',
-    category: '3D ASSET · ENVIRONMENT',
-    shortRole: '에셋 제작 · 기타 보조',
-    overviewTasks: ['건물·소품 제작', '환경 에셋', 'NPC 에셋', '프로젝트 보조'],
-    teamSummary: '2인 중심 · 초기 3인 · 팀원',
-    description: '참여자의 선택과 도시 상태를 웹과 Unity 도시 시각화로 연결하는 프로젝트',
-    team: '2인 중심 진행 · 초기 3인 구성',
-    position: '팀원',
-    role: '건물·소품·환경·NPC 등 전반적인 에셋 제작과 기타 보조 작업을 담당했습니다.',
-    contributions: ['건물 에셋 제작', '소품 에셋 제작', '환경 에셋 제작', 'NPC 에셋 제작', '프로젝트 보조 작업'],
-    technologies: ['Blender'],
-    environment: 'Unity · 에셋 적용 환경',
-    cover: {
-      src: 'images/simus-city-v003-december.webp',
-      alt: 'SIMUS v003 실제 실행 화면의 도시 건물과 캠퍼스, 도로와 하천',
-      title: '도시 실행 화면',
-      caption: '프로젝트 실행 화면 · CityMasterplan v003 개발·검증 장면',
-    },
-    galleryTitle: '도시를 이루는 요소들',
-    galleryDescription: '12월 검증 자료의 실제 실행 장면입니다. 분류별 개별 제작물 공간은 별도로 마련했습니다.',
-    defaultGalleryCategory: '실행 장면',
-    gallery: [
-      { id: 'city-live', category: '실행 장면', title: '도시와 캠퍼스', src: 'images/simus-city-v003-december.webp', alt: 'v003 도시의 건물과 캠퍼스가 표시된 실제 실행 장면', caption: '프로젝트 맥락 · 12월 v003 결과 화면 검증 자료', scope: 'context' },
-      { id: 'bus-stop-live', category: '실행 장면', title: '정류장의 NPC와 소품', src: 'images/simus-bus-stop-v003-december.webp', alt: '정류장 표지판과 벤치, 대기 NPC가 배치된 v003 실행 장면', caption: '프로젝트 실행 화면 · 정류장과 NPC 배치', scope: 'context' },
-      { id: 'river-live', category: '실행 장면', title: '하천과 주변 환경', src: 'images/simus-river-v003-december.webp', alt: '하천의 산책로, 나무, 난간, 소품과 NPC가 표시된 v003 실행 장면', caption: '프로젝트 맥락 · 강변 연출 보완 검증 장면', scope: 'context' },
-      { id: 'buildings', category: '건물', title: '건물 에셋', src: '', alt: '직접 제작한 건물 에셋 이미지', caption: '', placeholder: '건물 이미지' },
-      { id: 'props', category: '소품', title: '소품 에셋', src: '', alt: '직접 제작한 소품 에셋 이미지', caption: '', placeholder: '소품 이미지' },
-      { id: 'environment', category: '환경', title: '환경 구성', src: '', alt: '직접 제작한 환경 구성 이미지', caption: '', placeholder: '환경 이미지' },
-      { id: 'npc', category: 'NPC', title: 'NPC 에셋', src: '', alt: '직접 제작한 NPC 에셋 이미지', caption: '', placeholder: 'NPC 이미지' },
+    name: 'SIM:US',
+    category: '3D 에셋 · 도시 환경',
+    title: '참여자의 선택을 도시 풍경으로',
+    summary: '참여자가 웹에서 내린 선택으로 도시 상태가 달라지고, 그 결과를 Unity 도시 화면에서 확인하는 팀 프로젝트입니다.',
+    team: '초기 3인 · 이후 2인 중심',
+    role: '전시용 도시 맵을 재구성하고 건물·소품·환경·NPC 에셋을 제작했습니다. 이벤트 장소와 NPC 이동 동선을 고려해 에셋을 배치하고 도시 지표의 변화를 보여주는 장면을 구성했습니다.',
+    tools: 'Blender · Unity',
+    cover: { src: 'images/simus-city-v003-december.webp', alt: '캠퍼스와 도로, 하천을 위에서 본 SIM:US v003 도시 화면', caption: '팀 프로젝트 실행 화면 · 도시 전체' },
+    metrics: [
+      { value: '30', label: '이벤트 장소' },
+      { value: '114', label: '도시 상태 변화 지점' },
+      { value: '60', label: '쓰레기 배치 지점' },
     ],
-    links: { github: '', demo: '' },
+    contributions: [
+      { title: '이벤트와 NPC 동선을 고려한 도시 맵', text: '건물, 도로, 공원, 상업시설을 배치하면서 30개 이벤트 장소를 함께 고려했습니다. 정류장과 하천 산책로처럼 NPC가 대기하거나 이동하는 곳의 주변 소품과 환경을 구성했습니다.' },
+      { title: '도시 지표를 거리에서 읽을 수 있도록', text: '청결도는 인도와 정류장 주변의 쓰레기, 오염도는 차량과 건물의 배기가스, 치안은 낙서와 통제 구역으로 표현했습니다. 행복도는 벤치에서 쉬거나 공원에서 산책하고 대화하는 NPC 모습으로 보여주었습니다.' },
+    ],
+    note: {
+      label: '프로젝트 결과',
+      title: '전시 준비와 실행 검증',
+      text: '전시 직전까지 도시 시뮬레이션을 구동하고 장면과 NPC 동선을 확인했습니다. 맵 완성도와 일부 동선에 보완이 필요해 행사장에서는 설명 패널을 전시했습니다. 아래 이미지는 개발·검증 중에 캡처했습니다.',
+    },
+    gallery: [
+      { src: 'images/simus-city-v003-december.webp', alt: '캠퍼스와 도로, 하천을 위에서 본 도시 전경', title: '도시 전경', caption: '팀 실행 화면 · 캠퍼스와 주변 도로' },
+      { src: 'images/simus-bus-stop-v003-december.webp', alt: '도로 옆 정류장 표지판과 벤치 주변에서 대기 중인 NPC', title: '정류장', caption: '팀 실행 화면 · 정류장 소품과 NPC' },
+      { src: 'images/simus-river-v003-december.webp', alt: '하천 산책로에 배치된 나무, 난간과 NPC', title: '하천 산책로', caption: '팀 실행 화면 · 강변 환경 구성' },
+    ],
   },
 ];
