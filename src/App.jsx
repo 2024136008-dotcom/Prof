@@ -2,7 +2,6 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { projects } from './data/portfolio';
 
 const imageUrl = (path) => import.meta.env.BASE_URL + path;
-const featuredProject = projects.find(({ id }) => id === 'fluento');
 
 const skills = [
   { label: '프론트엔드', tools: ['HTML', 'CSS', 'JavaScript', 'React'] },
@@ -11,10 +10,10 @@ const skills = [
   { label: '3D 모델링 · 도시 환경 구성', tools: ['Blender', 'Unity'] },
 ];
 
-const strengths = [
-  { title: '화면 사이의 흐름 설계', text: 'Fluento에서 추천 캐릭터 선택, 대화 시작, 채팅 목록으로 돌아가는 과정을 하나로 연결했습니다.' },
-  { title: '실시간 데이터의 화면 반영', text: 'SSE로 들어오는 답변은 말풍선에 쌓고, 문법 평가가 도착하면 상단 교정 창을 따로 갱신했습니다.' },
-  { title: '목록과 상태를 다루는 모바일 UI', text: 'Hobbist에서 갤러리 검색과 추가 로딩, 채팅 내역 불러오기, 가격 제안의 상태 표시를 구현했습니다.' },
+const approach = [
+  { title: '사용자가 하려는 일부터 정리합니다', text: '화면에 들어온 사람이 무엇을 찾고 어떤 행동을 해야 하는지 살핍니다. 자주 쓰는 기능과 중요한 안내가 먼저 보이도록 배치합니다.' },
+  { title: '데이터가 달라질 때의 화면도 설계합니다', text: '데이터를 기다릴 때, 결과가 비었을 때, 입력에 실패했을 때 어떤 안내를 보여줄지 정합니다. 사용자가 다음 행동을 판단할 수 있게 상태를 표시합니다.' },
+  { title: '직접 눌러보며 화면 사이를 확인합니다', text: 'API를 연결한 뒤 입력, 전송, 결과 확인까지 직접 따라가 봅니다. 새 데이터가 들어와도 보고 있던 내용이나 다음 행동이 묻히지 않는지 확인합니다.' },
 ];
 
 function Arrow() {
@@ -167,29 +166,21 @@ export default function App() {
             <div className="profile-copy">
               <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
               <h1 id="hero-name">손민경</h1>
-              <p className="profile-lead">사용자 흐름을 설계하고<br className="desktop-break" /> 서버 데이터를 화면에 연결합니다.</p>
-              <p className="profile-intro">Figma로 설계한 영어 학습 화면을 React로 구현했습니다. 대화를 이어가면서 교정 결과를 확인할 수 있게 했고, Flutter 개인 앱에서는 작품 탐색부터 작가와의 대화, 주문까지 연결했습니다.</p>
-              <a className="hero-link" href="#work">프로젝트 보기 <span aria-hidden="true">↓</span></a>
+              <p className="profile-lead">다음에 무엇을 하면 되는지<br className="desktop-break" /> 알 수 있는 화면을 만듭니다.</p>
+              <p className="profile-intro">화면에 들어온 사용자가 가장 먼저 확인해야 할 정보와 눌러야 할 버튼을 생각합니다. Figma에서 화면 사이의 흐름을 잡고, React나 Flutter로 옮기면서 입력과 서버 응답에 따라 화면이 어떻게 바뀌어야 할지 함께 구현합니다.</p>
             </div>
-            <figure className="featured-work">
-              <button type="button" className="featured-preview" aria-haspopup="dialog" aria-label="Fluento 프로젝트 상세 보기" onClick={() => setSelectedProject(featuredProject)}>
-                <img src={imageUrl(featuredProject.cover.src)} alt={featuredProject.cover.alt} width={2880} height={1800} />
-              </button>
-              <figcaption>
-                <strong>Fluento · 실시간 교정 UI</strong>
-                <p>대화는 말풍선에, 원문·수정 문장·교정 이유는 상단에 표시합니다.</p>
-                <span className="featured-arrow" aria-hidden="true"><Arrow /></span>
-              </figcaption>
-            </figure>
+            <section className="approach" aria-labelledby="approach-title">
+              <h2 id="approach-title">프론트엔드 작업 방식</h2>
+              <dl>
+                {approach.map(({ title, text }) => (
+                  <div key={title}>
+                    <dt>{title}</dt>
+                    <dd>{text}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
           </div>
-          <dl className="strengths">
-            {strengths.map(({ title, text }) => (
-              <div key={title}>
-                <dt>{title}</dt>
-                <dd>{text}</dd>
-              </div>
-            ))}
-          </dl>
         </section>
         <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
           <h2 id="skills-title">기술 스택</h2>
