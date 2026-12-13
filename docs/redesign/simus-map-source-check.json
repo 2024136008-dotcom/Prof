@@ -1,0 +1,16 @@
+[
+  {
+    "asset": "SIMUS_City_Masterplan_v003_QualityPass.fbx",
+    "library": "C:\\Project\\simus\\assets\\library\\maps\\city_masterplan_v003\\exchange\\SIMUS_City_Masterplan_v003_QualityPass.fbx",
+    "sceneAsset": "C:\\Project\\simus\\unity\\Assets\\SIMUS\\Scenes\\city_masterplan_v003\\models\\SIMUS_City_Masterplan_v003_QualityPass.fbx",
+    "identical": true,
+    "sha256": "a6c48c4794b994f076b2ceb61d83dbb7840f816ceeeb3b53fbc465a8ba52d50c"
+  },
+  {
+    "asset": "SIMUS_Event_Places_v001.fbx",
+    "library": "C:\\Project\\simus\\assets\\library\\maps\\city_masterplan_v003\\exchange\\SIMUS_Event_Places_v001.fbx",
+    "sceneAsset": "C:\\Project\\simus\\unity\\Assets\\SIMUS\\Scenes\\city_masterplan_v003\\event_places\\SIMUS_Event_Places_v001.fbx",
+    "identical": true,
+    "sha256": "317149cff95b97e094942c8d69ea62e22dba8f770874438bb7d9f9f57cd5bdde"
+  }
+]

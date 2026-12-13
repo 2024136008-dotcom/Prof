@@ -1,0 +1,1797 @@
+{
+  "scene": "C:\\Project\\simus\\unity\\Assets\\SIMUS\\Scenes\\city_masterplan_v003\\CityMasterplan_v003_EventPlaces.unity",
+  "references": [
+    {
+      "guid": "561e6b9b533604c3397764423f4e2f91",
+      "path": "SIMUS/Runtime/CityStatePoller.cs"
+    },
+    {
+      "guid": "052616461851aad4286b57c58d64bd3e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/EventPlaces_NavMesh.asset"
+    },
+    {
+      "guid": "17df81d61dc1e0348a3598563b8c5203",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/SIMUS_Event_Places_v001.fbx"
+    },
+    {
+      "guid": "fdd63fdeea0025a479210f33ce8d55eb",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_000.mat"
+    },
+    {
+      "guid": "d85f8ed14187d8d4d90a6e23f425eb0c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_001.mat"
+    },
+    {
+      "guid": "94f6282ac5c57044083cf166807c47d9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_002.mat"
+    },
+    {
+      "guid": "7cee3d78690e7b141875265a6d6a7da1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_003.mat"
+    },
+    {
+      "guid": "0dfb7c75ea5333d41817923808329679",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_004.mat"
+    },
+    {
+      "guid": "6f5f5850b44328c40a79976a19315d18",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_005.mat"
+    },
+    {
+      "guid": "5474bb1ef75ef824cb8fc65f640c8f8c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_006.mat"
+    },
+    {
+      "guid": "537992c59849c534883901e702b95cf2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_007.mat"
+    },
+    {
+      "guid": "1e9212d9a3793784c9aee60ef0558e5d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_008.mat"
+    },
+    {
+      "guid": "8f091e2cb3b428a48a0688ffdf589654",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_009.mat"
+    },
+    {
+      "guid": "0ed89457f9320f74787c5d75d4955eab",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_010.mat"
+    },
+    {
+      "guid": "574c076c671690a4f99a79cf99beb4f6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_011.mat"
+    },
+    {
+      "guid": "1a72ca7bf461aa14ab75c9b8bd6fd8b5",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_012.mat"
+    },
+    {
+      "guid": "feefce35b1ab2c741ae47bd288cb44c6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_013.mat"
+    },
+    {
+      "guid": "8e04fe0409a27ae4f9d693772052352d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_014.mat"
+    },
+    {
+      "guid": "29c33c32b5317aa4783ab11673c5bc5b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_015.mat"
+    },
+    {
+      "guid": "7a68411dd6149ba4f9cf6bd5892a3dd6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_016.mat"
+    },
+    {
+      "guid": "fce77f935dd6dc44287016e7a49f6ac8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_017.mat"
+    },
+    {
+      "guid": "0aa9ec608630cac458a822b9c4cf14b0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_018.mat"
+    },
+    {
+      "guid": "284f1973e7efdc34a9edabac67830731",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_019.mat"
+    },
+    {
+      "guid": "50c8cbdc469fdcd44a318026f14b928a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_020.mat"
+    },
+    {
+      "guid": "1a82b531e3b57a44d82d09af5ac1a392",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_021.mat"
+    },
+    {
+      "guid": "33023643271eaee40b2c3f54df847f58",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_022.mat"
+    },
+    {
+      "guid": "30d85381ffdcd6f40b8c684446f993e6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_023.mat"
+    },
+    {
+      "guid": "0b28ad12864d1554a8893790dc50d513",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_024.mat"
+    },
+    {
+      "guid": "6f81dbb2759b74847a9a5377900012cb",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_025.mat"
+    },
+    {
+      "guid": "260cd50c9bc45114983c6ffa390a502d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_026.mat"
+    },
+    {
+      "guid": "4140ff8afd7d24a448597d6917829a48",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_027.mat"
+    },
+    {
+      "guid": "4a4485f296371e1409cae84e8002b4a3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_028.mat"
+    },
+    {
+      "guid": "3ece139549dfffe4faee27f14db15f99",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_029.mat"
+    },
+    {
+      "guid": "b6ea46bdad159b540b6df2183aa64e7a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_030.mat"
+    },
+    {
+      "guid": "80cd9428ccee5114b9df586c3c962ac0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_031.mat"
+    },
+    {
+      "guid": "bde190140f20903468e2163c89e17b11",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_032.mat"
+    },
+    {
+      "guid": "1703b01427fc46c4ab583be47477b383",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_033.mat"
+    },
+    {
+      "guid": "efdff1d980805fc49a6812bd0ab5ea53",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_034.mat"
+    },
+    {
+      "guid": "486ff70efed306d4a8fa5dc778415afd",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_035.mat"
+    },
+    {
+      "guid": "74db6cabd499ea848a8dfd105439068c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_036.mat"
+    },
+    {
+      "guid": "d37e96b46c5f8f94f9c441c6a4aa1d1e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_037.mat"
+    },
+    {
+      "guid": "f9089108251576b41bc41ab42aad9c18",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_038.mat"
+    },
+    {
+      "guid": "d5ae9fbbc4fd5424db6ce25e682a5499",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_039.mat"
+    },
+    {
+      "guid": "e7f900d304dafa744aa1145e54e4951d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_040.mat"
+    },
+    {
+      "guid": "a95ba3693f26a344ebe38dc16602f916",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_041.mat"
+    },
+    {
+      "guid": "b41e820cf3ab33649abd30502bba1924",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_042.mat"
+    },
+    {
+      "guid": "880b3973a71b8ba439427202f69b5db6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_043.mat"
+    },
+    {
+      "guid": "c1a7492b681c5b9469dc5371256c9b5c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_044.mat"
+    },
+    {
+      "guid": "0762597d7c2ece74da4fd21f3561828f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_045.mat"
+    },
+    {
+      "guid": "ee0ec67d425a55f49a4dffdbafab8ee7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_046.mat"
+    },
+    {
+      "guid": "9125d415320d64e408d2816e833a76a2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_047.mat"
+    },
+    {
+      "guid": "b9d751ecc282050418a55300fc131efc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_048.mat"
+    },
+    {
+      "guid": "4cf7b4799d376514793e3b138dcc7e0b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_049.mat"
+    },
+    {
+      "guid": "58719af27adf3554a801d4dc9c775c73",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_050.mat"
+    },
+    {
+      "guid": "d530e2684dc6b104a84eeea29de138a7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_051.mat"
+    },
+    {
+      "guid": "56699965b683ac145a20f126fb845f3e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_052.mat"
+    },
+    {
+      "guid": "f0cf1d87a76cfd247bf847bdd4835d65",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_053.mat"
+    },
+    {
+      "guid": "48480ced5c28e6645a77bc7aab8445b5",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_054.mat"
+    },
+    {
+      "guid": "cae433ac5234fe64c9304fc2bf221db8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_055.mat"
+    },
+    {
+      "guid": "dffd9361ddec0004db75ab5f706f9204",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_056.mat"
+    },
+    {
+      "guid": "faf99ec7e9b46304db3432a4a18a63ff",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_057.mat"
+    },
+    {
+      "guid": "246c4118a9e1f0941b7802f75a5df33b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_058.mat"
+    },
+    {
+      "guid": "4e299a521e22eb54296531d00bbb3f7b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_059.mat"
+    },
+    {
+      "guid": "19cbdd0bc1b7a8642b2c577c58461593",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_060.mat"
+    },
+    {
+      "guid": "fddfa5ee953d32e4f9bcefe84b99c899",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_061.mat"
+    },
+    {
+      "guid": "a7b979ebf27dc7847a54ef3b29f92c05",
+      "path": "SIMUS/Scenes/city_masterplan_v003/event_places/materials/EventMat_062.mat"
+    },
+    {
+      "guid": "63b07f3c666ae1246a30c05462cde871",
+      "path": "SIMUS/Scenes/city_masterplan_v003/models/SIMUS_City_Masterplan_v003_QualityPass.fbx"
+    },
+    {
+      "guid": "b03b37fe0a98d8349965567b5426e25e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/EntranceApron.asset"
+    },
+    {
+      "guid": "ecd99b6a97cad3342aad96b4246f2c47",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_000.mat"
+    },
+    {
+      "guid": "9a0d1530c71719447842da454a30d0e9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_001.mat"
+    },
+    {
+      "guid": "5163a452fedff0e47b99f33714291cf8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_002.mat"
+    },
+    {
+      "guid": "b05868194f4c1124f82dfc57daee4861",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_003.mat"
+    },
+    {
+      "guid": "08e10dc9cf80f254da109d44d7b0daaf",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_004.mat"
+    },
+    {
+      "guid": "749261e507526f645b1f2b9fbf7dc7bf",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_005.mat"
+    },
+    {
+      "guid": "39836f75814576446a4512c97c2d845f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_006.mat"
+    },
+    {
+      "guid": "34535b52f468aae478b03dee51f060c1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_007.mat"
+    },
+    {
+      "guid": "fcd7d9a430180c242bdafb304ba11bbb",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_008.mat"
+    },
+    {
+      "guid": "d21b4e93e36c91a44b014b54a267d7df",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_009.mat"
+    },
+    {
+      "guid": "c155cefbd893a9440a60ce25352d0038",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_010.mat"
+    },
+    {
+      "guid": "a3596ac0d4849604c82390580572ce14",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_011.mat"
+    },
+    {
+      "guid": "fb61bc69541118a4baccc50d9380bdaa",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_012.mat"
+    },
+    {
+      "guid": "c357d83ea2fc9c64abc413bfd0bd6212",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_013.mat"
+    },
+    {
+      "guid": "1afa33fa2c682d74ba817aaff389543d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_014.mat"
+    },
+    {
+      "guid": "36c9d92aeee83594eb30d017dfdd99d2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_015.mat"
+    },
+    {
+      "guid": "7648d98455966f143990d3dd70e9ba92",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_016.mat"
+    },
+    {
+      "guid": "7dbe2f42676ef9046b5703d0cb7cb257",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_017.mat"
+    },
+    {
+      "guid": "fb4ba1eb178723042b2226866c13764a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_018.mat"
+    },
+    {
+      "guid": "078b6730a1f617848be2a332040b78c0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_019.mat"
+    },
+    {
+      "guid": "0970c27be38ffce42b05bf231c17f408",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_020.mat"
+    },
+    {
+      "guid": "66ffdc15e3a380b428169f9deae6de26",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_021.mat"
+    },
+    {
+      "guid": "5de0dee418d9798419891f52c9feece4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_022.mat"
+    },
+    {
+      "guid": "d1ccb71d70d261d4fba66391307d5790",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_023.mat"
+    },
+    {
+      "guid": "f734f58721995ae4798165c4627fda6d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_024.mat"
+    },
+    {
+      "guid": "e79f5b31c6645d5438f434ce20a19768",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_025.mat"
+    },
+    {
+      "guid": "39acda5bdbcea294c98c83ae11128a79",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_026.mat"
+    },
+    {
+      "guid": "66602c77067d7c046bac4ed4a90e7a16",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_027.mat"
+    },
+    {
+      "guid": "d0375ea3d90a1314daeae51078d1dc2a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_028.mat"
+    },
+    {
+      "guid": "f9a9511b9e820894697808d69274cf16",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_029.mat"
+    },
+    {
+      "guid": "606265c6df01a0b41a83ef43456b562d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_030.mat"
+    },
+    {
+      "guid": "e94e6cfd292d9e347b679537d6a31e04",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_031.mat"
+    },
+    {
+      "guid": "dc0f9e81829a3074e903cc208c57d0ba",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_032.mat"
+    },
+    {
+      "guid": "6efe29d331af531459cb69681389c636",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_033.mat"
+    },
+    {
+      "guid": "a540c79606e772a4da64c36a4cf8fb24",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_034.mat"
+    },
+    {
+      "guid": "9bd3eb6ab94fa9e44b6edf083fec6d3f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_035.mat"
+    },
+    {
+      "guid": "56a8d6088336d5541bd5bfbd3be772a4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_036.mat"
+    },
+    {
+      "guid": "686b2ac6faac77b46a664695b437f512",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_037.mat"
+    },
+    {
+      "guid": "7b15ecc5c040f314c902696bde0f5e1a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_038.mat"
+    },
+    {
+      "guid": "28e69e31a95b2f94b85cbb9a9a9926d4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_039.mat"
+    },
+    {
+      "guid": "aba460b68e8686942850487f412ec7e6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_040.mat"
+    },
+    {
+      "guid": "77c040bba9a72814496cea13298c5a4a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_041.mat"
+    },
+    {
+      "guid": "1ec5294dd32c182429b55dafd5c54951",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_042.mat"
+    },
+    {
+      "guid": "98d40ef050116f54b82ee2a9ed71c269",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_043.mat"
+    },
+    {
+      "guid": "ce16d3d513dea45449dd41b6a99bfe07",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_044.mat"
+    },
+    {
+      "guid": "f7d1b7fce005bca43a7a0354fa0b9253",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_045.mat"
+    },
+    {
+      "guid": "cdc8a5401d8474647bcf1ef3632b8173",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_046.mat"
+    },
+    {
+      "guid": "247c5874980f3d843b08fa67f3f8fb1d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_047.mat"
+    },
+    {
+      "guid": "14b4c7556ec79c641a7e1da6a4c2bbf2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_048.mat"
+    },
+    {
+      "guid": "4eb2d35656ea4034c9df2780aeb368af",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_049.mat"
+    },
+    {
+      "guid": "05c78e09034cad347ac81340970aee59",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_050.mat"
+    },
+    {
+      "guid": "27eab7edc8c9a634eb40ff01203b4437",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_051.mat"
+    },
+    {
+      "guid": "1a0843166fc2cb040a871b30033ddb5e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_052.mat"
+    },
+    {
+      "guid": "60806ddf22c202d4794a8e3965b1c9aa",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_053.mat"
+    },
+    {
+      "guid": "9e48c4b1b8edf6f43a2c84894af5e5ae",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_054.mat"
+    },
+    {
+      "guid": "f4542bdd1ceac4f4a8fb68be6761e6e1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_055.mat"
+    },
+    {
+      "guid": "c8b8d1a9e5946504b81cc5ca0120e87a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_056.mat"
+    },
+    {
+      "guid": "b9ed5527d42675c42ae9b58cea4a85bb",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_057.mat"
+    },
+    {
+      "guid": "b8578be34c5adcb4eb6c2f14e5fa1388",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_058.mat"
+    },
+    {
+      "guid": "16cf1fa69c11a8346aa5fde26355d9da",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_059.mat"
+    },
+    {
+      "guid": "e0c256318e70da642b06e6cd5d1cc516",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_060.mat"
+    },
+    {
+      "guid": "3cb9a6d53dfb93042b0b17b037f9429b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_061.mat"
+    },
+    {
+      "guid": "4b577a73d29fe804082bbb0cf2e76c07",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_062.mat"
+    },
+    {
+      "guid": "820a8302c5c08814bbdba8668f739353",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_063.mat"
+    },
+    {
+      "guid": "1164308064dd14a44a0f2f904e73f6c3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_064.mat"
+    },
+    {
+      "guid": "f3d864f4fff273c4691330ce7ae22a6d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_065.mat"
+    },
+    {
+      "guid": "e51d2c53396d64c46a29ec08f57456bf",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_066.mat"
+    },
+    {
+      "guid": "b1861110b73657646a76dc672d52190e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_067.mat"
+    },
+    {
+      "guid": "b1fc756982e0d4a45a48d42af26c0a0a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_068.mat"
+    },
+    {
+      "guid": "f151e51a69656294ba6de1e8c29191b3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_069.mat"
+    },
+    {
+      "guid": "80dd217fb55ae9d42bf304c0b57fc9dd",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_070.mat"
+    },
+    {
+      "guid": "a0f2d34fb0a6bb74ba5118eb8dcd123f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_071.mat"
+    },
+    {
+      "guid": "3e3c1c4d5327fe44ba47ca47289bbc6c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_072.mat"
+    },
+    {
+      "guid": "8b1a134ba22b6ea4db19802d18973472",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_073.mat"
+    },
+    {
+      "guid": "2cdd69628ef97a04eba10dbe1cdde1b7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_074.mat"
+    },
+    {
+      "guid": "89e2053476c363e448a1806822b04499",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_075.mat"
+    },
+    {
+      "guid": "f12683eead937d141a7add81183add60",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_076.mat"
+    },
+    {
+      "guid": "6304d13eb07cd0c4f815f2bfd55dc585",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_077.mat"
+    },
+    {
+      "guid": "5974c13f034798148a54d2f81c77cf0a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_078.mat"
+    },
+    {
+      "guid": "1bc696e2c12d7c94382f21c524f10e4a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_079.mat"
+    },
+    {
+      "guid": "c55b12548714c8e48bda465bd390a627",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_080.mat"
+    },
+    {
+      "guid": "028ab0cabd73de1439240f7111c4bf07",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_081.mat"
+    },
+    {
+      "guid": "b932eb1dae780a94ba04957bd355a82d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_082.mat"
+    },
+    {
+      "guid": "a6d6fef61cd5e494ba911f015f30c3ba",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_083.mat"
+    },
+    {
+      "guid": "70fb5bb98df59e941ae3caefbbbe3b17",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_084.mat"
+    },
+    {
+      "guid": "4ee6ec1e22e2c40469f72fb9efe8736b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_085.mat"
+    },
+    {
+      "guid": "b9771a6661988db4daf73e99dba25753",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_086.mat"
+    },
+    {
+      "guid": "31f9ace87861c5d40ac2852883d7153d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_087.mat"
+    },
+    {
+      "guid": "5f232dc65738f4742a888dd032111ef0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_088.mat"
+    },
+    {
+      "guid": "87370bf95b605e545aa63b3cf0e71827",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_089.mat"
+    },
+    {
+      "guid": "f90116dddde2b274bbd61ec8998edcb8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_090.mat"
+    },
+    {
+      "guid": "5c63326b0fab12e4588da4bc0bfad6b2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_091.mat"
+    },
+    {
+      "guid": "6bd400962d0de46499ab9e366b071a73",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_092.mat"
+    },
+    {
+      "guid": "acc29ec61baf12241ba44eabfd623c56",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_093.mat"
+    },
+    {
+      "guid": "68001e829f2e23c45bfb92897b24da89",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_094.mat"
+    },
+    {
+      "guid": "43827427c19b4634a93fed1b4f20765a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_095.mat"
+    },
+    {
+      "guid": "d2ce35f0b4f0ddb41bb8126443dfe2a0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_096.mat"
+    },
+    {
+      "guid": "632c9c84298c1ab4e9d39186c3902c8a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_097.mat"
+    },
+    {
+      "guid": "8fb93f9642a032949ad006d116fc3878",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_098.mat"
+    },
+    {
+      "guid": "b8304e66085705742abc4f5e6e270533",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_099.mat"
+    },
+    {
+      "guid": "04c9e4e62b8c8b34687b6a6263a026ae",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_100.mat"
+    },
+    {
+      "guid": "7a4773aecbb8d534b89ae3c7e901ab30",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_101.mat"
+    },
+    {
+      "guid": "bf19d241297e2e740b22914b30d59f80",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_102.mat"
+    },
+    {
+      "guid": "68b516245cf7b244b8c7767f4987fc08",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_103.mat"
+    },
+    {
+      "guid": "34ebb8922040a24448ec49acbb70180c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_104.mat"
+    },
+    {
+      "guid": "67fda9a6b92126a42b07563e64a14634",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_105.mat"
+    },
+    {
+      "guid": "e72fa9789f822b34183df55052f871c8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_106.mat"
+    },
+    {
+      "guid": "4898d46225eced240bab5f533c297744",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_107.mat"
+    },
+    {
+      "guid": "0d4fe7e1ebb92584abf5e351a4ca43b1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_108.mat"
+    },
+    {
+      "guid": "54c29ded57a2abd40943f4f92f191771",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_109.mat"
+    },
+    {
+      "guid": "e4bcd821562838c439e76eeb850d8022",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_110.mat"
+    },
+    {
+      "guid": "054950c9ae5cbdb4aa107905af43c093",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_111.mat"
+    },
+    {
+      "guid": "29fb5b98cb2f0b145a6a0fa15b51935b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_112.mat"
+    },
+    {
+      "guid": "6a465ba769f66a24e833f2dfa1aea199",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_113.mat"
+    },
+    {
+      "guid": "18ac7819667b21d4cb40a55cd5404975",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_114.mat"
+    },
+    {
+      "guid": "32409c58938af1a4095695ab16e6184b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_115.mat"
+    },
+    {
+      "guid": "b55a9addbd09c4049b5a8e133190ad30",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_116.mat"
+    },
+    {
+      "guid": "956e33c38a553cb43a2672bd856766ed",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_117.mat"
+    },
+    {
+      "guid": "725782028e51d7242bbee92fe0926e91",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_118.mat"
+    },
+    {
+      "guid": "c69a122a31e082544bc709169e88992b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_119.mat"
+    },
+    {
+      "guid": "5683882f4c541af4f8ff9a81f4ff5136",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_120.mat"
+    },
+    {
+      "guid": "53e8bab4124861d438be8e4fb53c6dd9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_121.mat"
+    },
+    {
+      "guid": "8488ae3954c91dc4a9ee74d70395f255",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_122.mat"
+    },
+    {
+      "guid": "f39a67497a2f5794d9d0b9a3a7a49c20",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_123.mat"
+    },
+    {
+      "guid": "c4ef8c1a5eadd4745a1dad9009feaae8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_124.mat"
+    },
+    {
+      "guid": "0d1b4208f5a10a3408135fa8f9f080c1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_125.mat"
+    },
+    {
+      "guid": "f6952a656e0baff418842b712982bd1e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_126.mat"
+    },
+    {
+      "guid": "b3b94ac6e6ad0bf46909f82ddb15e720",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_127.mat"
+    },
+    {
+      "guid": "9bbdc05119f400c4e80b60d8b9e85e73",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_128.mat"
+    },
+    {
+      "guid": "509e9c5128cfebc409da047abff85954",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_129.mat"
+    },
+    {
+      "guid": "297c26059a2330b48ac105b71d1dd12e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_130.mat"
+    },
+    {
+      "guid": "57d92e82274268c448a78eae8a56ab92",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_131.mat"
+    },
+    {
+      "guid": "c8c2256728907d64c8fd43e9d7d30df4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_132.mat"
+    },
+    {
+      "guid": "b4523ff668d64774c832828089ed3be3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_133.mat"
+    },
+    {
+      "guid": "1ff430c304500394384c8513dd43d8d9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_134.mat"
+    },
+    {
+      "guid": "82a8a2ea8def3364fa99ba56eccea500",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_135.mat"
+    },
+    {
+      "guid": "5c680d2ac276f4940a2073757f63d84c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_136.mat"
+    },
+    {
+      "guid": "ed1ce6f5b35d9db4391d926763c442ec",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_137.mat"
+    },
+    {
+      "guid": "874f799c94be0774dbd0f3d56a347619",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_138.mat"
+    },
+    {
+      "guid": "62962c7ea83bcbe4e8dc810ed588d902",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_139.mat"
+    },
+    {
+      "guid": "568afcb51c9b2554585cccadd39d4fd9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_140.mat"
+    },
+    {
+      "guid": "2ab3b560d9c886f4cbf3a2ae9f948a29",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_141.mat"
+    },
+    {
+      "guid": "f12e4e3e97afa174598d3e97cc800628",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_142.mat"
+    },
+    {
+      "guid": "ca7b02d51e9f155489ae76228a7e3882",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_143.mat"
+    },
+    {
+      "guid": "66cff521af11fc8409e23a98706766c7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_144.mat"
+    },
+    {
+      "guid": "6604d5b6f9cc92d4697f71142d22aff2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_145.mat"
+    },
+    {
+      "guid": "9a3b65706c19e5144a4e130007b31495",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_146.mat"
+    },
+    {
+      "guid": "fdcbc8eb92dbbe240b6e6fa5012adda3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_147.mat"
+    },
+    {
+      "guid": "d5e9b853f9b7d424eadf987902079366",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_148.mat"
+    },
+    {
+      "guid": "1ac4517bb1aef604b8135e261bb7632d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_149.mat"
+    },
+    {
+      "guid": "55fe54f16bc00324abadea44f6f9ea64",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_150.mat"
+    },
+    {
+      "guid": "a318bc4c9c4b69143b72f7d213865bbc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_151.mat"
+    },
+    {
+      "guid": "a22e072999f59924c98af7f20fd6bf11",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_152.mat"
+    },
+    {
+      "guid": "d9ea284095f3b6a45904d106b85f6fe3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_153.mat"
+    },
+    {
+      "guid": "a03f04c2eb7bdf442ab49f1a96d52fe3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_154.mat"
+    },
+    {
+      "guid": "825dcfe452f328146b681fe6987fc982",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_155.mat"
+    },
+    {
+      "guid": "06d9ea16bf8e2c143a34bb5226fc7021",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_156.mat"
+    },
+    {
+      "guid": "01cfa5cffbd13a54eb25384059c862da",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_157.mat"
+    },
+    {
+      "guid": "667b97d4bb08cfb4d9fb98e18cb6187c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_158.mat"
+    },
+    {
+      "guid": "3870b0da056255746a8693daff511bd7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_159.mat"
+    },
+    {
+      "guid": "f5100e31b676796498702aa58076b83e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_160.mat"
+    },
+    {
+      "guid": "9992fdebec9303242b6200f1ca58ecd2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_161.mat"
+    },
+    {
+      "guid": "4a9428f0155b148469871a9cc7e6100c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_162.mat"
+    },
+    {
+      "guid": "a8f813349deec4b4b9753facacf33e8e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_163.mat"
+    },
+    {
+      "guid": "fffb1a11bc0efb94b9aa651510ff3610",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_164.mat"
+    },
+    {
+      "guid": "499be76161a51e74daa0e86e03e8e529",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_165.mat"
+    },
+    {
+      "guid": "364eddc12abc9f941bd31be9aaa8321d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_166.mat"
+    },
+    {
+      "guid": "5432be7da96904548a49313a60cbde85",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_167.mat"
+    },
+    {
+      "guid": "8a7c8e756058f8a499f30d5c007f5157",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_168.mat"
+    },
+    {
+      "guid": "6ecab8f5c5b595c48b29ca4f1850babb",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_169.mat"
+    },
+    {
+      "guid": "179fd677cd6520246ac9c0a97aac30f9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_170.mat"
+    },
+    {
+      "guid": "b2fec54c556e3764fa4e724f7990d954",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_171.mat"
+    },
+    {
+      "guid": "6eee8ab4ac8923842af0e005da75c668",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_172.mat"
+    },
+    {
+      "guid": "91ab7e9c1ff0ae443b57d9917fdb5383",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_173.mat"
+    },
+    {
+      "guid": "fc5d4aa4d751d2e4680e849422ae53ac",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_174.mat"
+    },
+    {
+      "guid": "14cc653ac7c69c049a8f0f53e27194f6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_175.mat"
+    },
+    {
+      "guid": "5b14a899795b46c49a7303b7b4ad9cbd",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_176.mat"
+    },
+    {
+      "guid": "46e47e5ee4ea6ed47bac69a50264f5bc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_177.mat"
+    },
+    {
+      "guid": "318e79aa6a347b84bbc5ed3943c885b5",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_178.mat"
+    },
+    {
+      "guid": "82bc43a7f299f804db9109de9a040bbc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_179.mat"
+    },
+    {
+      "guid": "8387672fa33f9214b9bf223902a97762",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_180.mat"
+    },
+    {
+      "guid": "54dd55375cc2b294283d8db711b610dd",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_181.mat"
+    },
+    {
+      "guid": "4c1e7850e4bb40a4d8e45eddc2e26502",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_182.mat"
+    },
+    {
+      "guid": "7b7b8c19777d55b4ab506474ab4dee78",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_183.mat"
+    },
+    {
+      "guid": "08e3dc21f2abf054093c401798157437",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_184.mat"
+    },
+    {
+      "guid": "5e594b88a500a344cb0f50286fde2d2c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_185.mat"
+    },
+    {
+      "guid": "6101bfd431249e74585b921ac2b257a2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_186.mat"
+    },
+    {
+      "guid": "a313ec854336c82419e45f5876264161",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_187.mat"
+    },
+    {
+      "guid": "c8876dbc5c1f1c047848ad79ec7b988a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_188.mat"
+    },
+    {
+      "guid": "09291c9e7d1be36459f955ec4836428e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_189.mat"
+    },
+    {
+      "guid": "8f141002ce871d94faca69437c19a575",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_190.mat"
+    },
+    {
+      "guid": "cc635d9340ddc624e8f144c611c175e1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_191.mat"
+    },
+    {
+      "guid": "1f4dd4f38c8315f4f81dd306e154bf62",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_192.mat"
+    },
+    {
+      "guid": "dd3353bd0d455d5459ad41907d4f007b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_193.mat"
+    },
+    {
+      "guid": "86a5a8e03a2c612418bc6f82fea875a1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_194.mat"
+    },
+    {
+      "guid": "186f8e28547401f469e2b7a927bda7da",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_195.mat"
+    },
+    {
+      "guid": "51b7354b189b33641ae1ca173a66f239",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_196.mat"
+    },
+    {
+      "guid": "3eae7d54bc13b184fb900b17f933a1b1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_197.mat"
+    },
+    {
+      "guid": "0ff87ff151afd1147a8dd5943f2da4dc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_198.mat"
+    },
+    {
+      "guid": "c62f6d7230e0c444aa685017a40bba34",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_199.mat"
+    },
+    {
+      "guid": "e3cc061e70061bd40b17fd27ee0bd345",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_200.mat"
+    },
+    {
+      "guid": "23fc9df2325e0df41af7748e9d2a1400",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_201.mat"
+    },
+    {
+      "guid": "40f5ad12b2e3e6f43b79ff14fa06eec9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_202.mat"
+    },
+    {
+      "guid": "9461bb190c74e8840b6a41acdd600cab",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_203.mat"
+    },
+    {
+      "guid": "c54a57075b527bb438a7ed30fdc758aa",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_204.mat"
+    },
+    {
+      "guid": "8339091b01c25904fa9db169f2dbcc79",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_205.mat"
+    },
+    {
+      "guid": "edfe860731962eb4882d849701c3e521",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_206.mat"
+    },
+    {
+      "guid": "b48f04867e98c7b4fb80d929e030444d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_207.mat"
+    },
+    {
+      "guid": "65074059565cc994383f1371f9b86ece",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_208.mat"
+    },
+    {
+      "guid": "1821ff60771ab694a9759fa73a7d20a2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_209.mat"
+    },
+    {
+      "guid": "cc558dcddd590724bb8d9eb028064410",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_210.mat"
+    },
+    {
+      "guid": "afa484cbd85f70b498e18509d4919ad2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_211.mat"
+    },
+    {
+      "guid": "f4351606d1953d34a9bc2eac4282c77a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_212.mat"
+    },
+    {
+      "guid": "cac3705e56ab12048866d811d0885af8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_213.mat"
+    },
+    {
+      "guid": "72a86864771b30b4dbed9160667d9e7b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_214.mat"
+    },
+    {
+      "guid": "921cf5426f42be3499fd3f4f6073f932",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_215.mat"
+    },
+    {
+      "guid": "11e5c2e2f13a9e340a9922849d41b1c8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_216.mat"
+    },
+    {
+      "guid": "b36bf6f422e1e3e41b0a1cad7dbb6dc3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_217.mat"
+    },
+    {
+      "guid": "d84ce494824ebdf4aa8beef5501bf142",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_218.mat"
+    },
+    {
+      "guid": "7f3afed0a34860340a483cbbac7f9970",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_219.mat"
+    },
+    {
+      "guid": "84247a842acbc7a4ba9116d45d46daa1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_220.mat"
+    },
+    {
+      "guid": "85b2864664d839340a851e1d33a8f591",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_221.mat"
+    },
+    {
+      "guid": "7d2c33b481b85ab4bb4f13cc5dd0fe23",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_222.mat"
+    },
+    {
+      "guid": "443dd0c0eb5b5bf49b61bf4c5094e558",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_223.mat"
+    },
+    {
+      "guid": "b6c442a9b3a5fb04cb1e849d746dbbd6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_224.mat"
+    },
+    {
+      "guid": "4110800facaa38e418b899ad07dd9a35",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_225.mat"
+    },
+    {
+      "guid": "733722ea633ed08499b48c5d7b581348",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_226.mat"
+    },
+    {
+      "guid": "e5ba17e3b94da3f478a5409109df904f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_227.mat"
+    },
+    {
+      "guid": "01d7f2552a5be4b4e9ddfa27da2f9a95",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_228.mat"
+    },
+    {
+      "guid": "04b541a4fd6f8e7449aaceb48ea0efc4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_229.mat"
+    },
+    {
+      "guid": "fe59a0fec9e78a144a4d4ede7e42a5c2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_230.mat"
+    },
+    {
+      "guid": "c169fe6a59d00cb4b92f401b93e75f9b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_231.mat"
+    },
+    {
+      "guid": "34c97f0f2859962449549bba76a1416b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_232.mat"
+    },
+    {
+      "guid": "cdb25d0fe1a9d524ba4b36324d364733",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_233.mat"
+    },
+    {
+      "guid": "3411aa15286b9bb4caeebe139342b004",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_234.mat"
+    },
+    {
+      "guid": "6206982ffbd1be04d935195f5e3d0248",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_235.mat"
+    },
+    {
+      "guid": "ac18a962fafcfa344a39632a01d5bb17",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_236.mat"
+    },
+    {
+      "guid": "34770783ca6085b4fb3ca887257bc5d0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_237.mat"
+    },
+    {
+      "guid": "eacfa634f9c9b564db89a0b938db7490",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_238.mat"
+    },
+    {
+      "guid": "a53f62fb376df9e4689151b95c67f9b6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_239.mat"
+    },
+    {
+      "guid": "4a261d9f9b651bc4eaa83648f6df3a17",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_240.mat"
+    },
+    {
+      "guid": "bdb533f293e6fea488639c0f489a10ea",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_241.mat"
+    },
+    {
+      "guid": "689df4f4be3d8c945ad888a8ab609372",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_242.mat"
+    },
+    {
+      "guid": "87242251ac08f7b46a5803df075eec74",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_243.mat"
+    },
+    {
+      "guid": "3469db94fa89ee946895810d43fa1cd5",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_244.mat"
+    },
+    {
+      "guid": "17d244a0f1e988040a880adac16b1ea0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_245.mat"
+    },
+    {
+      "guid": "a4c5acc6bdc210a41b7b39af0f7a09af",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_246.mat"
+    },
+    {
+      "guid": "472916caa7ca9214b99291580ba2bc7a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_247.mat"
+    },
+    {
+      "guid": "9a638d448c0490c49b3ed42d1f58a276",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_248.mat"
+    },
+    {
+      "guid": "5eccc5281316b0e4c81a0adb2f65bc24",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_249.mat"
+    },
+    {
+      "guid": "4cfc2be9ffe0b594ebfabdf40e69597a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_250.mat"
+    },
+    {
+      "guid": "c0b313b717cbb3845ba434d52134a04c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_251.mat"
+    },
+    {
+      "guid": "bc30df302e41f97469c836e9d93ad8c6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_252.mat"
+    },
+    {
+      "guid": "bb3458ab03e4f38419fbd8ef5e75614a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_253.mat"
+    },
+    {
+      "guid": "d2cc00971ac2dd24dafae61e8aa8456f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_254.mat"
+    },
+    {
+      "guid": "3b8e9095e81ea7448b2b506309180fb8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_255.mat"
+    },
+    {
+      "guid": "2d48cc0d88666bb49a81413954d2a06c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_256.mat"
+    },
+    {
+      "guid": "c7d5aaf3aba6f8e40863308ca24ed89c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_257.mat"
+    },
+    {
+      "guid": "9e6e9fd68e34bc64abb1826677932ed7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_258.mat"
+    },
+    {
+      "guid": "a93355c34ab61054f916f4a77d87ae72",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_259.mat"
+    },
+    {
+      "guid": "1e2219acb592ce94887eb82b305f4eef",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_260.mat"
+    },
+    {
+      "guid": "6d593ce4c4daf774eb155d80b00746c8",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_261.mat"
+    },
+    {
+      "guid": "d708544582e650b4e8be5f0d32ea03ca",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_262.mat"
+    },
+    {
+      "guid": "c8f9a0581961d024fbd6a3aed1c7d5f1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_263.mat"
+    },
+    {
+      "guid": "532d1994fb03f4e4cb24b68036800bac",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_264.mat"
+    },
+    {
+      "guid": "b2781d9425092aa4b8152714394fa7a4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_265.mat"
+    },
+    {
+      "guid": "88aa7aeca964a3a44a735cbd22fd9956",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_266.mat"
+    },
+    {
+      "guid": "b403c1bb5b653874488b66fd4314a664",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_267.mat"
+    },
+    {
+      "guid": "8e052fa17dc340d4ca2a5512c7c5c6e7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_268.mat"
+    },
+    {
+      "guid": "9fb3795dd68f21b42b8f61c2c87da08a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_269.mat"
+    },
+    {
+      "guid": "d7a4572a6b295a342b39e8d76364875e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_270.mat"
+    },
+    {
+      "guid": "e260340584181ee4fba7537ddb50c87d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_271.mat"
+    },
+    {
+      "guid": "8da14865ebe450e41ba9e1e1f1286247",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_272.mat"
+    },
+    {
+      "guid": "b0536f7e7c80f2446ab3c10966b5547a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_273.mat"
+    },
+    {
+      "guid": "ee973e414fac51547bd94fc3e2f57981",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_274.mat"
+    },
+    {
+      "guid": "70ab2c8abb5b11942899c0c992afdb1d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_275.mat"
+    },
+    {
+      "guid": "f1f71c9434aa8c8408641b0042f6d8d2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_276.mat"
+    },
+    {
+      "guid": "aa3d77fc0f50af24eacac53fea6c84dc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_277.mat"
+    },
+    {
+      "guid": "421cb35f0d295f243a52c66dd92c8078",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_278.mat"
+    },
+    {
+      "guid": "6fa795e17ab47d646a1eaa20878cabd1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_279.mat"
+    },
+    {
+      "guid": "8174077b4d7f87844be46d0373dce62d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_280.mat"
+    },
+    {
+      "guid": "45eaafcee9b8add4ea543f3c15606700",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_281.mat"
+    },
+    {
+      "guid": "bc47eaf2c48107b47b79120e8cb72265",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_282.mat"
+    },
+    {
+      "guid": "b325b49ef2b23a448b6f1026a6f3bdc4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_283.mat"
+    },
+    {
+      "guid": "9fc94f2ea255dd34f94899affbd49ca1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_284.mat"
+    },
+    {
+      "guid": "6e58f1a410ce5c1479a4af7ecdfa1a16",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_285.mat"
+    },
+    {
+      "guid": "c2f27217dee60bd4ba25e585cdca398d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_286.mat"
+    },
+    {
+      "guid": "ef99d662e9dd08343926002ef7273104",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_287.mat"
+    },
+    {
+      "guid": "29702321956baa44d9fd6c23b30ac906",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_288.mat"
+    },
+    {
+      "guid": "ce0235c12a19f0b4ba3dd24a11cf23f5",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_289.mat"
+    },
+    {
+      "guid": "7b1e574d54a186c4db8330f6e73f041d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_290.mat"
+    },
+    {
+      "guid": "56496c90d42794c4d885b6d19ad7f001",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_291.mat"
+    },
+    {
+      "guid": "eececc59d4251bd4f9b1e6c4eeafeee3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_292.mat"
+    },
+    {
+      "guid": "44fe4bb207547424cabb86d71e5b9f1d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_293.mat"
+    },
+    {
+      "guid": "01d0e3ea268fcd24b9f64537247ed933",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_294.mat"
+    },
+    {
+      "guid": "788c54985438c314ebc8204f7c4c1402",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_295.mat"
+    },
+    {
+      "guid": "d7bc1016f42afc843b7750d23f76e763",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_296.mat"
+    },
+    {
+      "guid": "2b435578c8738194f8d0523bd4423122",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_297.mat"
+    },
+    {
+      "guid": "cba2d2b5c1d41054db990eefb20656e7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_298.mat"
+    },
+    {
+      "guid": "8a58c6f2d9566a24ea06458af34abce1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_299.mat"
+    },
+    {
+      "guid": "e44ecc6b0c2d54547864cbea0e07c5c9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_300.mat"
+    },
+    {
+      "guid": "591ad9d37243427478d16068a57eecde",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_301.mat"
+    },
+    {
+      "guid": "f18a3f3a0ccb16e4da8c08c4b2fd7545",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_302.mat"
+    },
+    {
+      "guid": "584f0d16a66aa39438051c1f0eed1744",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_303.mat"
+    },
+    {
+      "guid": "3e103fd16abbccc449c88fbbb04184c9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_304.mat"
+    },
+    {
+      "guid": "2073aabd7eaecb647a98e65503929e11",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_305.mat"
+    },
+    {
+      "guid": "d171ef56d7b7fc14a8afc15f22174ba0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_306.mat"
+    },
+    {
+      "guid": "fdd0a564bf51d7b48a2d1cb0f0de1bed",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_307.mat"
+    },
+    {
+      "guid": "ce612623fd90cd54684c9ab01fed03b0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_308.mat"
+    },
+    {
+      "guid": "da3e0c76497a97b4cab0480b6ee79f8c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_309.mat"
+    },
+    {
+      "guid": "423aceb2687f15541b2b1468e48a1999",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_310.mat"
+    },
+    {
+      "guid": "63866bced6bd9a746a049096a72299e9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_311.mat"
+    },
+    {
+      "guid": "6f9c5da6fdc47344ea6278cabe3d17e2",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_312.mat"
+    },
+    {
+      "guid": "383236fa7a43a6c42b2a431557b488c1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_313.mat"
+    },
+    {
+      "guid": "9a04e33463dc7924f88642eb1fce4042",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_314.mat"
+    },
+    {
+      "guid": "5f6dcb1a38b020342b187ea21ff8b897",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_315.mat"
+    },
+    {
+      "guid": "786a0df653b3e664ab0c7bba86fa7355",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_316.mat"
+    },
+    {
+      "guid": "da06524c46a06b24db87d7db12896a7b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_317.mat"
+    },
+    {
+      "guid": "e433cac298cf1c44e9f802d2bd0e4ad1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_318.mat"
+    },
+    {
+      "guid": "6056ced94873eb445b842cb7a35cfe58",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_319.mat"
+    },
+    {
+      "guid": "aee978733605533429cf950699d7115e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_320.mat"
+    },
+    {
+      "guid": "46b0b30da6af07444a6e8b34e7268e7d",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_321.mat"
+    },
+    {
+      "guid": "8d258cedb1d6b514eb78f260c5aa5b2a",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_322.mat"
+    },
+    {
+      "guid": "295e2f4a55775724fbbc369d50430499",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_323.mat"
+    },
+    {
+      "guid": "a86995ccace24eb45bf46e9a803fd187",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_324.mat"
+    },
+    {
+      "guid": "fb19b04365437e64f95eb6cc92ee7c84",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_325.mat"
+    },
+    {
+      "guid": "5799a5d9cbb2a9247b2460586b8d87ed",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_326.mat"
+    },
+    {
+      "guid": "49644d09b03af22478bdb8b78856ce50",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_327.mat"
+    },
+    {
+      "guid": "c5031c712566eaf47bc3cdc0b5b8074f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_328.mat"
+    },
+    {
+      "guid": "7e7637c6d73e0754a9dd3cfd84175680",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_329.mat"
+    },
+    {
+      "guid": "bfe33be045c24d64e9b2138ba1740636",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_330.mat"
+    },
+    {
+      "guid": "c71148f5c9186f646b3efb11ce32eacc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_331.mat"
+    },
+    {
+      "guid": "8d8998cd6aa9e5249aff21e0be631e9e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_332.mat"
+    },
+    {
+      "guid": "705164b33e150404c8d6d59deca7d987",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_333.mat"
+    },
+    {
+      "guid": "b5bd4937b8a9c7648bdd81bdb0f57161",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_334.mat"
+    },
+    {
+      "guid": "b477615f796ec2842a82b65cb3fa7e6c",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_335.mat"
+    },
+    {
+      "guid": "e148082df3fc94d4fa90e779f8c6bd50",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_336.mat"
+    },
+    {
+      "guid": "330c17cd8896fbe4cb6df2ef8b72c08b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_337.mat"
+    },
+    {
+      "guid": "1207deb55d1ed4b4db71ac07a090b866",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_338.mat"
+    },
+    {
+      "guid": "64cc072af1ab5964db5b3341f3a61ef9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_339.mat"
+    },
+    {
+      "guid": "1b28ad134fd93e54eb9f508891708322",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_340.mat"
+    },
+    {
+      "guid": "201b5b698b2d30347b69044b354f6cab",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_341.mat"
+    },
+    {
+      "guid": "ab1b76738575e8b4e8ec7b2eacdc0cac",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_342.mat"
+    },
+    {
+      "guid": "cfac1702205d4ce4384cb41770ecf5da",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_343.mat"
+    },
+    {
+      "guid": "8756b2560ee84ea47a5f42a0cd23b40b",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_344.mat"
+    },
+    {
+      "guid": "e4978dcce49a4ac428a08b0457c7de50",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_345.mat"
+    },
+    {
+      "guid": "c86afd6b57251e64ca2cd00d130af5d0",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_346.mat"
+    },
+    {
+      "guid": "625e1ec20e859134dad95d129c48d7f6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_347.mat"
+    },
+    {
+      "guid": "c162e5d265c324f4fa7423d73cbc8757",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_348.mat"
+    },
+    {
+      "guid": "813b7d0ce9261cf4bb4473865f63fc40",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_349.mat"
+    },
+    {
+      "guid": "04d3ab7cf49afc54db5605ba3f1b2d62",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_350.mat"
+    },
+    {
+      "guid": "eb6f2caed6f29194e8e4e118f3ecae7e",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_351.mat"
+    },
+    {
+      "guid": "c57251ed6c972ef41a555f6ac6efd4e6",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_352.mat"
+    },
+    {
+      "guid": "aeb07b68d6c4dfe4eaba30465c2b02cc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_353.mat"
+    },
+    {
+      "guid": "40005305e2061024baf3d99311320b97",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_354.mat"
+    },
+    {
+      "guid": "e5619b3e552643041bf24b204d0e9f97",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_355.mat"
+    },
+    {
+      "guid": "0037f1e1966ac614a9909e17dc7e948f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_356.mat"
+    },
+    {
+      "guid": "9455976de2575ea469aa129405894c75",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_357.mat"
+    },
+    {
+      "guid": "cff7efde30a5534439197bae82a83166",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_358.mat"
+    },
+    {
+      "guid": "fe5a6201edcebb348a95f9fd7e6c95df",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_359.mat"
+    },
+    {
+      "guid": "da7991682f596e04f849cb8ef64cf5d4",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_360.mat"
+    },
+    {
+      "guid": "cfedc408e12be8745bf92e7ab1b4f7a7",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_361.mat"
+    },
+    {
+      "guid": "23badceb9cee764428ac4279e80d5cec",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_362.mat"
+    },
+    {
+      "guid": "a03f5d5b215219048845d14d4b3b5635",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_363.mat"
+    },
+    {
+      "guid": "04bdacf93a99f594b83def6835d30222",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Mat_364.mat"
+    },
+    {
+      "guid": "9c376b2b020d2044da8a54e73e51eee9",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/materials/Smoke.mat"
+    },
+    {
+      "guid": "1443e8f473d475443a61b8fe2cc90e7f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/Runtime/QualityCityStateVisuals.cs"
+    },
+    {
+      "guid": "06a398779ed96d6409fdfa58be5d7a30",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/Runtime/QualityNavMesh.cs"
+    },
+    {
+      "guid": "ee6184ae9869e4e4385cf7ad2772cabc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/quality_pass/Runtime/QualityViewProfile.cs"
+    },
+    {
+      "guid": "c14843f89f8e23146b58c8da023c7668",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/ExhaustMetal.mat"
+    },
+    {
+      "guid": "6bdb528d055ed7a4da1f7f828ec5b2ac",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterCluster_0.asset"
+    },
+    {
+      "guid": "dc08023803677d74f9f1aa61765b1141",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterCluster_1.asset"
+    },
+    {
+      "guid": "eaa5938274e7ea94d8bc2df781c57ffa",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterCluster_2.asset"
+    },
+    {
+      "guid": "eb8b3009c29633446a06675b7b210cdc",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterCluster_3.asset"
+    },
+    {
+      "guid": "bf98beea95700e9469ca44a556be1ec5",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterMaterial_0.mat"
+    },
+    {
+      "guid": "30f80269035736b4c8d191696d0e07d3",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterMaterial_1.mat"
+    },
+    {
+      "guid": "ba514883134591f4d91b23e15bf3c3e1",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterMaterial_2.mat"
+    },
+    {
+      "guid": "182acbc154a54c94fbd8f0393f1f1531",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/LitterMaterial_3.mat"
+    },
+    {
+      "guid": "735b9c71d590d3c44acd84060909709f",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/Smoke.mat"
+    },
+    {
+      "guid": "c04f12dc9f9db54488b28747d5b54552",
+      "path": "SIMUS/Scenes/city_masterplan_v003/state_density/Runtime/CityStateDensity.cs"
+    }
+  ]
+}
