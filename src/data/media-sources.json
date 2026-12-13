@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "files": [
     {
       "project": "SIMUS",
@@ -102,6 +102,27 @@
       ],
       "sha256": "6cf2bd6f9405598389a1db2a5da47cdbaaf371cf7c42190780506df9eefd9fe5",
       "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution"
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-assets/convenience-store.png",
+      "source": "C:\\Project\\simus\\assets\\library\\buildings\\convenience_store\\previews\\SIMUS_Convenience_Store_Preview.png",
+      "sha256": "7a938ab4cc169fca749bc16d2ec7cf105cc773f070c816b4a070052324f4d5ac",
+      "basis": "User identified assets/library as personal work on 2026-12-14. Production preview; received status is not final scene approval."
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-assets/street-trees.png",
+      "source": "C:\\Project\\simus\\assets\\library\\vegetation\\street_landscape\\previews\\SIMUS_Trees_Preview.png",
+      "sha256": "303d80f63e2df1b1970462868dd4aea64211b05bd5a63e4332f9fbd95abc88ca",
+      "basis": "User identified assets/library as personal work on 2026-12-14. Production preview; received status is not final scene approval."
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-assets/cleaner-npc.png",
+      "source": "C:\\Project\\simus\\assets\\library\\characters\\role_variants_v001\\previews\\environment_states_v3\\NPC_CLEANER_Front.png",
+      "sha256": "532c33804e64d2f0431da8b9f55f5cbcb31b16a656ae724ccd4f8657b2cfac94",
+      "basis": "User identified assets/library as personal work on 2026-12-14. Production preview; received status is not final scene approval."
     }
   ]
 }

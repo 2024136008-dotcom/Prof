@@ -1,226 +1,111 @@
-import { useLayoutEffect, useRef, useState } from 'react';
-import { projects } from './data/portfolio';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { profile, projects, skills } from './data/portfolio';
 
-const imageUrl = (path) => import.meta.env.BASE_URL + path;
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+const readRoute = () => window.location.hash;
+const projectUrl = (id) => `#/projects/${id}`;
+const Arrow = () => <span aria-hidden="true">↗</span>;
 
-const skills = [
-  { label: '프론트엔드', tools: ['HTML', 'CSS', 'JavaScript', 'React'] },
-  { label: '모바일 앱', tools: ['Flutter', 'Dart'] },
-  { label: 'UI 디자인', tools: ['Figma'] },
-  { label: '3D 모델링 · 도시 환경 구성', tools: ['Blender', 'Unity'] },
-];
-
-const approach = [
-  { title: '사용자가 하려는 일부터 정리합니다', text: '화면에 들어온 사람이 무엇을 찾고 어떤 행동을 해야 하는지 살핍니다. 자주 쓰는 기능과 중요한 안내가 먼저 보이도록 배치합니다.' },
-  { title: '데이터가 달라질 때의 화면도 설계합니다', text: '데이터를 기다릴 때, 결과가 비었을 때, 입력에 실패했을 때 어떤 안내를 보여줄지 정합니다. 사용자가 다음 행동을 판단할 수 있게 상태를 표시합니다.' },
-  { title: '직접 눌러보며 화면 사이를 확인합니다', text: 'API를 연결한 뒤 입력, 전송, 결과 확인까지 직접 따라가 봅니다. 새 데이터가 들어와도 보고 있던 내용이나 다음 행동이 묻히지 않는지 확인합니다.' },
-];
-
-function Arrow() {
-  return <span aria-hidden="true">↗</span>;
+function Links({ links }) {
+  const labels = { github: 'GitHub', demo: '서비스 보기', email: '이메일', resume: '이력서', blog: '블로그' };
+  return <div className="links">{Object.entries(links).filter(([, value]) => value).map(([key, value]) => <a key={key} href={key === 'email' ? `mailto:${value}` : value} {...(key !== 'email' && { target: '_blank', rel: 'noreferrer' })}>{labels[key]} <Arrow /></a>)}</div>;
 }
 
-function ProjectImage({ item, onOpen }) {
-  return (
-    <figure className="project-image">
-      <button type="button" className="image-trigger" onClick={() => onOpen(item)} aria-label={item.caption + ' 확대'}>
-        <img src={imageUrl(item.src)} alt={item.alt} loading="lazy" />
-        <span className="zoom" aria-hidden="true"><Arrow /></span>
-      </button>
-      <figcaption>{item.caption}</figcaption>
-    </figure>
-  );
+function Picture({ item, onOpen, className = '', eager = false }) {
+  const [failed, setFailed] = useState(false);
+  return <figure className={`picture ${className}`}>
+    {item.src && !failed ? <button className="picture-button" onClick={() => onOpen(item)} aria-label={`${item.title} 이미지 확대`}>
+      <img src={asset(item.src)} alt={item.alt} loading={eager ? 'eager' : 'lazy'} onError={() => setFailed(true)} />
+      <span className="picture-zoom" aria-hidden="true">확대 <Arrow /></span>
+    </button> : <div className="image-space" role="img" aria-label={item.alt || item.title}>{item.title}</div>}
+    <figcaption>{item.caption}</figcaption>
+  </figure>;
 }
 
-function ProjectCard({ project, onOpen }) {
-  return (
-    <article className={'project-card ' + project.id} id={project.id} aria-labelledby={project.id + '-title'}>
-      <div className="card-cover">
-        <img src={imageUrl(project.cover.src)} alt={project.cover.alt} />
-      </div>
-      <div className="card-copy">
-        <p className="case-category">{project.category}</p>
-        <h3 id={project.id + '-title'}>{project.name}</h3>
-        <p className="card-title">{project.title}</p>
-        <p className="card-description">{project.cardDescription}</p>
-        <p className="card-focus"><strong>담당 작업</strong>{project.cardFocus}</p>
-        <button type="button" className="card-action" onClick={() => onOpen(project)} aria-label={project.name + ' 상세 보기'} aria-haspopup="dialog">
-          상세 보기 <Arrow />
-        </button>
-      </div>
-    </article>
-  );
+function Lightbox({ item, close }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const dialog = ref.current;
+    const previousFocus = document.activeElement;
+    const overflow = document.body.style.overflow;
+    dialog.showModal(); document.body.style.overflow = 'hidden';
+    return () => { dialog.close(); document.body.style.overflow = overflow; previousFocus?.focus({ preventScroll: true }); };
+  }, []);
+  return <dialog className="lightbox" ref={ref} aria-labelledby="image-title" onCancel={(e) => { e.preventDefault(); close(); }} onClick={(e) => { if (e.target === e.currentTarget) close(); }} onKeyDown={(e) => { if (e.key === 'Tab') { e.preventDefault(); ref.current.querySelector('button').focus(); } }}>
+    <div className="lightbox-inner"><div className="lightbox-head"><h2 id="image-title">{item.title}</h2><button autoFocus onClick={close}>닫기 <span aria-hidden="true">×</span></button></div><img src={asset(item.src)} alt={item.alt} /><p>{item.caption}</p></div>
+  </dialog>;
 }
 
-function ProjectDetails({ project, onOpenImage }) {
-  return (
-    <article className={'case-study ' + project.id} aria-labelledby="project-dialog-title">
-      <div className="case-top">
-        <div>
-          <div className="case-category"><span aria-hidden="true" />{project.category}</div>
-          <h3 id="project-dialog-title">{project.name}</h3>
-        </div>
-        <div className="case-lead">
-          <p className="case-title">{project.title}</p>
-          <p>{project.summary}</p>
-        </div>
-      </div>
-      <dl className="project-facts">
-        <div><dt>진행 형태</dt><dd>{project.team}</dd></div>
-        <div><dt>내 역할</dt><dd>{project.role}</dd></div>
-        <div><dt>사용 도구</dt><dd>{project.tools}</dd></div>
-      </dl>
-      <ProjectImage item={project.cover} onOpen={onOpenImage} />
-      <section className="case-flow" aria-labelledby="case-flow-title">
-        <h4 id="case-flow-title">{project.flow.title}</h4>
-        <ol>
-          {project.flow.steps.map((step) => <li key={step}>{step}</li>)}
-        </ol>
+function Home({ rememberScroll }) {
+  const hasContact = Object.values(profile.links).some(Boolean);
+  return <>
+    <section className="home-hero wrap" id="top" aria-labelledby="home-title">
+      <div className="hero-meta"><span>손민경의 작업 기록</span><span>화면 디자인에서 3D 에셋까지</span></div>
+      <div className="hero-heading"><h1 id="home-title">손민경<span className="name-dot">.</span></h1><p>화면을 만들고,<br />도시를 채우는 작업.</p></div>
+      <div className="hero-bottom"><p>{profile.fields.join(' / ')}</p><a href="#work" className="text-link">두 프로젝트 살펴보기 <span aria-hidden="true">↓</span></a></div>
+      <div className="hero-previews">{projects.map((p) => <a className={`hero-preview ${p.id}`} href={projectUrl(p.id)} key={p.id} onClick={rememberScroll}>
+        <div className="preview-image"><img src={asset((p.preview || p.cover).src)} alt={(p.preview || p.cover).alt} fetchPriority="high" /></div>
+        <div className="preview-label"><span><small>{p.number}</small> {p.name}</span><span>{p.id === 'fluento' ? '화면 디자인 · 프론트엔드' : '에셋 제작'} <Arrow /></span></div>
+      </a>)}</div>
+      <div className="hero-tools"><span>사용 기술·도구</span><p>React · JavaScript · HTML · CSS · Blender · Flutter</p></div>
+    </section>
+
+    <section id="work" className="work-section wrap" aria-labelledby="work-title"><div className="section-heading"><span className="index-label">01 / 작업</span><h2 id="work-title">서로 다른 방식으로,<br />경험을 만드는 일.</h2><p>서비스 화면과 도시 에셋.<br />두 팀 프로젝트에서 맡은 작업입니다.</p></div>
+      {projects.map((p) => <article className={`work-row ${p.id}`} key={p.id}>
+        <a href={projectUrl(p.id)} className="work-visual" onClick={rememberScroll} aria-label={`${p.name} 작업 상세 보기`}><img src={asset((p.preview || p.cover).src)} alt={(p.preview || p.cover).alt} loading="lazy" /><span className="work-open" aria-hidden="true"><Arrow /></span></a>
+        <div className="work-copy"><div className="project-kicker"><span>{p.number}</span><span>{p.discipline}</span></div><h3><a href={projectUrl(p.id)} onClick={rememberScroll}>{p.name}</a></h3><p className="work-brief">{p.brief}</p><p className="work-team">{p.team} / {p.position}</p><ul className="task-summary">{p.tasks.slice(0, 3).map((task) => <li key={task}>{task}</li>)}</ul><p className="work-tools">{p.personalTools.join(' · ')}</p><a className="text-link" href={projectUrl(p.id)} onClick={rememberScroll}>작업 이야기 보기 <Arrow /></a></div>
+      </article>)}
+    </section>
+
+    <section className="skills-section" id="skills" aria-labelledby="skills-title"><div className="wrap skills-layout"><div><span className="index-label">02 / 기술·도구</span><h2 id="skills-title">작업에 쓰인<br />기술과 도구.</h2><p className="section-intro">어떤 작업에 사용했는지 함께 정리했습니다.</p></div><div>{skills.map((group) => <div className="skill-group" key={group.group}><h3>{group.group}</h3><dl>{group.items.map((s) => <div key={s.name}><dt>{s.name}</dt><dd>{s.use}{s.project && <span>{s.project}</span>}</dd></div>)}</dl></div>)}<p className="environment"><strong>Unity</strong><span>SIM:US 제작 에셋의 적용 환경</span></p></div></div></section>
+
+    <section id="about" className="about-section wrap" aria-labelledby="about-title"><span className="index-label">03 / 소개</span><div><h2 id="about-title">소개</h2><div className={`introduction ${!profile.introduction ? 'empty' : ''}`}>{profile.introduction && <p>{profile.introduction}</p>}</div></div></section>
+    {hasContact && <section id="contact" className="contact-section wrap"><h2>연락</h2><Links links={profile.links} /></section>}
+  </>;
+}
+
+function CaseStudy({ project: p, onOpen }) {
+  const sections = [{ id: 'overview', label: '프로젝트' }, { id: 'role', label: '담당 작업' }, { id: 'cases', label: p.cases.length ? '주요 사례' : '제작 범위' }, { id: 'gallery', label: '결과 이미지' }, { id: 'validation', label: '확인한 범위' }];
+  const other = projects.find((item) => item.id !== p.id);
+  return <div className={`case-page ${p.id}`}>
+    <div className="wrap"><a href="#work" className="back-link">← 프로젝트 목록</a><header className="case-header"><p className="project-kicker">{p.number} / {p.discipline}</p><h1 tabIndex={-1}>{p.name}<span className="name-dot">.</span></h1><div className="case-lead"><h2>{p.headline}</h2><p>{p.summary}</p></div></header><Picture item={p.cover} eager onOpen={onOpen} className="case-cover" /></div>
+    <div className="case-body wrap"><nav className="case-toc" aria-label="상세 목차">{sections.map((s, i) => <a href={`#/projects/${p.id}/${s.id}`} key={s.id}><span>0{i + 1}</span>{s.label}</a>)}</nav><div className="case-content">
+      <section id="overview"><span className="index-label">01 / 프로젝트</span><h2>무엇을 만드는 프로젝트인가요?</h2><p className="body-lead">{p.context}</p><ol className="flow">{p.flow.map((step, i) => <li key={step}><span>0{i + 1}</span>{step}</li>)}</ol></section>
+      <section id="role"><span className="index-label">02 / 담당 작업</span><h2>이 프로젝트에서 맡은 일.</h2><p className="body-lead">{p.role}</p><ul className="role-list">{p.tasks.map((task) => <li key={task}>{task}</li>)}</ul><dl className="facts"><div><dt>팀 구성</dt><dd>{p.team} / {p.position}</dd></div><div><dt>직접 사용한 기술·도구</dt><dd>{p.personalTools.join(' · ')}</dd></div>{p.environment && <div><dt>적용 환경</dt><dd>{p.environment}</dd></div>}<div><dt>프로젝트 전체 구성</dt><dd>{p.projectTools.join(' · ')}<small>팀 프로젝트의 기술 구성</small></dd></div></dl><Links links={p.links} /></section>
+      <section id="cases"><span className="index-label">03 / {p.cases.length ? '주요 사례' : '제작 범위'}</span><h2>{p.cases.length ? '화면 뒤의 구현 이야기.' : p.scopeTitle}</h2>
+        {p.cases.map((c, i) => <article className="work-case" key={c.id}><div className="case-label"><span>0{i + 1}</span>{c.label}</div><h3>{c.title}</h3><p className="case-need">{c.need}</p>{c.image && <Picture item={c.image} onOpen={onOpen} />}<dl className="case-story"><div><dt>맡은 작업</dt><dd>{c.work}</dd></div><div><dt>구현 방식</dt><dd>{c.implementation}</dd></div><div><dt>확인한 결과</dt><dd>{c.result}</dd></div></dl><details className="evidence"><summary>구현 근거 파일 <span aria-hidden="true">+</span></summary><ul>{c.evidence.map((e) => <li key={e}><code>{e}</code></li>)}</ul></details></article>)}
+        {p.scopes?.map((scope, i) => <article className="asset-scope" key={scope.title}><span className="asset-number">0{i + 1}</span><div><p className="scope-keywords">{scope.keywords}</p><h3>{scope.title}</h3><p>{scope.text}</p>{scope.image && <Picture item={scope.image} onOpen={onOpen} />}{scope.process && <p>{scope.process}</p>}</div></article>)}
       </section>
-      {project.metrics && (
-        <dl className="metrics">
-          {project.metrics.map((metric) => (
-            <div key={metric.label}>
-              <dt>{metric.label}</dt><dd>{metric.value}</dd>
-            </div>
-          ))}
-        </dl>
-      )}
-      <section className="case-work" aria-labelledby="case-work-title">
-        <h4 id="case-work-title">{project.workTitle}</h4>
-        <div className="work-grid">
-          {project.contributions.map(({ title, text }) => (
-            <div className="work-item" key={title}>
-              <h5>{title}</h5>
-              <p>{text}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-      {project.note && (
-        <div className="project-note">
-          <p className="eyebrow">{project.note.label}</p>
-          <div>
-            <h4>{project.note.title}</h4>
-            <p>{project.note.text}</p>
-          </div>
-        </div>
-      )}
-      {project.gallery.length > 0 && (
-        <section className="case-gallery" aria-labelledby="case-gallery-title">
-          <h4 id="case-gallery-title">작업 화면</h4>
-          <div className="gallery">
-            {project.gallery.map((item) => <ProjectImage key={item.src} item={item} onOpen={onOpenImage} />)}
-          </div>
-        </section>
-      )}
-      {project.figmaCase && (project.figmaCase.url || project.figmaCase.frames.length > 0) && (
-        <section className="figma-case" aria-labelledby={project.id + '-figma'}>
-          <div>
-            <p className="eyebrow">Figma 시안</p>
-            <h4 id={project.id + '-figma'}>모바일 UI 개선</h4>
-            {project.figmaCase.summary && <p>{project.figmaCase.summary}</p>}
-          </div>
-          {project.figmaCase.url && <a className="figma-link" href={project.figmaCase.url}>Figma에서 시안 보기 <Arrow /></a>}
-          {project.figmaCase.frames.length > 0 && (
-            <div className="gallery figma-frames">
-              {project.figmaCase.frames.map((item) => <ProjectImage key={item.src} item={item} onOpen={onOpenImage} />)}
-            </div>
-          )}
-        </section>
-      )}
-    </article>
-  );
+      <section id="gallery"><span className="index-label">04 / 결과 이미지</span><h2>{p.galleryTitle}</h2><div className="case-gallery">{p.gallery.map((item) => <Picture key={item.src} item={item} onOpen={onOpen} />)}</div></section>
+      <section id="validation" className="validation-section"><span className="index-label">05 / 확인한 범위</span><h2>결과와 자료의 범위.</h2><p>{p.validation}</p></section>
+    </div></div>
+    <a className="next-project wrap" href={projectUrl(other.id)}><span>다음 프로젝트</span><strong>{other.name}</strong><Arrow /></a>
+  </div>;
 }
 
 export default function App() {
-  const projectDialog = useRef(null);
-  const imageDialog = useRef(null);
-  const [selectedProject, setSelectedProject] = useState(null);
-  const [selectedImage, setSelectedImage] = useState(null);
-
+  const [route, setRoute] = useState(readRoute);
+  const [image, setImage] = useState(null);
+  const homeScroll = useRef(0);
+  const previousProject = useRef(null);
+  const [, , id, section] = route.split('/');
+  const isDetail = route.startsWith('#/projects/');
+  const project = isDetail ? projects.find((p) => p.id === id) : null;
+  useEffect(() => { const update = () => { setImage(null); setRoute(readRoute()); }; window.addEventListener('hashchange', update); return () => window.removeEventListener('hashchange', update); }, []);
   useLayoutEffect(() => {
-    if (selectedProject && !projectDialog.current.open) projectDialog.current.showModal();
-  }, [selectedProject]);
-
-  useLayoutEffect(() => {
-    if (selectedImage && !imageDialog.current.open) imageDialog.current.showModal();
-  }, [selectedImage]);
-
-  return (
-    <>
-      <a className="skip-link" href="#main">본문으로 건너뛰기</a>
-      <header className="site-header" id="top">
-        <div className="shell header-inner">
-          <a className="brand" href="#top"><span className="brand-mark" aria-hidden="true">m.</span>손민경</a>
-          <nav aria-label="주 메뉴">
-            <a href="#about">소개</a>
-            <a href="#skills">기술 스택</a>
-            <a href="#work">프로젝트</a>
-          </nav>
-        </div>
-      </header>
-      <main className="main-content shell" id="main" tabIndex={-1}>
-        <section className="hero" id="about" tabIndex={-1} aria-labelledby="hero-name">
-          <div className="hero-main">
-            <div className="profile-copy">
-              <p className="eyebrow hero-kicker"><span aria-hidden="true" /> UI 디자인 · 프론트엔드</p>
-              <h1 id="hero-name">손민경</h1>
-              <p className="profile-lead">다음에 무엇을 하면 되는지<br className="desktop-break" /> 알 수 있는 화면을 만듭니다.</p>
-              <p className="profile-intro">화면에 들어온 사용자가 가장 먼저 확인해야 할 정보와 눌러야 할 버튼을 생각합니다. Figma에서 화면 사이의 흐름을 잡고, React나 Flutter로 옮기면서 입력과 서버 응답에 따라 화면이 어떻게 바뀌어야 할지 함께 구현합니다.</p>
-            </div>
-            <section className="approach" aria-labelledby="approach-title">
-              <h2 id="approach-title">프론트엔드 작업 방식</h2>
-              <dl>
-                {approach.map(({ title, text }) => (
-                  <div key={title}>
-                    <dt>{title}</dt>
-                    <dd>{text}</dd>
-                  </div>
-                ))}
-              </dl>
-            </section>
-          </div>
-        </section>
-        <section className="skills" id="skills" tabIndex={-1} aria-labelledby="skills-title">
-          <h2 id="skills-title">기술 스택</h2>
-          <dl className="skill-grid">
-            {skills.map(({ label, tools }) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd><ul>{tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-        <section className="work" id="work" tabIndex={-1} aria-labelledby="work-title">
-          <h2 id="work-title">프로젝트</h2>
-          <div className="project-grid">
-            {projects.map((project) => <ProjectCard key={project.id} project={project} onOpen={setSelectedProject} />)}
-          </div>
-        </section>
-      </main>
-      <footer className="site-footer shell">
-        <span>손민경</span><a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
-      </footer>
-      <dialog ref={projectDialog} className="project-dialog" aria-labelledby="project-dialog-title" onClose={() => setSelectedProject(null)} onClick={(event) => {
-        if (event.target === event.currentTarget) event.currentTarget.close();
-      }}>
-        <div className="project-dialog-inner">
-          <div className="dialog-toolbar">
-            <button type="button" className="close-dialog" onClick={() => projectDialog.current.close()} aria-label="프로젝트 상세 닫기" autoFocus>×</button>
-          </div>
-          {selectedProject && <ProjectDetails project={selectedProject} onOpenImage={setSelectedImage} />}
-        </div>
-      </dialog>
-      <dialog ref={imageDialog} className="image-dialog" aria-label="프로젝트 이미지 확대" onClose={() => setSelectedImage(null)} onClick={(event) => {
-        if (event.target === event.currentTarget) event.currentTarget.close();
-      }}>
-        <div className="dialog-content">
-          <button type="button" className="close-dialog" onClick={() => imageDialog.current.close()} aria-label="이미지 닫기" autoFocus>×</button>
-          {selectedImage && <figure><img src={imageUrl(selectedImage.src)} alt={selectedImage.alt} /><figcaption>{selectedImage.caption}</figcaption></figure>}
-        </div>
-      </dialog>
-    </>
-  );
+    document.title = project ? `${project.name} · 손민경` : '손민경';
+    if (section && project) document.getElementById(section)?.scrollIntoView();
+    else if (project) { window.scrollTo({ top: 0, behavior: 'instant' }); document.querySelector('main h1')?.focus({ preventScroll: true }); }
+    else if (route && !route.startsWith('#/')) document.getElementById(route.slice(1))?.scrollIntoView();
+    else if (previousProject.current) window.scrollTo({ top: homeScroll.current, behavior: 'instant' });
+    previousProject.current = project?.id;
+  }, [route, project, section]);
+  const hasContact = Object.values(profile.links).some(Boolean);
+  return <>
+    <a href="#main" className="skip-link" onClick={(event) => { event.preventDefault(); const main = document.getElementById("main"); main.focus({ preventScroll: true }); main.scrollIntoView(); }}>본문으로 바로가기</a>
+    <header className="site-header"><div className="wrap header-inner"><a className="brand" href="#top" aria-label="손민경 첫 화면">손민경<span aria-hidden="true">*</span></a><nav aria-label="주요 메뉴"><a href="#work">프로젝트</a><a href="#skills">기술·도구</a><a href="#about">소개</a>{hasContact && <a href="#contact">연락</a>}</nav></div></header>
+    <main id="main" tabIndex={-1}>{isDetail ? project ? <CaseStudy key={project.id} project={project} onOpen={setImage} /> : <section className="not-found wrap"><h1>프로젝트를 찾을 수 없습니다.</h1><a href="#work">프로젝트 목록으로 돌아가기 →</a></section> : <Home rememberScroll={() => { homeScroll.current = window.scrollY; }} />}</main>
+    <footer className="site-footer wrap"><a href="#top">손민경<span aria-hidden="true">*</span></a><p>화면 디자인 · 프론트엔드 · 3D 에셋 제작</p><a href="#top" className="top-link">처음으로 ↑</a></footer>
+    {image && <Lightbox item={image} close={() => setImage(null)} />}
+  </>;
 }
