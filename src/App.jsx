@@ -11,6 +11,7 @@ const scrollCurrentSection = (event, id) => {
   }
 };
 const Arrow = () => <span aria-hidden="true">↗</span>;
+const PersonName = () => <span className="person-name"><span>{profile.name}</span><svg className="person-name-mark" viewBox="10 10 44 44" aria-hidden="true" focusable="false"><path d="M32 12v40M13 25l38 14M13 39l38-14" fill="none" stroke="currentColor" strokeWidth="6" /></svg></span>;
 
 function Links({ links }) {
   const labels = { github: 'GitHub', demo: '서비스 보기', email: '이메일', resume: '이력서', blog: '블로그' };
@@ -53,7 +54,7 @@ function Lightbox({ item, close }) {
 function Home({ rememberScroll }) {
   return <>
     <section className="profile-hero wrap" id="top" aria-labelledby="home-title">
-      <div className="profile-intro" id="about"><span className="index-label">소개</span><h1 id="home-title">{profile.name}<span className="name-dot">.</span></h1><p className="profile-fields">{profile.fields.join(' · ')}</p><div className={`introduction ${!profile.introduction ? 'empty' : ''}`}>{profile.introduction.split(/\n\s*\n/).filter(Boolean).map(text => <p key={text}>{text}</p>)}</div><a href="#work" className="text-link">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a></div>
+      <div className="profile-intro" id="about"><span className="index-label">소개</span><h1 id="home-title"><PersonName /></h1><p className="profile-fields">{profile.fields.join(' · ')}</p><div className={`introduction ${!profile.introduction ? 'empty' : ''}`}>{profile.introduction.split(/\n\s*\n/).filter(Boolean).map(text => <p key={text}>{text}</p>)}</div><a href="#work" className="text-link">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a></div>
       <section className="personal-skills" id="skills" aria-labelledby="skills-title"><h2 className="index-label" id="skills-title">기술스택</h2><div className="personal-skill-groups">{skills.map((group) => <div key={group.group}><h3>{group.group}</h3><ul>{group.items.map((s) => <li key={s.name}><strong>{s.name}</strong>{s.use && <span>{s.use}</span>}</li>)}</ul></div>)}</div></section>
     </section>
     <section id="work" className="work-section wrap" aria-labelledby="work-title"><div className="section-heading"><span className="index-label">프로젝트</span><h2 id="work-title">참여한 프로젝트</h2><p>서비스 화면, 도시 맵, 모바일 앱.<br />세 프로젝트의 작업을 소개합니다.</p></div>
@@ -71,7 +72,7 @@ function CaseStudy({ project: p, onOpen }) {
   if (p.retrospective) sections.push({ id: 'retrospective', label: '작업을 돌아보며' });
   const other = projects[(projects.findIndex((item) => item.id === p.id) + 1) % projects.length];
   return <div className={`case-page ${p.id}`}>
-    <div className="wrap"><a href="#work" className="back-link">← 프로젝트 목록</a><header className="case-header"><p className="project-kicker">{p.number} / {p.discipline}</p><h1 tabIndex={-1}>{p.name}<span className="name-dot">.</span></h1><div className="case-lead"><h2>{p.headline}</h2><p>{p.summary}</p></div></header><Picture item={p.cover} eager onOpen={onOpen} className="case-cover" /></div>
+    <div className="wrap"><a href="#work" className="back-link">← 프로젝트 목록</a><header className="case-header"><p className="project-kicker">{p.number} / {p.discipline}</p><h1 tabIndex={-1}>{p.name}</h1><div className="case-lead"><h2>{p.headline}</h2><p>{p.summary}</p></div></header><Picture item={p.cover} eager onOpen={onOpen} className="case-cover" /></div>
     <div className="case-body wrap"><nav className="case-toc" aria-label="상세 목차">{sections.map((s, i) => <a href={`#/projects/${p.id}/${s.id}`} onClick={event => scrollCurrentSection(event, s.id)} key={s.id}><span>0{i + 1}</span>{s.label}</a>)}</nav><div className="case-content">
       <section id="overview"><span className="index-label">01 / 프로젝트</span><h2>무엇을 만드는 프로젝트인가요?</h2><p className="body-lead">{p.context}</p>{p.overview?.map(text => <p className="overview-text" key={text}>{text}</p>)}<ol className="flow">{p.flow.map((step, i) => <li key={step}><span>0{i + 1}</span>{step}</li>)}</ol></section>
       <section id="role"><span className="index-label">02 / 담당 작업</span><h2>이 프로젝트에서 맡은 일.</h2><p className="body-lead">{p.role}</p><ul className="role-list">{p.tasks.map((task) => <li key={task}>{task}</li>)}</ul>{p.collaboration && <p className="collaboration">{p.collaboration}</p>}<dl className="facts"><div><dt>팀 구성</dt><dd>{p.team} / {p.position}</dd></div><div><dt>직접 사용한 기술·도구</dt><dd>{p.personalTools.join(' · ')}</dd></div>{p.environment && <div><dt>적용 환경</dt><dd>{p.environment}</dd></div>}<div><dt>프로젝트 전체 구성</dt><dd>{p.projectTools.join(' · ')}<small>프로젝트 전체 기술 구성</small></dd></div></dl><Links links={p.links} /></section>
@@ -109,9 +110,9 @@ export default function App() {
 
   return <>
     <a href="#main" className="skip-link" onClick={(event) => { event.preventDefault(); const main = document.getElementById("main"); main.focus({ preventScroll: true }); main.scrollIntoView(); }}>본문으로 바로가기</a>
-    <header className="site-header"><div className="wrap header-inner"><a className="brand" href="#top" aria-label="손민경 첫 화면">손민경<span aria-hidden="true">*</span></a><nav aria-label="주요 메뉴"><a href="#about">소개</a><a href="#skills">기술스택</a><a href="#work">프로젝트</a><a href="#contact">연락</a></nav></div></header>
+    <header className="site-header"><div className="wrap header-inner"><a className="brand" href="#top" aria-label="손민경 첫 화면"><PersonName /></a><nav aria-label="주요 메뉴"><a href="#about">소개</a><a href="#skills">기술스택</a><a href="#work">프로젝트</a><a href="#contact">연락</a></nav></div></header>
     <main id="main" tabIndex={-1}>{isDetail ? project ? <CaseStudy key={project.id} project={project} onOpen={setImage} /> : <section className="not-found wrap"><h1>프로젝트를 찾을 수 없습니다.</h1><a href="#work">프로젝트 목록으로 돌아가기 →</a></section> : <Home rememberScroll={() => { homeScroll.current = window.scrollY; }} />}</main>
-    <footer className="site-footer wrap"><a href="#top">손민경<span aria-hidden="true">*</span></a><p>화면 디자인 · 프론트엔드 · 3D 에셋 제작</p><a href="#top" className="top-link">처음으로 ↑</a></footer>
+    <footer className="site-footer wrap"><a href="#top"><PersonName /></a><p>화면 디자인 · 프론트엔드 · 3D 에셋 제작</p><a href="#top" className="top-link">처음으로 ↑</a></footer>
     {image && <Lightbox item={image} close={() => setImage(null)} />}
   </>;
 }
