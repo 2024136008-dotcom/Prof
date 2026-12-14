@@ -22,7 +22,7 @@ npm run check
 npm run preview
 ```
 
-`npm run check`는 빈 자기소개·세 프로젝트·등록 연락처·공개 자료 경계·실제 이미지 경로·빌드 자원을 검사합니다. 나중에 자기소개/링크를 채우거나 프로젝트를 추가하면 그에 맞게 검사 기대값도 수정하세요.
+`npm run check`는 제공된 자기소개·세 프로젝트·등록 연락처·공개 자료 경계·실제 이미지 경로·빌드 자원을 검사합니다. Fluento는 승인한 사용자 캡처/첨부 Figma만 사용하도록 SHA와 공개 폴더를 검사합니다. 나중에 프로젝트나 자료를 추가하면 허용 출처와 검사 기대값도 함께 갱신하세요.
 
 ## 내용 수정
 
@@ -36,17 +36,25 @@ npm run preview
 | 프로젝트 요약·팀·역할 | `projects[]` |
 | 개인 도구 / 전체 구성 | `personalTools` / `projectTools` |
 | 직접 맡은 작업 | `tasks` |
-| 구현 사례 | `cases[]`: need/work/implementation/result/evidence/image |
+| 구현 사례 | `cases[]`: need/work/implementation/result/image 또는 chapters[] |
+| 단계별 작업 이야기 | `cases[].chapters[]`: title/text/media, note: title/text |
+| 팀원 담당 범위 | collaboration |
 | SIMUS 제작 사례 | `scopes[]`: text/image/process |
-| 이미지 | cover/gallery 및 사례의 image |
-| 검증·한계 | validation |
+| 흐름별 화면 | `screenGroups[]`: title/text/images |
+| 이미지 | cover/scopes/cases의 image, screenGroups의 images, 추가 gallery |
+| 작업 정리 | closingTitle / closing[] |
+| 프로젝트 회고 | retrospective.title / retrospective.paragraphs |
 | 저장소·데모 주소 | links.github / links.demo |
 
-소개는 현재 `''`이며 화면에는 제목과 빈 공간만 있습니다. 직접 쓴 글을 넣으면 길이에 맞게 늘어납니다. 줄바꿈을 지원합니다. 연락 섹션은 페이지 마지막에 있으며, 실제 값이 있는 주소만 링크로 표시합니다. 이메일에는 주소만 입력하세요. 이력서 파일은 `public/`에 두고 사이트 기준 경로를 쓸 경우 배포 base에 맞는 실제 주소를 넣으세요.
+소개는 본인이 제공한 문구를 반영했으며 빈 줄로 문단을 구분합니다. 소개와 개인 기술스택은 데스크톱·모바일 모두 세로로 이어집니다. 그 아래 세 프로젝트와 마지막 연락처가 있습니다. 실제 값이 있는 주소만 링크로 표시합니다. 이메일에는 주소만 입력하세요. 이력서 파일은 `public/`에 두고 사이트 기준 경로를 쓸 경우 배포 base에 맞는 실제 주소를 넣으세요.
 
-### 모바일 UI 후속 사례
+작성할 경험과 추가 화면은 [직접 작성·제공할 내용](docs/redesign/CONTENT-TO-WRITE.md)에 우선순위·구체 질문·사용 위치별로 정리했습니다. 이 문서는 사이트 방문자에게 노출하지 않습니다.
 
-`src/data/future-work.js`는 비공개 작성용 파일이며 앱에서 import하지 않습니다. 개선 전후 이미지, 문제·목표·변경·기기·검증을 채우고 사실 확인을 마친 다음 Fluento의 공개 `cases` 배열에 옮기세요. `published`만 true로 바꿔도 자동 노출되는 구조는 아닙니다. 비공개 정보가 번들에 섞이지 않도록 의도적으로 분리했습니다.
+### Fluento 모바일 디자인과 후속 구현
+
+첨부 `Untitled.fig`에서 추출한 402px 모바일 디자인 7종은 Fluento의 `cases` 중 `mobile-ui`에 공개했습니다. 실제 앱 구현 완료와 구분하는 디자인 사례입니다. 원본 .fig는 공개 폴더에 포함하지 않습니다. 원본 노드/텍스트·추출 방식은 [Figma 분석 기록](docs/redesign/FLUENTO-MOBILE-20261214.md)에 있습니다.
+
+`src/data/future-work.js`는 아직 없는 실제 모바일 코드 적용·기기 테스트를 위한 비공개 작성용 파일입니다. 앱에서 import하지 않으며 `published`만 true로 바꿔도 자동 공개되지 않습니다. 실제 적용 이미지·기기·결과가 준비되면 확인한 내용만 별도 공개 사례에 추가하세요.
 
 ### 이미지 교체
 
@@ -58,12 +66,15 @@ image: {
   title: '제작물 이름',
   alt: '형태와 시점을 설명하는 문장',
   caption: '개인 제작물 · 제작 미리보기',
+  width: 1400,
+  height: 1050,
+  description: '이 화면이나 제작 요소의 역할',
 }
 ```
 
-개인 제작물, 프로젝트 전체 장면, 제작 후보/검증 자료를 캡션으로 구분합니다. 이미지 확대는 닫기 버튼·Escape·바깥 클릭을 지원하고 원래 버튼으로 포커스가 돌아갑니다. 이미지 로드가 실패하면 제목이 있는 대체 영역을 표시합니다.
+`width`/`height`에는 실제 이미지 픽셀 크기를 입력하세요. 로딩 전에도 공간을 확보해 상세 목차 이동 시 위치가 흔들리는 것을 줄입니다. 대표 이미지만 먼저 읽고 나머지는 지연 로딩합니다. 개인 제작물, 프로젝트 전체 장면, 제작 미리보기·테스트 자료를 캡션으로 구분합니다. 이미지 확대는 ‘크게 보기/화면에 맞추기’, 닫기 버튼·Escape·바깥 클릭을 지원하고 원래 버튼으로 포커스가 돌아갑니다. 이미지 로드가 실패하면 제목이 있는 대체 영역을 표시합니다.
 
-출처와 해시는 `src/data/media-sources.json`에 기록합니다. SIMUS는 현재 맵의 참조·교환본과 연결되는 구역·소품 미리보기와 결과 UI 캡처를 사용합니다. Hobbist는 기존 Android 시연 영상에서 실제 화면 프레임을 추출했습니다. Blender·Unity·WebGL 원본은 포함하지 않습니다.
+출처와 해시는 공개 데이터에서 분리한 `docs/redesign/media-sources.json`에 기록합니다. Fluento 11장(직접 제공한 PC 캡처 4장·첨부 Figma 디자인 7장), SIMUS 16장, Hobbist 6장으로 전체 33장입니다. Fluento의 다른 보관 캡처와 미사용 사본은 `.reference/public-unused-20261214`에 보관해 배포에서 제외했습니다. SIMUS는 맵과 연결된 구역·소품과 결과 UI를, Hobbist는 기존 Android 시연의 실제 프레임을 사용합니다. SIMUS 로딩·오류는 기존 컴포넌트의 격리 실행 예시 상태입니다. Blender·Unity·WebGL·Figma 원본은 배포에 포함하지 않습니다.
 
 ## 경로와 GitHub Pages 준비
 
@@ -82,6 +93,10 @@ npm run preview -- --base=/Prof/
 
 ## 분석과 검증 자료
 
+- [Figma 원본 분석·모바일 디자인·출처 제한 반영](docs/redesign/FLUENTO-MOBILE-20261214.md)
+- [SIMUS 본인 작성 경험·버전별 이미지 반영](docs/redesign/SIMUS-STORY-20261214.md)
+- [이번 상세 콘텐츠·이미지 보강 기록](docs/redesign/CONTENT-EXPANSION-20261214.md)
+- [직접 작성·제공할 내용](docs/redesign/CONTENT-TO-WRITE.md)
 - [이번 수정의 담당 범위·맵 사용 근거·하비스트 분석](docs/redesign/UPDATE-20261214.md)
 - [설계와 문서 적용 원칙](docs/redesign/PLAN.md)
 - [프로젝트 근거·기여 분석표](docs/redesign/EVIDENCE.md)

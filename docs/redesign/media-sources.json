@@ -1,0 +1,561 @@
+{
+  "updatedAt": "2026-12-14",
+  "files": [
+    {
+      "project": "SIMUS",
+      "output": "images/simus-city-v003-december.webp",
+      "source": "C:\\Project\\simus\\docs\\verification\\v003-result-review-20261202\\finalized-scored-city.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sourceSha256": "0d7ccd85291dcc6347b94a79a0af966fd774fa6466b997c459f3a7495dc3e118",
+      "sha256": "29ada17f5620b14ea1a01084d580c6a3468450667ed7149a6baea454dad6327d",
+      "basis": "v003 December verification evidence; project context, not an individual authorship claim",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-bus-stop-v003-december.webp",
+      "source": "C:\\Project\\simus\\docs\\verification\\v003-event-staging-20261201\\candidate-c\\04-uncovered.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sourceSha256": "94aaae64704c414a33c1f6b1b363ae9b0d177c544a421abd2029a00940fc2b15",
+      "sha256": "0c601bee59eaa30f8a5f41475fae2f46f6de3ca675dbea81d2f7e8da07d18f8a",
+      "basis": "v003 December verification evidence; project context, not an individual authorship claim",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-river-v003-december.webp",
+      "source": "C:\\Project\\simus\\docs\\verification\\v003-event-staging-20261201\\candidate-c\\14-uncovered.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sourceSha256": "90d768292a645d162c762994b6a712bd91dd10e42b99d2d4c0a07b915d61e160",
+      "sha256": "d0dd797bb9e84deaa9a91fc86f0a87ae2dee827d4a391922d44f06e999c2361f",
+      "basis": "v003 December verification evidence; project context, not an individual authorship claim",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/01-dashboard.png",
+      "source": "C:\\Project\\Prof\\img\\01-dashboard.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "a1776f38f9fff7fc9725f9df9064a10dd572ee8263c0a69952d315932d7291d9",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/02-ai-friends.png",
+      "source": "C:\\Project\\Prof\\img\\02-ai-friends.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "c3788cbe073c057590ed395cd5e3d95d91d6e9e908d2feb8d1a4514628daa589",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution",
+      "usedInPortfolio": true,
+      "approvedSource": "user-capture"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/03-ai-chat.png",
+      "source": "C:\\Project\\Prof\\img\\03-ai-chat.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "7c96879127eaf30b56966311cb8f6395b7c6e04da974d1edbd1b976fd8f1d963",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution",
+      "usedInPortfolio": true,
+      "approvedSource": "user-capture"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/04-live-correction.png",
+      "source": "C:\\Project\\Prof\\img\\04-live-correction.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "24f9716d8808fa42ef92fda6458db725aa16d8361a452151d5be4f6f7d01fd67",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution",
+      "usedInPortfolio": true,
+      "approvedSource": "user-capture"
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/05-wrong-answer-notes.png",
+      "source": "C:\\Project\\Prof\\img\\05-wrong-answer-notes.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "bc072e3affd01f58adb8ed01e1d8390c0564672004c3489b6a1a241397320b7f",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/06-custom-friend.png",
+      "source": "C:\\Project\\Prof\\img\\06-custom-friend.png",
+      "dimensions": [
+        2880,
+        1800
+      ],
+      "sha256": "6cf2bd6f9405598389a1db2a5da47cdbaaf371cf7c42190780506df9eefd9fe5",
+      "basis": "User-provided capture, copied unchanged on 2026-12-07; dashboard and wrong-answer frontend implementation excluded from personal contribution",
+      "usedInPortfolio": true,
+      "approvedSource": "user-capture"
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-assets/convenience-store.png",
+      "source": "C:\\Project\\simus\\assets\\library\\buildings\\convenience_store\\previews\\SIMUS_Convenience_Store_Preview.png",
+      "sha256": "7a938ab4cc169fca749bc16d2ec7cf105cc773f070c816b4a070052324f4d5ac",
+      "basis": "User identified assets/library as personal work on 2026-12-14. Production preview; received status is not final scene approval.",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-assets/street-trees.png",
+      "source": "C:\\Project\\simus\\assets\\library\\vegetation\\street_landscape\\previews\\SIMUS_Trees_Preview.png",
+      "sha256": "303d80f63e2df1b1970462868dd4aea64211b05bd5a63e4332f9fbd95abc88ca",
+      "basis": "User identified assets/library as personal work on 2026-12-14. Production preview; received status is not final scene approval.",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-assets/cleaner-npc.png",
+      "source": "C:\\Project\\simus\\assets\\library\\characters\\role_variants_v001\\previews\\environment_states_v3\\NPC_CLEANER_Front.png",
+      "sha256": "532c33804e64d2f0431da8b9f55f5cbcb31b16a656ae724ccd4f8657b2cfac94",
+      "basis": "User identified assets/library as personal work on 2026-12-14. Production preview; received status is not final scene approval.",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/campus.png",
+      "source": "C:/Project/simus/assets/library/maps/city_masterplan_v003/previews/Campus_Review_01.png",
+      "sha256": "54e0b8ed8352aeb0808b4e03349a617da0f596bd088c3a8fa410db6baab36ae8",
+      "sourceSha256": "54e0b8ed8352aeb0808b4e03349a617da0f596bd088c3a8fa410db6baab36ae8",
+      "basis": "Map source and active-scene reference audit or original result UI verification fixture; see docs/redesign/UPDATE-20261214.md",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/cafe.png",
+      "source": "C:/Project/simus/assets/library/maps/city_masterplan_v003/previews/Cafe_Entry_Review_02.png",
+      "sha256": "60ae37ace1b929d447a04dbf50e7034d495d02fc4fc08d84113d50c5c8270519",
+      "sourceSha256": "60ae37ace1b929d447a04dbf50e7034d495d02fc4fc08d84113d50c5c8270519",
+      "basis": "Map source and active-scene reference audit or original result UI verification fixture; see docs/redesign/UPDATE-20261214.md",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/road-control.png",
+      "source": "C:/Project/simus/assets/library/maps/city_masterplan_v003/previews/event_places/Event_28.png",
+      "sha256": "44c9686ae9a0d5d5f03ce5fb3134ed6492e29e01c9b5715d9bc832d945d2e74f",
+      "sourceSha256": "44c9686ae9a0d5d5f03ce5fb3134ed6492e29e01c9b5715d9bc832d945d2e74f",
+      "basis": "Map source and active-scene reference audit or original result UI verification fixture; see docs/redesign/UPDATE-20261214.md",
+      "usedInPortfolio": false
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/result-report.png",
+      "source": "C:/Project/simus/docs/verification/v003-result-review-20261202/finalized-scored-report.png",
+      "sha256": "bdbaa7df189bd097ed4b6a24dc3bc266a81da1f9b08886e6ccd2e6bb84029d0d",
+      "sourceSha256": "bdbaa7df189bd097ed4b6a24dc3bc266a81da1f9b08886e6ccd2e6bb84029d0d",
+      "basis": "Map source and active-scene reference audit or original result UI verification fixture; see docs/redesign/UPDATE-20261214.md",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/result-mobile.png",
+      "source": "C:/Project/simus/docs/verification/v003-result-review-20261202/fixture-mobile-report.png",
+      "sha256": "272d3aaa8d98129f4bfd9de89fd5443d84cd484bc9053ed9a03f49c447d6b468",
+      "sourceSha256": "272d3aaa8d98129f4bfd9de89fd5443d84cd484bc9053ed9a03f49c447d6b468",
+      "basis": "Map source and active-scene reference audit or original result UI verification fixture; see docs/redesign/UPDATE-20261214.md",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Hobbist",
+      "output": "images/hobbist/gallery.jpg",
+      "source": "C:/Project/Hobbist/docs/media/demo.mp4",
+      "sourceSha256": "edc4c63c93c1e4728d854655d014c7f6ee26f45d8e60dfb388f8fdd02e8a44e6",
+      "sha256": "63e433ff4061deca883cc1b54054571c532ed154fdbf4ef79152e21c673ddc1f",
+      "timestampSeconds": 3,
+      "basis": "Unaltered full frame from existing Android demonstration; FFmpeg local extraction, not a new app run.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Hobbist",
+      "output": "images/hobbist/upload.jpg",
+      "source": "C:/Project/Hobbist/docs/media/demo.mp4",
+      "sourceSha256": "edc4c63c93c1e4728d854655d014c7f6ee26f45d8e60dfb388f8fdd02e8a44e6",
+      "sha256": "5c9b343cb7f6b59bbc3090d13191b8b21729c74fe4afed74cea38d24800152f6",
+      "timestampSeconds": 10,
+      "basis": "Unaltered full frame from existing Android demonstration; FFmpeg local extraction, not a new app run.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Hobbist",
+      "output": "images/hobbist/chat.jpg",
+      "source": "C:/Project/Hobbist/docs/media/demo.mp4",
+      "sourceSha256": "edc4c63c93c1e4728d854655d014c7f6ee26f45d8e60dfb388f8fdd02e8a44e6",
+      "sha256": "c17a94f6e3486ced14d48897051b79a3bd345e6e2bbdd471920d2c6290795954",
+      "timestampSeconds": 22,
+      "basis": "Unaltered full frame from existing Android demonstration; FFmpeg local extraction, not a new app run.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/07-login.jpg",
+      "source": "C:/Project/Prof/.qa/fluento-login-20261206.jpg",
+      "basis": "Archived actual browser capture. Current 26 source screen files match capture source copy; no new original app run. May contain mock/default data.",
+      "sha256": "dbc3a020814422f80a9ca25933f953cfa0b8db65a4acbd8d0101cd9045e22774",
+      "sourceSha256": "dbc3a020814422f80a9ca25933f953cfa0b8db65a4acbd8d0101cd9045e22774",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "usedInPortfolio": false
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/08-signup.jpg",
+      "source": "C:/Project/Prof/.qa/fluento-signup-20261206.jpg",
+      "basis": "Archived actual browser capture. Current 26 source screen files match capture source copy; no new original app run. May contain mock/default data.",
+      "sha256": "d3515ac630a16374a67eadbfd677e31522a52db301df1a8f2d605a202f14def6",
+      "sourceSha256": "d3515ac630a16374a67eadbfd677e31522a52db301df1a8f2d605a202f14def6",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "usedInPortfolio": false
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/09-friend-list.jpg",
+      "source": "C:/Project/Prof/.qa/fluento-friends-20261206.jpg",
+      "basis": "Archived actual browser capture. Current 26 source screen files match capture source copy; no new original app run. May contain mock/default data.",
+      "sha256": "a5ea7e58e1bf86ea2eee073ebca263d3da1420326f95b7c79e4741fe01f4d59e",
+      "sourceSha256": "a5ea7e58e1bf86ea2eee073ebca263d3da1420326f95b7c79e4741fe01f4d59e",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "usedInPortfolio": false
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/10-chat-list.jpg",
+      "source": "C:/Project/Prof/.qa/fluento-chat-list-20261206.jpg",
+      "basis": "Archived actual browser capture. Current 26 source screen files match capture source copy; no new original app run. May contain mock/default data.",
+      "sha256": "18f8b4eb1f30c433fe7a8b41c0d5fe84fa33c4c130137594477605f2d1a4f903",
+      "sourceSha256": "18f8b4eb1f30c433fe7a8b41c0d5fe84fa33c4c130137594477605f2d1a4f903",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "usedInPortfolio": false
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento/11-settings.jpg",
+      "source": "C:/Project/Prof/.qa/fluento-settings-20261206.jpg",
+      "basis": "Archived actual browser capture. Current 26 source screen files match capture source copy; no new original app run. May contain mock/default data.",
+      "sha256": "21f6d48a48491953045e59bd69b565621b4f2a96d7f03d2aaa51fdbb6d8ce176",
+      "sourceSha256": "21f6d48a48491953045e59bd69b565621b4f2a96d7f03d2aaa51fdbb6d8ce176",
+      "dimensions": [
+        1265,
+        983
+      ],
+      "usedInPortfolio": false
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/subway.png",
+      "source": "C:/Project/simus/assets/library/maps/city_masterplan_v003/previews/Subway_Entry_Review_02.png",
+      "basis": "Existing v003 map production preview or result UI verification screenshot, copied unchanged. See CONTENT-EXPANSION-20261214.md.",
+      "sha256": "725d6987b61fa2888a887bf2e4aa3809c1df4fa1895fadef8fd798304ee9278e",
+      "sourceSha256": "725d6987b61fa2888a887bf2e4aa3809c1df4fa1895fadef8fd798304ee9278e",
+      "dimensions": [
+        1000,
+        800
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/cafe-counter.png",
+      "source": "C:/Project/simus/assets/library/maps/city_masterplan_v003/previews/event_places/Event_08.png",
+      "basis": "Existing v003 map production preview or result UI verification screenshot, copied unchanged. See CONTENT-EXPANSION-20261214.md.",
+      "sha256": "4aba6be5dd3a6d1c8fe7d00baf42d8b4f18d8839dc0f1b02b80fedb0cc05cad5",
+      "sourceSha256": "4aba6be5dd3a6d1c8fe7d00baf42d8b4f18d8839dc0f1b02b80fedb0cc05cad5",
+      "dimensions": [
+        800,
+        600
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/report-detail.png",
+      "source": "C:/Project/simus/docs/verification/v003-result-review-20261202/fixture-desktop-report.png",
+      "basis": "Existing v003 map production preview or result UI verification screenshot, copied unchanged. See CONTENT-EXPANSION-20261214.md.",
+      "sha256": "e4a1322caf621eca95048d8e7b4803e7f666f5dd24ee31793757d8dcbe20cdef",
+      "sourceSha256": "e4a1322caf621eca95048d8e7b4803e7f666f5dd24ee31793757d8dcbe20cdef",
+      "dimensions": [
+        1100,
+        700
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/loading.jpg",
+      "source": "C:/Project/simus/web/src/app/result/ResultPreparation.tsx",
+      "basis": "Isolated rendering of unmodified existing ResultPreparation/StatusScreen and CSS. Sample props; no API or production server. Captured 1440x900 2026-12-14.",
+      "sha256": "7ff2562ac0e42ca2b3c16311fd36eba792e22ecd3d53a271afdaf48141ddc889",
+      "sourceSha256": "4096ae4a0737d7761e4d2f3bc7e411510597ff33710a7023692b1a793d7c75cc",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-map/result-error.jpg",
+      "source": "C:/Project/simus/web/src/app/result/ResultPreparation.tsx",
+      "basis": "Isolated rendering of unmodified existing ResultPreparation/StatusScreen and CSS. Sample props; no API or production server. Captured 1440x900 2026-12-14.",
+      "sha256": "3288f757ab0d8e61138afa39fb9879e2f56bdf563502432a3e8961cde9cb106f",
+      "sourceSha256": "4096ae4a0737d7761e4d2f3bc7e411510597ff33710a7023692b1a793d7c75cc",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Hobbist",
+      "output": "images/hobbist/create-gallery.jpg",
+      "source": "C:/Project/Hobbist/docs/media/demo.mp4",
+      "timestampSeconds": 8,
+      "basis": "Full actual Android demonstration frame, local extraction. Sample artwork is not a claim of personal art authorship.",
+      "sha256": "f07efa9f7521660da89ab439297a13712b58d90f6d1d1be8b2077fccce8b8bad",
+      "sourceSha256": "edc4c63c93c1e4728d854655d014c7f6ee26f45d8e60dfb388f8fdd02e8a44e6",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Hobbist",
+      "output": "images/hobbist/manage-artwork.jpg",
+      "source": "C:/Project/Hobbist/docs/media/demo.mp4",
+      "timestampSeconds": 17,
+      "basis": "Full actual Android demonstration frame, local extraction. Sample artwork is not a claim of personal art authorship.",
+      "sha256": "eb7dbe1f08a6b59df3d428d30a0264f24eae7397e1867b306e7e195532bfc4c5",
+      "sourceSha256": "edc4c63c93c1e4728d854655d014c7f6ee26f45d8e60dfb388f8fdd02e8a44e6",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Hobbist",
+      "output": "images/hobbist/artwork-detail.jpg",
+      "source": "C:/Project/Hobbist/docs/media/demo.mp4",
+      "timestampSeconds": 20.7,
+      "basis": "Full actual Android demonstration frame, local extraction. Sample artwork is not a claim of personal art authorship.",
+      "sha256": "2553348b9ff59b940c94cc200f7fae339b19ef671c81859f3e69b93a98595ea5",
+      "sourceSha256": "edc4c63c93c1e4728d854655d014c7f6ee26f45d8e60dfb388f8fdd02e8a44e6",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-process/v1-neighborhood.png",
+      "source": "C:/Project/simus/docs/unity-neighborhood/Unity_Overview.png",
+      "sha256": "72ad7ea023c9c4a0e8cba3d06ab3cbc00e3824662b52b0352b14a74aad4356d8",
+      "sourceSha256": "72ad7ea023c9c4a0e8cba3d06ab3cbc00e3824662b52b0352b14a74aad4356d8",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "basis": "Historical initial Neighborhood prototype; not current map.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-process/v2-layout.png",
+      "source": "C:/Project/simus/docs/planning/city_rebuild_v002/top-view.png",
+      "sha256": "98eeb047fb7b32c699f4fe683abc3aa95659e5931d95dbddc0b4ac295217e694",
+      "sourceSha256": "98eeb047fb7b32c699f4fe683abc3aa95659e5931d95dbddc0b4ac295217e694",
+      "dimensions": [
+        3240,
+        3060
+      ],
+      "basis": "v002 planning draft, not Unity render or final approval.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-process/v2-unity.png",
+      "source": "C:/Project/simus/docs/verification/city-rebuild-v002-phase8-captures/after/01-city.png",
+      "sha256": "8da2e2660f9b42243cba9ac883533860144e8527fe14a51b07fe1ebd12054949",
+      "sourceSha256": "8da2e2660f9b42243cba9ac883533860144e8527fe14a51b07fe1ebd12054949",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "basis": "Historical actual Unity v002 Play Mode camera capture.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-process/v3-participation.png",
+      "source": "C:/Project/simus/docs/portfolio/2026-11-30/05-city-desktop.png",
+      "sha256": "a8e548e76c1f5ecdba4f0e7286bc517eeb7a7810cebf2afe40a70226366ed145",
+      "sourceSha256": "a8e548e76c1f5ecdba4f0e7286bc517eeb7a7810cebf2afe40a70226366ed145",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "basis": "Project-wide v003 participate test capture; personal map, teammate play UI.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "SIMUS",
+      "output": "images/simus-process/recycle-station.png",
+      "source": "C:/Project/simus/assets/library/props/recycle_station_v001/previews/11_Unity_Complete.png",
+      "sha256": "e07ab64ccb46d99fa3a96589dd5734a47e76a73558a992929a36bc4ae925e5bb",
+      "sourceSha256": "e07ab64ccb46d99fa3a96589dd5734a47e76a73558a992929a36bc4ae925e5bb",
+      "dimensions": [
+        1500,
+        1000
+      ],
+      "basis": "Personal asset per latest user statement. Asset preview, not proof of final active map placement.",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/01-home.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "6be80520538804873a288478bbc03da3d0a2856be78bf2be639b992adcaa3fee",
+      "dimensions": [
+        804,
+        2096
+      ],
+      "nodeId": "1:2",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/02-review.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "ac8681b8ad48eca1aad253aeb323c7b8795f7c060890850916ad5422d9a6a305",
+      "dimensions": [
+        804,
+        1770
+      ],
+      "nodeId": "1:588",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/03-friends.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "afdcbe927c0c3a756097785528a426a7effd1c8668d3a2d416a5e11ef222028d",
+      "dimensions": [
+        804,
+        1748
+      ],
+      "nodeId": "1:1038",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/04-chat.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "2a4e580faa809320c86e7d038db38ff5fa508841105b939195a8905cdc9a2acc",
+      "dimensions": [
+        804,
+        1884
+      ],
+      "nodeId": "1:1241",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/05-add-method.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "eedab31ef09e1886f9f608d546d17713235d0d83a8e484a5402fcc39a2add4cd",
+      "dimensions": [
+        804,
+        1748
+      ],
+      "nodeId": "1:1411",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/06-custom.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "f43d3b0f97a9ee17d654621f4d4e4bb60938c6382ba8163a92ca8353c98d6041",
+      "dimensions": [
+        804,
+        2358
+      ],
+      "nodeId": "1:1559",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    },
+    {
+      "project": "Fluento",
+      "output": "images/fluento-mobile/07-default-friends.png",
+      "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+      "sourceSha256": "775ac5b65ff1f5d87d94abe79c49c2340d561dabbc2c13a25b31603fdc01dd53",
+      "sha256": "7787661f62b40b49d515d82fb4262902dde8594b611e5726f0cb1ced680385c5",
+      "dimensions": [
+        804,
+        1928
+      ],
+      "nodeId": "1:1748",
+      "basis": "User-provided Figma static mobile design frame. Offline refig 0.0.7 native node rendering at 2x with original Pretendard font, no design-to-code reconstruction, no app execution.",
+      "approvedSource": "user-figma",
+      "usedInPortfolio": true
+    }
+  ]
+}

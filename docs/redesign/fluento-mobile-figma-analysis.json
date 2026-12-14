@@ -1,0 +1,208 @@
+{
+  "source": "C:/Users/sonmi/Downloads/Untitled.fig",
+  "frames": [
+    {
+      "id": "1:2",
+      "size": {
+        "x": 402,
+        "y": 1048
+      },
+      "nodeCount": 127,
+      "texts": [
+        "안녕하세요, 순민경님",
+        "오늘의 동기부여",
+        "완벽하게 말하려 하지 않아도 괜찮아요.",
+        "매일 한 문장씩, 어제보다 자연스럽게.",
+        "대화 시작하기",
+        "학습 연속",
+        "3",
+        "일",
+        "학습한 표현",
+        "24",
+        "개",
+        "대화 횟수",
+        "7",
+        "회",
+        "오늘의 목표",
+        "0/3",
+        "10분간 영어 대화 진행하기",
+        "새로운 표현 3개 저장하기",
+        "오답노트 다시 확인하기",
+        "오늘의 표현",
+        "◖))",
+        "“That makes sense.”",
+        "“그거 말이 되네 / 이해가 돼.”",
+        "That makes sense. I’ll give it a try."
+      ],
+      "interactions": []
+    },
+    {
+      "id": "1:588",
+      "size": {
+        "x": 402,
+        "y": 885
+      },
+      "nodeCount": 105,
+      "texts": [
+        "오답노트",
+        "LEARN FROM MISTAKES",
+        "3개의 표현이 복습을 기다리고 있어요",
+        "대문자",
+        "오늘",
+        "×",
+        "i finished a project today.",
+        "I finished a project today.",
+        "문장의 시작은 항상 대문자로 써주세요.",
+        "단어 선택",
+        "오늘",
+        "×",
+        "I am interesting in cooking.",
+        "I am interested in cooking.",
+        "감정을 느끼는 사람에게는 interested를 사용해요.",
+        "문법",
+        "오늘",
+        "×",
+        "She go to work every day.",
+        "She goes to work every day.",
+        "3인칭 단수 주어 뒤 동사에는 -s를 붙여요."
+      ],
+      "interactions": []
+    },
+    {
+      "id": "1:1038",
+      "size": {
+        "x": 402,
+        "y": 874
+      },
+      "nodeCount": 92,
+      "texts": [
+        "AI 친구",
+        "유",
+        "유림",
+        "친구",
+        "성별",
+        "female",
+        "성격",
+        "친절함 · 차분함",
+        "대화하기",
+        "S",
+        "Sophie",
+        "이웃"
+      ],
+      "interactions": []
+    },
+    {
+      "id": "1:1241",
+      "size": {
+        "x": 402,
+        "y": 942
+      },
+      "nodeCount": 70,
+      "texts": [
+        "←",
+        "S",
+        "Sophie",
+        "Sophie와의 대화 1",
+        "실시간 코칭",
+        "i finished a project today. → “I finished a project today.”",
+        "×",
+        "오늘",
+        "S",
+        "Sophie",
+        "Hi! It’s nice to see you again. How was your day?",
+        "오후 2:14",
+        "It was pretty good! I finished a project today.",
+        "오후 2:15",
+        "S",
+        "Sophie",
+        "That’s great to hear! What kind of project was it?",
+        "오후 2:15",
+        "영어로 메시지를 입력하세요"
+      ],
+      "interactions": []
+    },
+    {
+      "id": "1:1411",
+      "size": {
+        "x": 402,
+        "y": 874
+      },
+      "nodeCount": 64,
+      "texts": [
+        "←",
+        "AI 친구 추가",
+        "ADD AI FRIEND",
+        "어떤 방식으로 친구를 추가할까요?",
+        "준비된 AI를 선택하거나 원하는 모습으로 직접 만들 수 있어요.",
+        "기본 AI 친구",
+        "성격과 역할이 준비된 친구를 바로 추가해요.",
+        "직접 만들기",
+        "이름, 관계, 성격을 원하는 대로 설정해요."
+      ],
+      "interactions": []
+    },
+    {
+      "id": "1:1559",
+      "size": {
+        "x": 402,
+        "y": 1179
+      },
+      "nodeCount": 82,
+      "texts": [
+        "←",
+        "나만의 AI 친구 만들기",
+        "CREATE YOUR PARTNER",
+        "어떤 친구와\n대화하고 싶나요?",
+        "원하는 성격과 관계를 설정하면 나만의 AI 친구가 완성돼요.",
+        "프로필 이미지",
+        "선택 사항",
+        "이름 *",
+        "예: Emma",
+        "관계 *",
+        "예: 친구, 동료, 영어 튜터",
+        "성별",
+        "여성",
+        "남성",
+        "상관없음",
+        "성격",
+        "예: 유쾌함, 차분함, 따뜻함",
+        "메모",
+        "이 친구와 나누고 싶은 대화나 역할을 적어주세요.",
+        "AI 친구 만들기"
+      ],
+      "interactions": []
+    },
+    {
+      "id": "1:1748",
+      "size": {
+        "x": 402,
+        "y": 964
+      },
+      "nodeCount": 81,
+      "texts": [
+        "←",
+        "기본 AI 선택",
+        "DEFAULT AI FRIENDS",
+        "대화하고 싶은 친구를 선택하세요",
+        "친구는 추가한 뒤 바로 영어 대화를 시작할 수 있어요.",
+        "J",
+        "Jamie",
+        "회사 동료 · 친절함 · 현실적임",
+        "추가하기",
+        "C",
+        "Charles",
+        "영어 튜터 · 차분함 · 꼼꼼함",
+        "추가하기",
+        "A",
+        "Alex",
+        "여행 메이트 · 활발함 · 유쾌함",
+        "추가하기",
+        "J",
+        "Jenny",
+        "카페 사장님 · 다정함 · 편안함",
+        "추가하기"
+      ],
+      "interactions": []
+    }
+  ]
+}
