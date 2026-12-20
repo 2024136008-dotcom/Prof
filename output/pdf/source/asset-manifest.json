@@ -1,0 +1,389 @@
+[
+  {
+    "image": "images/fluento-mobile/01-home.png",
+    "sha256": "6be80520538804873a288478bbc03da3d0a2856be78bf2be639b992adcaa3fee",
+    "copy": "assets/images/fluento-mobile/01-home.jpg",
+    "size": [
+      804,
+      2096
+    ]
+  },
+  {
+    "image": "images/fluento-mobile/02-review.png",
+    "sha256": "ac8681b8ad48eca1aad253aeb323c7b8795f7c060890850916ad5422d9a6a305",
+    "copy": "assets/images/fluento-mobile/02-review.jpg",
+    "size": [
+      804,
+      1770
+    ]
+  },
+  {
+    "image": "images/fluento-mobile/03-friends.png",
+    "sha256": "afdcbe927c0c3a756097785528a426a7effd1c8668d3a2d416a5e11ef222028d",
+    "copy": "assets/images/fluento-mobile/03-friends.jpg",
+    "size": [
+      804,
+      1748
+    ]
+  },
+  {
+    "image": "images/fluento-mobile/04-chat.png",
+    "sha256": "2a4e580faa809320c86e7d038db38ff5fa508841105b939195a8905cdc9a2acc",
+    "copy": "assets/images/fluento-mobile/04-chat.jpg",
+    "size": [
+      804,
+      1884
+    ]
+  },
+  {
+    "image": "images/fluento-mobile/05-add-method.png",
+    "sha256": "eedab31ef09e1886f9f608d546d17713235d0d83a8e484a5402fcc39a2add4cd",
+    "copy": "assets/images/fluento-mobile/05-add-method.jpg",
+    "size": [
+      804,
+      1748
+    ]
+  },
+  {
+    "image": "images/fluento-mobile/06-custom.png",
+    "sha256": "f43d3b0f97a9ee17d654621f4d4e4bb60938c6382ba8163a92ca8353c98d6041",
+    "copy": "assets/images/fluento-mobile/06-custom.jpg",
+    "size": [
+      804,
+      2358
+    ]
+  },
+  {
+    "image": "images/fluento-mobile/07-default-friends.png",
+    "sha256": "7787661f62b40b49d515d82fb4262902dde8594b611e5726f0cb1ced680385c5",
+    "copy": "assets/images/fluento-mobile/07-default-friends.jpg",
+    "size": [
+      804,
+      1928
+    ]
+  },
+  {
+    "image": "images/fluento/02-ai-friends.png",
+    "sha256": "c3788cbe073c057590ed395cd5e3d95d91d6e9e908d2feb8d1a4514628daa589",
+    "copy": "assets/images/fluento/02-ai-friends.jpg",
+    "size": [
+      2200,
+      1375
+    ]
+  },
+  {
+    "image": "images/fluento/03-ai-chat.png",
+    "sha256": "7c96879127eaf30b56966311cb8f6395b7c6e04da974d1edbd1b976fd8f1d963",
+    "copy": "assets/images/fluento/03-ai-chat.jpg",
+    "size": [
+      2200,
+      1375
+    ]
+  },
+  {
+    "image": "images/fluento/04-live-correction.png",
+    "sha256": "24f9716d8808fa42ef92fda6458db725aa16d8361a452151d5be4f6f7d01fd67",
+    "copy": "assets/images/fluento/04-live-correction.jpg",
+    "size": [
+      2200,
+      1375
+    ]
+  },
+  {
+    "image": "images/fluento/06-custom-friend.png",
+    "sha256": "6cf2bd6f9405598389a1db2a5da47cdbaaf371cf7c42190780506df9eefd9fe5",
+    "copy": "assets/images/fluento/06-custom-friend.jpg",
+    "size": [
+      2200,
+      1375
+    ]
+  },
+  {
+    "image": "images/hobbist/artwork-detail.jpg",
+    "sha256": "2553348b9ff59b940c94cc200f7fae339b19ef671c81859f3e69b93a98595ea5",
+    "copy": "assets/images/hobbist/artwork-detail.jpg",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "image": "images/hobbist/chat.jpg",
+    "sha256": "c17a94f6e3486ced14d48897051b79a3bd345e6e2bbdd471920d2c6290795954",
+    "copy": "assets/images/hobbist/chat.jpg",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "image": "images/hobbist/create-gallery.jpg",
+    "sha256": "f07efa9f7521660da89ab439297a13712b58d90f6d1d1be8b2077fccce8b8bad",
+    "copy": "assets/images/hobbist/create-gallery.jpg",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "image": "images/hobbist/gallery.jpg",
+    "sha256": "63e433ff4061deca883cc1b54054571c532ed154fdbf4ef79152e21c673ddc1f",
+    "copy": "assets/images/hobbist/gallery.jpg",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "image": "images/hobbist/manage-artwork.jpg",
+    "sha256": "eb7dbe1f08a6b59df3d428d30a0264f24eae7397e1867b306e7e195532bfc4c5",
+    "copy": "assets/images/hobbist/manage-artwork.jpg",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "image": "images/hobbist/upload.jpg",
+    "sha256": "5c9b343cb7f6b59bbc3090d13191b8b21729c74fe4afed74cea38d24800152f6",
+    "copy": "assets/images/hobbist/upload.jpg",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "image": "images/simus-bus-stop-v003-december.webp",
+    "sha256": "0c601bee59eaa30f8a5f41475fae2f46f6de3ca675dbea81d2f7e8da07d18f8a",
+    "copy": "assets/images/simus-bus-stop-v003-december.jpg",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "image": "images/simus-city-v003-december.webp",
+    "sha256": "29ada17f5620b14ea1a01084d580c6a3468450667ed7149a6baea454dad6327d",
+    "copy": "assets/images/simus-city-v003-december.jpg",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "image": "images/simus-map/cafe-counter.png",
+    "sha256": "4aba6be5dd3a6d1c8fe7d00baf42d8b4f18d8839dc0f1b02b80fedb0cc05cad5",
+    "copy": "assets/images/simus-map/cafe-counter.jpg",
+    "size": [
+      800,
+      600
+    ]
+  },
+  {
+    "image": "images/simus-map/cafe.png",
+    "sha256": "60ae37ace1b929d447a04dbf50e7034d495d02fc4fc08d84113d50c5c8270519",
+    "copy": "assets/images/simus-map/cafe.jpg",
+    "size": [
+      1000,
+      750
+    ]
+  },
+  {
+    "image": "images/simus-map/loading.jpg",
+    "sha256": "7ff2562ac0e42ca2b3c16311fd36eba792e22ecd3d53a271afdaf48141ddc889",
+    "copy": "assets/images/simus-map/loading.jpg",
+    "size": [
+      1440,
+      900
+    ]
+  },
+  {
+    "image": "images/simus-map/report-detail.png",
+    "sha256": "e4a1322caf621eca95048d8e7b4803e7f666f5dd24ee31793757d8dcbe20cdef",
+    "copy": "assets/images/simus-map/report-detail.jpg",
+    "size": [
+      1100,
+      700
+    ]
+  },
+  {
+    "image": "images/simus-map/result-error.jpg",
+    "sha256": "3288f757ab0d8e61138afa39fb9879e2f56bdf563502432a3e8961cde9cb106f",
+    "copy": "assets/images/simus-map/result-error.jpg",
+    "size": [
+      1440,
+      900
+    ]
+  },
+  {
+    "image": "images/simus-map/result-mobile.png",
+    "sha256": "272d3aaa8d98129f4bfd9de89fd5443d84cd484bc9053ed9a03f49c447d6b468",
+    "copy": "assets/images/simus-map/result-mobile.jpg",
+    "size": [
+      390,
+      700
+    ]
+  },
+  {
+    "image": "images/simus-map/result-report.png",
+    "sha256": "bdbaa7df189bd097ed4b6a24dc3bc266a81da1f9b08886e6ccd2e6bb84029d0d",
+    "copy": "assets/images/simus-map/result-report.jpg",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "image": "images/simus-map/subway.png",
+    "sha256": "725d6987b61fa2888a887bf2e4aa3809c1df4fa1895fadef8fd798304ee9278e",
+    "copy": "assets/images/simus-map/subway.jpg",
+    "size": [
+      1000,
+      800
+    ]
+  },
+  {
+    "image": "images/simus-process/recycle-station.png",
+    "sha256": "e07ab64ccb46d99fa3a96589dd5734a47e76a73558a992929a36bc4ae925e5bb",
+    "copy": "assets/images/simus-process/recycle-station.jpg",
+    "size": [
+      1500,
+      1000
+    ]
+  },
+  {
+    "image": "images/simus-process/v1-neighborhood.png",
+    "sha256": "72ad7ea023c9c4a0e8cba3d06ab3cbc00e3824662b52b0352b14a74aad4356d8",
+    "copy": "assets/images/simus-process/v1-neighborhood.jpg",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "image": "images/simus-process/v2-layout.png",
+    "sha256": "98eeb047fb7b32c699f4fe683abc3aa95659e5931d95dbddc0b4ac295217e694",
+    "copy": "assets/images/simus-process/v2-layout.jpg",
+    "size": [
+      2200,
+      2078
+    ]
+  },
+  {
+    "image": "images/simus-process/v2-unity.png",
+    "sha256": "8da2e2660f9b42243cba9ac883533860144e8527fe14a51b07fe1ebd12054949",
+    "copy": "assets/images/simus-process/v2-unity.jpg",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "image": "images/simus-process/v3-participation.png",
+    "sha256": "a8e548e76c1f5ecdba4f0e7286bc517eeb7a7810cebf2afe40a70226366ed145",
+    "copy": "assets/images/simus-process/v3-participation.jpg",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "image": "images/simus-river-v003-december.webp",
+    "sha256": "d0dd797bb9e84deaa9a91fc86f0a87ae2dee827d4a391922d44f06e999c2361f",
+    "copy": "assets/images/simus-river-v003-december.jpg",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  {
+    "crop": "fluento-mobile-chat-coaching",
+    "original": "images/fluento-mobile/04-chat.png",
+    "box": [
+      20,
+      218,
+      784,
+      356
+    ]
+  },
+  {
+    "crop": "fluento-mobile-friend-options",
+    "original": "images/fluento-mobile/05-add-method.png",
+    "box": [
+      24,
+      480,
+      780,
+      940
+    ]
+  },
+  {
+    "crop": "fluento-mobile-custom-fields",
+    "original": "images/fluento-mobile/06-custom.png",
+    "box": [
+      65,
+      1015,
+      740,
+      1515
+    ]
+  },
+  {
+    "crop": "fluento-pc-correction",
+    "original": "images/fluento/04-live-correction.png",
+    "box": [
+      25,
+      145,
+      1700,
+      310
+    ]
+  },
+  {
+    "crop": "fluento-pc-form",
+    "original": "images/fluento/06-custom-friend.png",
+    "box": [
+      860,
+      220,
+      2480,
+      1100
+    ]
+  },
+  {
+    "crop": "cover-fluento",
+    "original": "images/fluento/04-live-correction.png",
+    "box": [
+      0,
+      0,
+      2880,
+      880
+    ]
+  },
+  {
+    "crop": "cover-simus",
+    "original": "images/simus-city-v003-december.webp",
+    "box": [
+      0,
+      140,
+      1280,
+      540
+    ]
+  },
+  {
+    "crop": "simus-loading",
+    "original": "images/simus-map/loading.jpg",
+    "box": [
+      500,
+      285,
+      940,
+      605
+    ]
+  },
+  {
+    "crop": "simus-error",
+    "original": "images/simus-map/result-error.jpg",
+    "box": [
+      500,
+      265,
+      940,
+      630
+    ]
+  }
+]

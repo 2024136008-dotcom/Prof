@@ -1,0 +1,243 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "id": "intro",
+      "contentBottom": 1002.921875,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 2,
+      "id": "skills",
+      "contentBottom": 908.421875,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 3,
+      "id": "projects",
+      "contentBottom": 1009.328125,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 4,
+      "id": "fluento",
+      "contentBottom": 1039.375,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 5,
+      "id": "fluento-friends",
+      "contentBottom": 1039.984375,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 6,
+      "id": "fluento-mobile-learning",
+      "contentBottom": 1009.046875,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 7,
+      "id": "fluento-mobile-friends",
+      "contentBottom": 1035.046875,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 8,
+      "id": "fluento-mobile-custom",
+      "contentBottom": 1001.71875,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 9,
+      "id": "simus",
+      "contentBottom": 1022.84375,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 10,
+      "id": "simus-assets",
+      "contentBottom": 980.390625,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 11,
+      "id": "simus-report",
+      "contentBottom": 1030.390625,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 12,
+      "id": "simus-states",
+      "contentBottom": 956.734375,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 13,
+      "id": "simus-deployment",
+      "contentBottom": 943.828125,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 14,
+      "id": "hobbist",
+      "contentBottom": 950.734375,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 15,
+      "id": "hobbist-contact",
+      "contentBottom": 956.5625,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 16,
+      "id": "reflection",
+      "contentBottom": 814.859375,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    },
+    {
+      "page": 17,
+      "id": "contact",
+      "contentBottom": 888.25,
+      "footerTop": 1070.015625,
+      "overflow": false,
+      "brokenImages": 0
+    }
+  ],
+  "errors": [],
+  "anchors": [
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#fluento",
+      "valid": true
+    },
+    {
+      "href": "#simus",
+      "valid": true
+    },
+    {
+      "href": "#hobbist",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#intro",
+      "valid": true
+    },
+    {
+      "href": "#fluento",
+      "valid": true
+    },
+    {
+      "href": "#simus",
+      "valid": true
+    },
+    {
+      "href": "#hobbist",
+      "valid": true
+    },
+    {
+      "href": "#projects",
+      "valid": true
+    }
+  ],
+  "navigation": {
+    "hash": "#simus",
+    "targetTop": 0.125
+  }
+}

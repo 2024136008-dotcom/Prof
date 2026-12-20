@@ -1,0 +1,153 @@
+{
+  "pages": 17,
+  "bytes": 5501457,
+  "sizeMB": 5.5,
+  "textCharacters": 8840,
+  "textSearchable": true,
+  "a4Portrait": true,
+  "footersValid": true,
+  "forbiddenExampleContentFound": false,
+  "embeddedFonts": {
+    "/AAAAAA+Pretendard-Bold": true,
+    "/BAAAAA+Pretendard-Regular": true
+  },
+  "links": [
+    {
+      "page": 1,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 1,
+      "uri": "https://github.com/2024136008-dotcom"
+    },
+    {
+      "page": 1,
+      "uri": "mailto:sopmin136008@gmail.com"
+    },
+    {
+      "page": 2,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 3,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 3,
+      "destination": "/fluento",
+      "targetPage": 4
+    },
+    {
+      "page": 3,
+      "destination": "/simus",
+      "targetPage": 9
+    },
+    {
+      "page": 3,
+      "destination": "/hobbist",
+      "targetPage": 14
+    },
+    {
+      "page": 4,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 5,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 6,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 7,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 8,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 9,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 10,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 11,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 12,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 13,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 14,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 15,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 16,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 17,
+      "destination": "/intro",
+      "targetPage": 1
+    },
+    {
+      "page": 17,
+      "uri": "https://github.com/2024136008-dotcom"
+    },
+    {
+      "page": 17,
+      "uri": "mailto:sopmin136008@gmail.com"
+    },
+    {
+      "page": 17,
+      "destination": "/fluento",
+      "targetPage": 4
+    },
+    {
+      "page": 17,
+      "destination": "/simus",
+      "targetPage": 9
+    },
+    {
+      "page": 17,
+      "destination": "/hobbist",
+      "targetPage": 14
+    },
+    {
+      "page": 17,
+      "destination": "/projects",
+      "targetPage": 3
+    }
+  ],
+  "internalDestinationsValid": true
+}

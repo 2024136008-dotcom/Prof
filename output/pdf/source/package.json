@@ -1,0 +1,7 @@
+{
+  "name": "son-min-kyung-pdf-source",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node generate.mjs"},
+  "devDependencies": {"playwright": "1.66.0"}
+}
