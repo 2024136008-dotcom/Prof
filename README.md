@@ -34,6 +34,10 @@ npm run preview
 
 `npm run check`는 제공된 자기소개·세 프로젝트·등록 연락처·공개 자료 경계·실제 이미지 경로·빌드 자원을 검사합니다. Fluento는 승인한 사용자 캡처/첨부 Figma만 사용하도록 SHA와 공개 폴더를 검사합니다. 나중에 프로젝트나 자료를 추가하면 허용 출처와 검사 기대값도 함께 갱신하세요.
 
+## PDF 다운로드
+
+첫 화면과 연락처 영역의 다운로드 링크는 `public/downloads/frontend-portfolio.pdf`를 사용합니다. 완성한 18쪽 PDF만 공개 파일에 포함하며, 편집 원본 ZIP과 내부 검토 메모는 배포하지 않습니다. PDF를 갱신할 때는 이 파일을 교체한 뒤 다시 빌드·배포합니다. 경로와 저장 파일명은 `src/data/portfolio.js`의 `profile.portfolioPdf`에서 수정할 수 있고, 링크에는 GitHub Pages의 하위 경로가 자동 적용됩니다.
+
 ## 내용 수정
 
 공개 콘텐츠: `src/data/portfolio.js`

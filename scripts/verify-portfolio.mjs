@@ -3,7 +3,8 @@ import { readFile, stat, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { profile, projects, skills } from '../src/data/portfolio.js';
 
-assert(profile.introduction.includes('프론트엔드 개발자'));
+assert(profile.hero.role.includes('프론트엔드 개발자'));
+assert(profile.introduction.trim());
 assert(!profile.introduction.includes('안녕하세요'));
 assert.deepEqual(projects.map(p => p.id), ['fluento', 'simus', 'hobbist']);
 assert.equal(profile.links.github, 'https://github.com/2024136008-dotcom');
@@ -20,6 +21,15 @@ for (const item of images) {
 const html = await readFile('dist/index.html', 'utf8');
 assert(!html.includes('/src/main.jsx'));
 const base = html.includes('src="/Prof/') ? '/Prof/' : '/';
+if (profile.portfolioPdf?.src) {
+  const path = profile.portfolioPdf.src;
+  assert(path.startsWith('downloads/') && path.endsWith('.pdf') && !path.includes('..'));
+  assert(profile.portfolioPdf.fileName.endsWith('.pdf'));
+  const original = await readFile(`public/${path}`);
+  const built = await readFile(`dist/${path}`);
+  assert.equal(original.subarray(0, 5).toString(), '%PDF-', 'Download must contain a real PDF');
+  assert(original.equals(built), 'Built PDF must match the downloadable original');
+}
 for (const [, path] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
   if (path.startsWith(base)) await stat(`dist/${path.slice(base.length)}`);
 }
@@ -55,9 +65,10 @@ assert(futureWork.every(draft => draft.published === false));
 for (const draft of futureWork) assert(!bundle.includes(draft.title), 'Unfinished source drafts must not ship');
 const baseUrl = process.argv[2];
 if (baseUrl) {
-  for (const path of ['', 'favicon.svg', ...paths]) {
+  for (const path of ['', 'favicon.svg', ...paths, ...(profile.portfolioPdf?.src ? [profile.portfolioPdf.src] : [])]) {
     const r = await fetch(new URL(path, baseUrl)); assert.equal(r.status, 200, path);
     if (path.endsWith('.png') || path.endsWith('.webp') || path.endsWith('.jpg')) assert(r.headers.get('content-type').startsWith('image/'), path);
+    if (path.endsWith('.pdf')) assert(r.headers.get('content-type').startsWith('application/pdf'), path);
   }
 }
 console.log(JSON.stringify({base, projects: projects.length, uniqueUsedImages: paths.length, introductionProvided:true, fluentoSourcesApproved:true, mobileDesignFrames:7, privateDraftExcluded:true, validAssets:true, httpChecked:!!baseUrl},null,2));

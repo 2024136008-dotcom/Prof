@@ -88,19 +88,26 @@ body {
   background: var(--mint); transform: translate(1px, 1px); box-shadow: 2px 2px 0 var(--pixel-shadow);
 }
 .text-link > span, .links a > span { font-size: 18px; line-height: 1; }
+.download-icon { display: block; width: 18px; height: 18px; flex: none; }
+.contact-addresses .download-icon { width: 16px; height: 16px; }
 
 /* Landing: one illustrated introduction, then a full framed skills board. */
 .profile-hero { display: grid; gap: 28px; padding-block: 32px 60px; }
 .profile-intro { --frame: url('./assets/pixel-frame-lavender.png'); position: relative; display: flex; gap: 28px; align-items: center; padding: 25px 28px 29px; background-color: var(--lavender); }
 .profile-intro::after { content: ''; position: absolute; right: 22px; top: 14px; width: 6px; height: 6px; background: var(--white); box-shadow: -12px 0 var(--white), -24px 0 var(--white); }
 .profile-intro-copy { flex: 1; min-width: 0; }
-.profile-intro h1 { font-size: clamp(64px, 6.4vw, 88px); line-height: 1.2; letter-spacing: -.065em; margin: 10px 0 18px; }
+.profile-intro h1 { font-size: 40px; line-height: 1.4; font-weight: 500; letter-spacing: -.045em; margin: 14px 0 18px; }
+.profile-intro h1 > span { display: block; }
+.profile-intro h1 strong { color: var(--accent); font-weight: 800; }
 .profile-fields { color: #505574; font-size: 13px; }
 .introduction { margin-top: 18px; font-size: 16px; line-height: 1.95; }
 .introduction p + p { margin-top: 15px; }
 .introduction.empty { min-height: 65px; }
-.profile-intro .text-link { margin-top: 24px; background: var(--accent); color: white; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.profile-intro .text-link { background: var(--accent); color: white; }
 .profile-intro .text-link:hover { background: #273baf; }
+.profile-intro .pdf-download { background: var(--white); color: var(--ink); }
+.profile-intro .pdf-download:hover { background: var(--mint); }
 .hero-art { width: clamp(220px, 26vw, 310px); flex: none; pointer-events: none; }
 .hero-art-window { display: block; width: 100%; aspect-ratio: 1; }
 .personal-skills { background-color: var(--white); padding: 0 20px 24px; }
@@ -121,7 +128,6 @@ body {
 .personal-skill-groups li > span { display: block; color: var(--muted); font-size: 11px; line-height: 1.75; margin-top: 3px; }
 .work-section { padding-bottom: 65px; }
 .section-heading { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px 24px; margin-bottom: 40px; }
-.section-heading > .index-label { grid-column: 1 / -1; }
 .section-heading h2 { display: flex; align-items: center; gap: 8px; width: fit-content; padding: 4px 18px 6px 8px; background: var(--lavender); font-size: clamp(28px, 3.2vw, 40px); }
 .section-heading h2 .pixel-icon { width: 42px; height: 42px; }
 .section-heading > p { font-size: 12px; color: var(--muted); }
@@ -299,7 +305,7 @@ body {
 @media (max-width: 1100px) {
   .wrap { width: calc(100% - 56px); }
   .profile-intro { padding: 22px; gap: 18px; }
-  .profile-intro h1 { font-size: 73px; }
+  .profile-intro h1 { font-size: 36px; }
   .hero-art { width: 215px; }
   .introduction { font-size: 15px; }
   .personal-skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
@@ -330,12 +336,12 @@ body {
   .profile-hero { gap: 24px; padding-block: 22px 40px; }
   :is(.profile-intro, .personal-skills, .work-row, .contact-section, .case-header, .case-toc, .case-content > section, .next-project, .lightbox) { box-shadow: 2px 2px 0 var(--pixel-shadow); }
   .profile-intro { display: block; padding: 18px 14px 22px; }
-  .profile-intro h1 { font-size: 58px; margin: 15px 0; max-width: calc(100% - 54px); }
+  .profile-intro h1 { font-size: 28px; margin: 15px 0; }
   .profile-intro > .index-label { font-size: 11px; }
   .profile-fields { font-size: 10px; }
-  .hero-art { position: absolute; top: 30px; right: 0; width: 96px; }
+  .hero-art { position: absolute; top: 12px; right: 8px; width: 76px; }
   .introduction { font-size: 14px; line-height: 1.95; margin-top: 17px; }
-  .profile-intro .text-link { margin-top: 20px; }
+  .hero-actions { margin-top: 20px; }
   .text-link { padding: 7px 11px; font-size: 11px; }
   .personal-skills { padding: 0 13px 19px; }
   .personal-skills > .index-label { margin: 0 -13px 18px; font-size: 18px; padding: 7px 13px; }
@@ -457,8 +463,8 @@ body {
   .header-inner nav { font-size: 10px; }
   .header-inner nav a { padding-inline: 4px; }
   .profile-intro { padding-inline: 11px; }
-  .profile-intro h1 { font-size: 49px; }
-  .hero-art { width: 80px; right: -1px; top: 36px; }
+  .profile-intro h1 { font-size: 26px; }
+  .hero-art { width: 68px; right: 5px; top: 14px; }
   .profile-fields { font-size: 9px; }
   .introduction { font-size: 13px; }
   .personal-skills { padding-inline: 10px; }

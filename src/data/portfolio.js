@@ -1,7 +1,16 @@
 // Public portfolio data. Private drafts and provenance stay outside this module.
 export const profile = {
   "name": "손민경",
-  "introduction": "복잡한 정보를 명확한 화면으로 정리하고, 자연스러운 사용 흐름을 구현하는 프론트엔드 개발자입니다.",
+  "hero": {
+    "greeting": "안녕하세요.",
+    "role": "프론트엔드 개발자",
+    "suffix": "입니다."
+  },
+  "introduction": "복잡한 정보를 명확한 화면으로 정리하고, 자연스러운 사용 흐름을 구현합니다.",
+  "portfolioPdf": {
+    "src": "downloads/frontend-portfolio.pdf",
+    "fileName": "손민경_프론트엔드_포트폴리오.pdf"
+  },
   "fields": [
     "UI 디자인",
     "프론트엔드",

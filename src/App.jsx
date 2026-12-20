@@ -13,6 +13,7 @@ const scrollCurrentSection = (event, id) => {
   }
 };
 const Arrow = () => <span aria-hidden="true">↗</span>;
+const DownloadIcon = () => <svg className="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="square" strokeLinejoin="miter" aria-hidden="true" focusable="false"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4" /></svg>;
 const PersonName = () => <span className="person-name"><span>{profile.name}</span><svg className="person-name-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" /></svg></span>;
 
 function Links({ links }) {
@@ -57,17 +58,17 @@ function Lightbox({ item, close }) {
 function Home({ rememberScroll }) {
   return <>
     <section className="profile-hero wrap" id="top" aria-labelledby="home-title">
-      <div className="profile-intro" id="about"><div className="profile-intro-copy"><span className="index-label">소개</span><h1 id="home-title"><PersonName /></h1><p className="profile-fields">{profile.fields.join(' · ')}</p><div className={`introduction ${!profile.introduction ? 'empty' : ''}`}>{profile.introduction.split(/\n\s*\n/).filter(Boolean).map(text => <p key={text}>{text}</p>)}</div><a href="#work" className="text-link">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a></div><HeroArt /></div>
+      <div className="profile-intro" id="about"><div className="profile-intro-copy"><span className="index-label">소개</span><h1 id="home-title"><span className="hero-greeting">{profile.hero.greeting}</span><span>{profile.hero.role}</span><span><strong>{profile.name}</strong>{profile.hero.suffix}</span></h1><p className="profile-fields">{profile.fields.join(' · ')}</p><div className={`introduction ${!profile.introduction ? 'empty' : ''}`}>{profile.introduction.split(/\n\s*\n/).filter(Boolean).map(text => <p key={text}>{text}</p>)}</div><div className="hero-actions"><a href="#work" className="text-link">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a>{profile.portfolioPdf?.src && <a className="text-link pdf-download" href={asset(profile.portfolioPdf.src)} download={profile.portfolioPdf.fileName} aria-label="PDF 다운로드">PDF <DownloadIcon /></a>}</div></div><HeroArt /></div>
       <section className="personal-skills" id="skills" aria-labelledby="skills-title"><h2 className="index-label" id="skills-title">기술스택</h2><div className="personal-skill-groups">{skills.map((group, index) => <div key={group.group}><h3><PixelIcon kind={['code', 'mobile', 'cube', 'server'][index]} />{group.group}</h3><ul>{group.items.map((s) => <li key={s.name}><strong>{s.name}</strong>{s.use && <span>{s.use}</span>}</li>)}</ul></div>)}</div></section>
     </section>
-    <section id="work" className="work-section wrap" aria-labelledby="work-title"><div className="section-heading"><span className="index-label">프로젝트</span><h2 id="work-title"><PixelIcon />참여한 프로젝트</h2><p>서비스 화면, 도시 맵, 모바일 앱.<br />세 프로젝트의 작업을 소개합니다.</p></div>
+    <section id="work" className="work-section wrap" aria-labelledby="work-title"><div className="section-heading"><h2 id="work-title"><PixelIcon />참여한 프로젝트</h2><p>서비스 화면, 도시 맵, 모바일 앱.<br />세 프로젝트의 작업을 소개합니다.</p></div>
       <div className="project-grid">{projects.map((p) => <article className={`work-row ${p.id}`} key={p.id}>
         <span className="project-sticker" aria-hidden="true"><PixelIcon kind={projectIcon(p.id)} /></span>
         <a href={projectUrl(p.id)} className="work-visual" onClick={rememberScroll} aria-label={`${p.name} 작업 상세 보기`}><img src={asset((p.preview || p.cover).src)} alt={(p.preview || p.cover).alt} width={(p.preview || p.cover).width} height={(p.preview || p.cover).height} loading="lazy" /><span className="work-open" aria-hidden="true"><Arrow /></span></a>
         <div className="work-copy"><div className="project-kicker"><span>{p.number}</span><span>{p.discipline}</span></div><h3><a href={projectUrl(p.id)} onClick={rememberScroll}>{p.name}</a></h3><p className="work-brief">{p.brief}</p><p className="work-team">{p.team} / {p.position}</p><ul className="task-summary">{p.tasks.map((task) => <li key={task}>{task}</li>)}</ul><p className="work-tools">{p.personalTools.join(' · ')}</p><a className="text-link" href={projectUrl(p.id)} onClick={rememberScroll}>작업 이야기 보기 <Arrow /></a></div>
       </article>)}</div>
     </section>
-    <section id="contact" className="contact-section wrap" aria-labelledby="contact-title"><div><span className="index-label">연락</span><h2 id="contact-title">GitHub · 이메일</h2></div><div className="contact-addresses">{profile.links.github && <a href={profile.links.github} target="_blank" rel="noreferrer"><span>GitHub</span><strong>{profile.links.github.replace(/^https?:\/\//, '')}</strong><Arrow /></a>}{profile.links.email && <a href={`mailto:${profile.links.email}`}><span>이메일</span><strong>{profile.links.email}</strong><Arrow /></a>}</div></section>
+    <section id="contact" className="contact-section wrap" aria-labelledby="contact-title"><div><span className="index-label">연락</span><h2 id="contact-title">GitHub · 이메일</h2></div><div className="contact-addresses">{profile.links.github && <a href={profile.links.github} target="_blank" rel="noreferrer"><span>GitHub</span><strong>{profile.links.github.replace(/^https?:\/\//, '')}</strong><Arrow /></a>}{profile.links.email && <a href={`mailto:${profile.links.email}`}><span>이메일</span><strong>{profile.links.email}</strong><Arrow /></a>}{profile.portfolioPdf?.src && <a href={asset(profile.portfolioPdf.src)} download={profile.portfolioPdf.fileName} aria-label="PDF 다운로드"><span>PDF</span><strong>다운로드</strong><DownloadIcon /></a>}</div></section>
   </>;
 }
 
