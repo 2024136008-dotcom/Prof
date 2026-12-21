@@ -36,7 +36,7 @@ npm run preview
 
 ## PDF 다운로드
 
-첫 화면과 연락처 영역의 다운로드 링크는 `public/downloads/frontend-portfolio.pdf`를 사용합니다. 완성한 18쪽 PDF만 공개 파일에 포함하며, 편집 원본 ZIP과 내부 검토 메모는 배포하지 않습니다. PDF를 갱신할 때는 이 파일을 교체한 뒤 다시 빌드·배포합니다. 경로와 저장 파일명은 `src/data/portfolio.js`의 `profile.portfolioPdf`에서 수정할 수 있고, 링크에는 GitHub Pages의 하위 경로가 자동 적용됩니다.
+첫 화면의 PDF 다운로드 링크는 `public/downloads/frontend-portfolio.pdf`를 사용합니다. 연락처 영역에는 GitHub와 이메일만 표시합니다. 완성한 18쪽 PDF만 공개 파일에 포함하며, 편집 원본 ZIP과 내부 검토 메모는 배포하지 않습니다. PDF를 갱신할 때는 이 파일을 교체한 뒤 다시 빌드·배포합니다. 경로와 저장 파일명은 `src/data/portfolio.js`의 `profile.portfolioPdf`에서 수정할 수 있고, 링크에는 GitHub Pages의 하위 경로가 자동 적용됩니다.
 
 ## 내용 수정
 
